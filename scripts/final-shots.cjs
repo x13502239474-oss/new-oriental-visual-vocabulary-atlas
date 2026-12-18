@@ -1,0 +1,27 @@
+const { chromium } = require('playwright-core');
+const path = require('path');
+const BASE = 'http://127.0.0.1:4173/';
+(async () => {
+  const browser = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
+  const ctx = await browser.newContext({ viewport: { width: 1366, height: 900 }, deviceScaleFactor: 1 });
+  const page = await ctx.newPage();
+  const dir = path.join(__dirname, '..', 'audit', 'screens');
+  await page.goto(BASE, { waitUntil: 'networkidle' });
+  await page.waitForTimeout(800);
+  await page.screenshot({ path: path.join(dir, 'final-home.png') });
+  await page.goto(BASE + '#/atlas?unit=1&page=1', { waitUntil: 'networkidle' });
+  await page.waitForTimeout(900);
+  await page.screenshot({ path: path.join(dir, 'final-atlas.png') });
+  await page.goto(BASE + '#/word/u01-001', { waitUntil: 'networkidle' });
+  await page.waitForTimeout(700);
+  await page.screenshot({ path: path.join(dir, 'final-detail-diagram.png') });
+  await page.goto(BASE + '#/word/u01-003', { waitUntil: 'networkidle' });
+  await page.waitForTimeout(700);
+  await page.screenshot({ path: path.join(dir, 'final-detail-photo.png') });
+  await page.goto(BASE + '#/progress', { waitUntil: 'networkidle' });
+  await page.waitForTimeout(700);
+  await page.screenshot({ path: path.join(dir, 'final-progress.png'), fullPage: true });
+  const info = await page.evaluate(() => ({ meta: window.__VVA_META__ || null }));
+  await browser.close();
+  console.log('shots done');
+})();

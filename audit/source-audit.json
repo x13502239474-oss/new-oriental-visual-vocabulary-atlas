@@ -1,0 +1,219 @@
+{
+  "sourceFile": "初中英语词汇词根 联想记忆法(乱序便携版) (俞敏洪) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+  "sourceSha256": "26670e45b45008ae9893b919e524c65a81d53a7976b3222008e2723658eb14f2",
+  "unitCount": 32,
+  "wordCount": 1842,
+  "uniqueHeadwords": 1842,
+  "duplicateHeadwords": [],
+  "indexEntryCount": 1843,
+  "indexOnlyEntries": [
+    "fifty"
+  ],
+  "bodyOnlyEntries": [],
+  "wordsWithPhonetics": 1842,
+  "wordsWithoutPhonetics": [],
+  "wordsWithNotes": 1612,
+  "totalNotes": 2332,
+  "noteTypeCounts": {
+    "mnemonic": 566,
+    "derivative": 367,
+    "comparison": 188,
+    "usage": 417,
+    "collocation": 794
+  },
+  "sourceExampleParagraphs": 0,
+  "units": [
+    {
+      "unit": 1,
+      "title": "Word List 1",
+      "sourceFile": "OEBPS/text00003.html",
+      "count": 57
+    },
+    {
+      "unit": 2,
+      "title": "Word List 2",
+      "sourceFile": "OEBPS/text00004.html",
+      "count": 57
+    },
+    {
+      "unit": 3,
+      "title": "Word List 3",
+      "sourceFile": "OEBPS/text00005.html",
+      "count": 59
+    },
+    {
+      "unit": 4,
+      "title": "Word List 4",
+      "sourceFile": "OEBPS/text00006.html",
+      "count": 61
+    },
+    {
+      "unit": 5,
+      "title": "Word List 5",
+      "sourceFile": "OEBPS/text00007.html",
+      "count": 56
+    },
+    {
+      "unit": 6,
+      "title": "Word List 6",
+      "sourceFile": "OEBPS/text00008.html",
+      "count": 57
+    },
+    {
+      "unit": 7,
+      "title": "Word List 7",
+      "sourceFile": "OEBPS/text00009.html",
+      "count": 57
+    },
+    {
+      "unit": 8,
+      "title": "Word List 8",
+      "sourceFile": "OEBPS/text00010.html",
+      "count": 57
+    },
+    {
+      "unit": 9,
+      "title": "Word List 9",
+      "sourceFile": "OEBPS/text00011.html",
+      "count": 58
+    },
+    {
+      "unit": 10,
+      "title": "Word List 10",
+      "sourceFile": "OEBPS/text00012.html",
+      "count": 58
+    },
+    {
+      "unit": 11,
+      "title": "Word List 11",
+      "sourceFile": "OEBPS/text00013.html",
+      "count": 58
+    },
+    {
+      "unit": 12,
+      "title": "Word List 12",
+      "sourceFile": "OEBPS/text00014.html",
+      "count": 58
+    },
+    {
+      "unit": 13,
+      "title": "Word List 13",
+      "sourceFile": "OEBPS/text00015.html",
+      "count": 56
+    },
+    {
+      "unit": 14,
+      "title": "Word List 14",
+      "sourceFile": "OEBPS/text00016.html",
+      "count": 59
+    },
+    {
+      "unit": 15,
+      "title": "Word List 15",
+      "sourceFile": "OEBPS/text00017.html",
+      "count": 59
+    },
+    {
+      "unit": 16,
+      "title": "Word List 16",
+      "sourceFile": "OEBPS/text00018.html",
+      "count": 58
+    },
+    {
+      "unit": 17,
+      "title": "Word List 17",
+      "sourceFile": "OEBPS/text00019.html",
+      "count": 56
+    },
+    {
+      "unit": 18,
+      "title": "Word List 18",
+      "sourceFile": "OEBPS/text00020.html",
+      "count": 57
+    },
+    {
+      "unit": 19,
+      "title": "Word List 19",
+      "sourceFile": "OEBPS/text00021.html",
+      "count": 57
+    },
+    {
+      "unit": 20,
+      "title": "Word List 20",
+      "sourceFile": "OEBPS/text00022.html",
+      "count": 58
+    },
+    {
+      "unit": 21,
+      "title": "Word List 21",
+      "sourceFile": "OEBPS/text00023.html",
+      "count": 56
+    },
+    {
+      "unit": 22,
+      "title": "Word List 22",
+      "sourceFile": "OEBPS/text00024.html",
+      "count": 58
+    },
+    {
+      "unit": 23,
+      "title": "Word List 23",
+      "sourceFile": "OEBPS/text00025.html",
+      "count": 57
+    },
+    {
+      "unit": 24,
+      "title": "Word List 24",
+      "sourceFile": "OEBPS/text00026.html",
+      "count": 57
+    },
+    {
+      "unit": 25,
+      "title": "Word List 25",
+      "sourceFile": "OEBPS/text00027.html",
+      "count": 58
+    },
+    {
+      "unit": 26,
+      "title": "Word List 26",
+      "sourceFile": "OEBPS/text00028.html",
+      "count": 57
+    },
+    {
+      "unit": 27,
+      "title": "Word List 27",
+      "sourceFile": "OEBPS/text00029.html",
+      "count": 57
+    },
+    {
+      "unit": 28,
+      "title": "Word List 28",
+      "sourceFile": "OEBPS/text00030.html",
+      "count": 59
+    },
+    {
+      "unit": 29,
+      "title": "Word List 29",
+      "sourceFile": "OEBPS/text00031.html",
+      "count": 58
+    },
+    {
+      "unit": 30,
+      "title": "Word List 30",
+      "sourceFile": "OEBPS/text00032.html",
+      "count": 56
+    },
+    {
+      "unit": 31,
+      "title": "Word List 31",
+      "sourceFile": "OEBPS/text00033.html",
+      "count": 58
+    },
+    {
+      "unit": 32,
+      "title": "Word List 32",
+      "sourceFile": "OEBPS/text00034.html",
+      "count": 58
+    }
+  ]
+}

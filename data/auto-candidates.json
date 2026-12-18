@@ -1,0 +1,6022 @@
+{
+ "cand": {
+  "u01-003": [
+   "face-with-medical-mask(face with medical mask)",
+   "grimacing-face(grimacing face)",
+   "tooth(tooth)"
+  ],
+  "u01-005": [
+   "a-button-blood-type(A button (blood type))",
+   "ab-button-blood-type(AB button (blood type))",
+   "b-button-blood-type(B button (blood type))",
+   "drop-of-blood(drop of blood)",
+   "man-vampire(man vampire)",
+   "o-button-blood-type(O button (blood type))",
+   "woman-vampire(woman vampire)"
+  ],
+  "u01-006": [
+   "anguished-face(anguished face)",
+   "anxious-face-with-sweat(anxious face with sweat)",
+   "downcast-face-with-sweat(downcast face with sweat)",
+   "face-screaming-in-fear(face screaming in fear)",
+   "face-with-open-eyes-and-hand-over-mouth(face with open eyes and hand over mouth)",
+   "face-with-peeking-eye(face with peeking eye)",
+   "fearful-face(fearful face)",
+   "frowning-face-with-open-mouth(frowning face with open mouth)",
+   "see-no-evil-monkey(see-no-evil monkey)"
+  ],
+  "u01-010": [
+   "biting-lip(biting lip)"
+  ],
+  "u01-011": [
+   "scientist(scientist)",
+   "lab-coat(lab coat)",
+   "man-scientist(man scientist)",
+   "woman-scientist(woman scientist)"
+  ],
+  "u01-015": [
+   "eyes(eyes)",
+   "red-envelope(red envelope)"
+  ],
+  "u01-019": [
+   "game-die(game die)"
+  ],
+  "u01-020": [
+   "barber-pole(barber pole)",
+   "window(window)"
+  ],
+  "u01-021": [
+   "top-arrow(TOP arrow)",
+   "top-hat(top hat)"
+  ],
+  "u01-022": [
+   "jar(jar)"
+  ],
+  "u01-023": [
+   "smirking-face(smirking face)"
+  ],
+  "u01-025": [
+   "bell-with-slash(bell with slash)",
+   "face-without-mouth(face without mouth)",
+   "muted-speaker(muted speaker)"
+  ],
+  "u01-030": [
+   "balance-scale(balance scale)",
+   "man-lifting-weights(man lifting weights)",
+   "person-lifting-weights(person lifting weights)",
+   "woman-lifting-weights(woman lifting weights)"
+  ],
+  "u01-031": [
+   "thought-balloon(thought balloon)"
+  ],
+  "u01-036": [
+   "call-me-hand(call me hand)"
+  ],
+  "u01-041": [
+   "empty-nest(empty nest)",
+   "jar(jar)",
+   "pouring-liquid(pouring liquid)"
+  ],
+  "u01-043": [
+   "light-blue-heart(light blue heart)"
+  ],
+  "u01-045": [
+   "3rd-place-medal(3rd place medal)"
+  ],
+  "u01-046": [
+   "newspaper(newspaper)",
+   "rolled-up-newspaper(rolled-up newspaper)"
+  ],
+  "u01-047": [
+   "volleyball(volleyball)"
+  ],
+  "u01-051": [
+   "cupcake(cupcake)"
+  ],
+  "u01-052": [
+   "magnet(magnet)"
+  ],
+  "u01-054": [
+   "fire-engine(fire engine)",
+   "locomotive(locomotive)",
+   "man-scientist(man scientist)",
+   "scientist(scientist)",
+   "woman-scientist(woman scientist)"
+  ],
+  "u02-002": [
+   "petri-dish(petri dish)",
+   "satellite-antenna(satellite antenna)"
+  ],
+  "u02-004": [
+   "chequered-flag(chequered flag)",
+   "man-running(man running)",
+   "man-running-facing-right(man running: facing right)",
+   "person-running(person running)",
+   "person-running-facing-right(person running: facing right)",
+   "woman-running(woman running)",
+   "woman-running-facing-right(woman running: facing right)"
+  ],
+  "u02-006": [
+   "map-of-japan(map of Japan)",
+   "round-pushpin(round pushpin)",
+   "world-map(world map)"
+  ],
+  "u02-007": [
+   "leftwards-pushing-hand(leftwards pushing hand)",
+   "rightwards-pushing-hand(rightwards pushing hand)"
+  ],
+  "u02-008": [
+   "ladder(ladder)"
+  ],
+  "u02-014": [
+   "deciduous-tree(deciduous tree)",
+   "green-apple(green apple)",
+   "green-book(green book)",
+   "green-circle(green circle)",
+   "green-heart(green heart)",
+   "green-salad(green salad)",
+   "green-square(green square)",
+   "japanese-symbol-for-beginner(Japanese symbol for beginner)",
+   "leafy-green(leafy green)",
+   "man-golfing(man golfing)"
+  ],
+  "u02-015": [
+   "bicycle(bicycle)",
+   "locked-with-key(locked with key)",
+   "man-biking(man biking)",
+   "man-mountain-biking(man mountain biking)",
+   "no-bicycles(no bicycles)",
+   "person-biking(person biking)",
+   "person-mountain-biking(person mountain biking)",
+   "woman-biking(woman biking)",
+   "woman-mountain-biking(woman mountain biking)"
+  ],
+  "u02-018": [
+   "pancakes(pancakes)"
+  ],
+  "u02-022": [
+   "light-blue-heart(light blue heart)",
+   "pink-heart(pink heart)",
+   "thumbs-up(thumbs up)"
+  ],
+  "u02-025": [
+   "anxious-face-with-sweat(anxious face with sweat)",
+   "biting-lip(biting lip)",
+   "downcast-face-with-sweat(downcast face with sweat)",
+   "grinning-face-with-sweat(grinning face with sweat)",
+   "growing-heart(growing heart)",
+   "worried-face(worried face)"
+  ],
+  "u02-026": [
+   "soon-arrow(SOON arrow)"
+  ],
+  "u02-028": [
+   "japanese-post-office(Japanese post office)",
+   "post-office(post office)",
+   "postal-horn(postal horn)",
+   "triangular-flag(triangular flag)"
+  ],
+  "u02-029": [
+   "bread(bread)",
+   "candy(candy)",
+   "cooking(cooking)",
+   "fish-cake-with-swirl(fish cake with swirl)",
+   "fork-and-knife(fork and knife)",
+   "ice-cream(ice cream)",
+   "lollipop(lollipop)",
+   "oden(oden)",
+   "red-paper-lantern(red paper lantern)",
+   "sake(sake)"
+  ],
+  "u02-031": [
+   "chequered-flag(chequered flag)"
+  ],
+  "u02-034": [
+   "camera(camera)"
+  ],
+  "u02-037": [
+   "leaf-fluttering-in-wind(leaf fluttering in wind)",
+   "wind-chime(wind chime)",
+   "wind-face(wind face)"
+  ],
+  "u02-038": [
+   "fox(fox)"
+  ],
+  "u02-039": [
+   "grapes(grapes)"
+  ],
+  "u02-040": [
+   "new-button(NEW button)",
+   "new-moon(new moon)",
+   "new-moon-face(new moon face)",
+   "statue-of-liberty(Statue of Liberty)"
+  ],
+  "u02-041": [
+   "divide(divide)"
+  ],
+  "u02-043": [
+   "ear(ear)",
+   "hear-no-evil-monkey(hear-no-evil monkey)"
+  ],
+  "u02-045": [
+   "waffle(waffle)"
+  ],
+  "u02-046": [
+   "canned-food(canned food)",
+   "wastebasket(wastebasket)"
+  ],
+  "u02-048": [
+   "flying-saucer(flying saucer)"
+  ],
+  "u02-049": [
+   "cigarette(cigarette)"
+  ],
+  "u02-050": [
+   "avocado(avocado)",
+   "banana(banana)",
+   "blueberries(blueberries)",
+   "cherries(cherries)",
+   "grapes(grapes)",
+   "green-apple(green apple)",
+   "kiwi-fruit(kiwi fruit)",
+   "lemon(lemon)",
+   "lime(lime)",
+   "mango(mango)"
+  ],
+  "u02-053": [
+   "information(information)"
+  ],
+  "u02-056": [
+   "information(information)"
+  ],
+  "u03-001": [
+   "handshake(handshake)",
+   "head-shaking-horizontally(head shaking horizontally)",
+   "leftwards-hand(leftwards hand)",
+   "maracas(maracas)",
+   "rightwards-hand(rightwards hand)"
+  ],
+  "u03-002": [
+   "oncoming-fist(oncoming fist)"
+  ],
+  "u03-004": [
+   "next-track-button(next track button)"
+  ],
+  "u03-006": [
+   "sun-with-face(sun with face)"
+  ],
+  "u03-012": [
+   "clapper-board(clapper board)",
+   "skateboard(skateboard)"
+  ],
+  "u03-014": [
+   "sandwich(sandwich)"
+  ],
+  "u03-017": [
+   "backhand-index-pointing-down(backhand index pointing down)",
+   "backhand-index-pointing-left(backhand index pointing left)",
+   "backhand-index-pointing-right(backhand index pointing right)",
+   "backhand-index-pointing-up(backhand index pointing up)",
+   "crossed-fingers(crossed fingers)",
+   "hand-with-fingers-splayed(hand with fingers splayed)",
+   "hand-with-index-finger-and-thumb-crossed(hand with index finger and thumb crossed)",
+   "index-pointing-at-the-viewer(index pointing at the viewer)",
+   "index-pointing-up(index pointing up)",
+   "middle-finger(middle finger)"
+  ],
+  "u03-019": [
+   "girl(girl)"
+  ],
+  "u03-022": [
+   "chart-decreasing(chart decreasing)",
+   "magnet(magnet)"
+  ],
+  "u03-023": [
+   "bacon(bacon)",
+   "cut-of-meat(cut of meat)",
+   "meat-on-bone(meat on bone)",
+   "pie(pie)"
+  ],
+  "u03-025": [
+   "bicycle(bicycle)",
+   "man-biking(man biking)",
+   "man-mountain-biking(man mountain biking)",
+   "no-bicycles(no bicycles)",
+   "person-biking(person biking)",
+   "person-mountain-biking(person mountain biking)",
+   "woman-biking(woman biking)",
+   "woman-mountain-biking(woman mountain biking)"
+  ],
+  "u03-029": [
+   "high-heeled-shoe(high-heeled shoe)"
+  ],
+  "u03-030": [
+   "index-pointing-up(index pointing up)"
+  ],
+  "u03-031": [
+   "child(child)",
+   "boy(boy)",
+   "children-crossing(children crossing)",
+   "girl(girl)"
+  ],
+  "u03-032": [
+   "window(window)"
+  ],
+  "u03-033": [
+   "person-feeding-baby(person feeding baby)"
+  ],
+  "u03-034": [
+   "cupcake(cupcake)"
+  ],
+  "u03-035": [
+   "brick(brick)"
+  ],
+  "u03-039": [
+   "playground-slide(playground slide)",
+   "triangular-ruler(triangular ruler)",
+   "winking-face(winking face)"
+  ],
+  "u03-040": [
+   "repeat-button(repeat button)",
+   "repeat-single-button(repeat single button)"
+  ],
+  "u03-041": [
+   "tooth(tooth)",
+   "candy(candy)",
+   "chocolate-bar(chocolate bar)"
+  ],
+  "u03-042": [
+   "articulated-lorry(articulated lorry)",
+   "man-running(man running)",
+   "man-running-facing-right(man running: facing right)",
+   "person-running(person running)",
+   "person-running-facing-right(person running: facing right)",
+   "woman-running(woman running)",
+   "woman-running-facing-right(woman running: facing right)"
+  ],
+  "u03-049": [
+   "chair(chair)"
+  ],
+  "u03-050": [
+   "leftwards-pushing-hand(leftwards pushing hand)",
+   "rightwards-pushing-hand(rightwards pushing hand)"
+  ],
+  "u03-051": [
+   "counterclockwise-arrows-button(counterclockwise arrows button)",
+   "man-facepalming(man facepalming)",
+   "person-facepalming(person facepalming)",
+   "woman-facepalming(woman facepalming)"
+  ],
+  "u03-052": [
+   "bright-button(bright button)",
+   "full-moon-face(full moon face)",
+   "smiling-face-with-sunglasses(smiling face with sunglasses)",
+   "sun(sun)",
+   "sun-with-face(sun with face)"
+  ],
+  "u03-053": [
+   "pink-heart(pink heart)",
+   "transgender-flag(transgender flag)"
+  ],
+  "u03-054": [
+   "alarm-clock(alarm clock)"
+  ],
+  "u03-055": [
+   "alarm-clock(alarm clock)",
+   "eight-oclock(eight o’clock)",
+   "eight-thirty(eight-thirty)",
+   "eleven-oclock(eleven o’clock)",
+   "eleven-thirty(eleven-thirty)",
+   "five-oclock(five o’clock)",
+   "five-thirty(five-thirty)",
+   "four-oclock(four o’clock)",
+   "four-thirty(four-thirty)",
+   "mantelpiece-clock(mantelpiece clock)"
+  ],
+  "u03-058": [
+   "horse(horse)",
+   "carousel-horse(carousel horse)",
+   "horse-face(horse face)",
+   "horse-racing(horse racing)"
+  ],
+  "u04-001": [
+   "breast-feeding(breast-feeding)",
+   "woman-feeding-baby(woman feeding baby)"
+  ],
+  "u04-003": [
+   "old-man(old man)",
+   "old-woman(old woman)",
+   "older-person(older person)",
+   "owl(owl)"
+  ],
+  "u04-007": [
+   "crown(crown)",
+   "princess(princess)"
+  ],
+  "u04-009": [
+   "biting-lip(biting lip)",
+   "face-screaming-in-fear(face screaming in fear)",
+   "fearful-face(fearful face)"
+  ],
+  "u04-014": [
+   "man-running(man running)",
+   "man-running-facing-right(man running: facing right)",
+   "person-running(person running)",
+   "person-running-facing-right(person running: facing right)",
+   "woman-running(woman running)",
+   "woman-running-facing-right(woman running: facing right)"
+  ],
+  "u04-015": [
+   "japanese-open-for-business-button(Japanese “open for business” button)",
+   "man-office-worker(man office worker)",
+   "office-worker(office worker)",
+   "person-in-suit-levitating(person in suit levitating)",
+   "woman-office-worker(woman office worker)"
+  ],
+  "u04-016": [
+   "military-helmet(military helmet)",
+   "ninja(ninja)"
+  ],
+  "u04-018": [
+   "astonished-face(astonished face)",
+   "exploding-head(exploding head)",
+   "milky-way(milky way)"
+  ],
+  "u04-024": [
+   "whale(whale)",
+   "spouting-whale(spouting whale)"
+  ],
+  "u04-025": [
+   "x-ray(x-ray)"
+  ],
+  "u04-026": [
+   "cow(cow)",
+   "cow-face(cow face)"
+  ],
+  "u04-027": [
+   "folded-hands(folded hands)",
+   "man-bowing(man bowing)",
+   "person-bowing(person bowing)",
+   "woman-bowing(woman bowing)"
+  ],
+  "u04-028": [
+   "face-with-hand-over-mouth(face with hand over mouth)"
+  ],
+  "u04-029": [
+   "bookmark(bookmark)",
+   "bookmark-tabs(bookmark tabs)",
+   "check-mark(check mark)",
+   "check-mark-button(check mark button)",
+   "cross-mark(cross mark)",
+   "cross-mark-button(cross mark button)",
+   "double-exclamation-mark(double exclamation mark)",
+   "exclamation-question-mark(exclamation question mark)",
+   "heart-exclamation(heart exclamation)",
+   "kiss-mark(kiss mark)"
+  ],
+  "u04-032": [
+   "shark(shark)"
+  ],
+  "u04-038": [
+   "alien(alien)",
+   "alien-monster(alien monster)",
+   "angry-face(angry face)",
+   "angry-face-with-horns(angry face with horns)",
+   "anguished-face(anguished face)",
+   "anxious-face-with-sweat(anxious face with sweat)",
+   "astonished-face(astonished face)",
+   "baby-angel(baby angel)",
+   "beaming-face-with-smiling-eyes(beaming face with smiling eyes)",
+   "bear(bear)"
+  ],
+  "u04-039": [
+   "pot-of-food(pot of food)",
+   "steaming-bowl(steaming bowl)"
+  ],
+  "u04-040": [
+   "double-curly-loop(double curly loop)",
+   "double-exclamation-mark(double exclamation mark)",
+   "fast-down-button(fast down button)",
+   "fast-reverse-button(fast reverse button)",
+   "fast-up-button(fast up button)",
+   "fast-forward-button(fast-forward button)",
+   "pause-button(pause button)"
+  ],
+  "u04-041": [
+   "right-arrow(right arrow)"
+  ],
+  "u04-042": [
+   "face-holding-back-tears(face holding back tears)",
+   "peacock(peacock)",
+   "smiling-face-with-tear(smiling face with tear)"
+  ],
+  "u04-043": [
+   "face-with-peeking-eye(face with peeking eye)",
+   "folding-hand-fan(folding hand fan)"
+  ],
+  "u04-046": [
+   "beans(beans)",
+   "black-small-square(black small square)",
+   "pinching-hand(pinching hand)",
+   "shrimp(shrimp)",
+   "small-airplane(small airplane)",
+   "small-blue-diamond(small blue diamond)",
+   "small-orange-diamond(small orange diamond)",
+   "white-small-square(white small square)",
+   "zany-face(zany face)"
+  ],
+  "u04-047": [
+   "left-arrow(left arrow)"
+  ],
+  "u04-049": [
+   "alien(alien)",
+   "alien-monster(alien monster)",
+   "astronaut(astronaut)",
+   "comet(comet)",
+   "crescent-moon(crescent moon)",
+   "first-quarter-moon(first quarter moon)",
+   "first-quarter-moon-face(first quarter moon face)",
+   "full-moon(full moon)",
+   "last-quarter-moon(last quarter moon)",
+   "man-astronaut(man astronaut)"
+  ],
+  "u04-050": [
+   "key(key)",
+   "lime(lime)",
+   "locked-with-key(locked with key)",
+   "old-key(old key)"
+  ],
+  "u04-051": [
+   "card-index(card index)",
+   "old-key(old key)",
+   "old-man(old man)",
+   "old-woman(old woman)",
+   "older-person(older person)",
+   "videocassette(videocassette)"
+  ],
+  "u04-052": [
+   "alien-monster(alien monster)",
+   "badminton(badminton)",
+   "bowling(bowling)",
+   "bullseye(bullseye)",
+   "chequered-flag(chequered flag)",
+   "club-suit(club suit)",
+   "cricket-game(cricket game)",
+   "curling-stone(curling stone)",
+   "diamond-suit(diamond suit)",
+   "field-hockey(field hockey)"
+  ],
+  "u04-054": [
+   "camel(camel)",
+   "eye(eye)",
+   "keycap-1(keycap: 1)",
+   "no-one-under-eighteen(no one under eighteen)",
+   "one-oclock(one o’clock)",
+   "one-thirty(one-thirty)"
+  ],
+  "u04-057": [
+   "swan(swan)"
+  ],
+  "u04-058": [
+   "ewe(ewe)",
+   "ram(ram)"
+  ],
+  "u04-059": [
+   "busts-in-silhouette(busts in silhouette)",
+   "people-hugging(people hugging)"
+  ],
+  "u04-061": [
+   "bird(bird)",
+   "baby-chick(baby chick)",
+   "chicken(chicken)",
+   "dodo(dodo)",
+   "dove(dove)",
+   "duck(duck)",
+   "eagle(eagle)",
+   "feather(feather)",
+   "flamingo(flamingo)",
+   "front-facing-baby-chick(front-facing baby chick)"
+  ],
+  "u05-001": [
+   "face-with-spiral-eyes(face with spiral eyes)"
+  ],
+  "u05-002": [
+   "ninja(ninja)"
+  ],
+  "u05-003": [
+   "duck(duck)",
+   "goose(goose)"
+  ],
+  "u05-004": [
+   "dashing-away(dashing away)",
+   "fast-down-button(fast down button)",
+   "fast-reverse-button(fast reverse button)",
+   "fast-up-button(fast up button)",
+   "fast-forward-button(fast-forward button)",
+   "french-fries(french fries)",
+   "hamburger(hamburger)",
+   "man-running(man running)",
+   "man-running-facing-right(man running: facing right)",
+   "person-running(person running)"
+  ],
+  "u05-008": [
+   "pie(pie)",
+   "pizza(pizza)",
+   "shortcake(shortcake)"
+  ],
+  "u05-009": [
+   "foot(foot)",
+   "leg(leg)",
+   "mans-shoe(man’s shoe)"
+  ],
+  "u05-010": [
+   "japanese-monthly-amount-button(Japanese “monthly amount” button)",
+   "pinching-hand(pinching hand)"
+  ],
+  "u05-011": [
+   "flat-shoe(flat shoe)"
+  ],
+  "u05-012": [
+   "turkey(turkey)",
+   "poultry-leg(poultry leg)"
+  ],
+  "u05-014": [
+   "anxious-face-with-sweat(anxious face with sweat)",
+   "face-with-open-eyes-and-hand-over-mouth(face with open eyes and hand over mouth)",
+   "face-with-open-mouth(face with open mouth)",
+   "frowning-face-with-open-mouth(frowning face with open mouth)",
+   "grinning-cat(grinning cat)",
+   "grinning-face-with-big-eyes(grinning face with big eyes)",
+   "grinning-face-with-smiling-eyes(grinning face with smiling eyes)",
+   "grinning-face-with-sweat(grinning face with sweat)",
+   "grinning-squinting-face(grinning squinting face)",
+   "japanese-open-for-business-button(Japanese “open for business” button)"
+  ],
+  "u05-015": [
+   "2nd-place-medal(2nd place medal)"
+  ],
+  "u05-016": [
+   "balloon(balloon)",
+   "birthday-cake(birthday cake)",
+   "bouquet(bouquet)",
+   "party-popper(party popper)",
+   "partying-face(partying face)",
+   "wrapped-gift(wrapped gift)"
+  ],
+  "u05-017": [
+   "heavy-dollar-sign(heavy dollar sign)",
+   "money-bag(money bag)",
+   "money-with-wings(money with wings)"
+  ],
+  "u05-019": [
+   "station(station)",
+   "fuel-pump(fuel pump)"
+  ],
+  "u05-020": [
+   "beaming-face-with-smiling-eyes(beaming face with smiling eyes)",
+   "clapping-hands(clapping hands)",
+   "face-with-tongue(face with tongue)",
+   "grinning-face(grinning face)"
+  ],
+  "u05-021": [
+   "christmas-tree(Christmas tree)",
+   "deciduous-tree(deciduous tree)",
+   "evergreen-tree(evergreen tree)",
+   "palm-tree(palm tree)",
+   "tanabata-tree(tanabata tree)"
+  ],
+  "u05-022": [
+   "lungs(lungs)"
+  ],
+  "u05-025": [
+   "twelve-oclock(twelve o’clock)",
+   "twelve-thirty(twelve-thirty)"
+  ],
+  "u05-028": [
+   "elephant(elephant)"
+  ],
+  "u05-032": [
+   "leftwards-pushing-hand(leftwards pushing hand)",
+   "rightwards-pushing-hand(rightwards pushing hand)"
+  ],
+  "u05-034": [
+   "oncoming-fist(oncoming fist)",
+   "pound-banknote(pound banknote)"
+  ],
+  "u05-035": [
+   "man-shrugging(man shrugging)",
+   "person-shrugging(person shrugging)",
+   "woman-shrugging(woman shrugging)"
+  ],
+  "u05-037": [
+   "cup-with-straw(cup with straw)",
+   "plunger(plunger)",
+   "sake(sake)",
+   "teacup-without-handle(teacup without handle)"
+  ],
+  "u05-038": [
+   "on-arrow(ON! arrow)"
+  ],
+  "u05-040": [
+   "coin(coin)",
+   "euro-banknote(euro banknote)",
+   "face-with-monocle(face with monocle)",
+   "money-bag(money bag)"
+  ],
+  "u05-042": [
+   "woman(woman)",
+   "breast-feeding(breast-feeding)",
+   "female-sign(female sign)",
+   "high-heeled-shoe(high-heeled shoe)",
+   "old-woman(old woman)",
+   "pregnant-woman(pregnant woman)",
+   "woman-artist(woman artist)",
+   "woman-astronaut(woman astronaut)",
+   "woman-biking(woman biking)",
+   "woman-bouncing-ball(woman bouncing ball)"
+  ],
+  "u05-044": [
+   "dotted-line-face(dotted line face)"
+  ],
+  "u05-045": [
+   "man-gesturing-ok(man gesturing OK)",
+   "person-gesturing-ok(person gesturing OK)",
+   "woman-gesturing-ok(woman gesturing OK)"
+  ],
+  "u05-053": [
+   "pensive-face(pensive face)"
+  ],
+  "u05-054": [
+   "thread(thread)"
+  ],
+  "u05-055": [
+   "beating-heart(beating heart)",
+   "blue-heart(blue heart)",
+   "broken-heart(broken heart)",
+   "green-heart(green heart)",
+   "grey-heart(grey heart)",
+   "growing-heart(growing heart)",
+   "heart-decoration(heart decoration)",
+   "heart-suit(heart suit)",
+   "heart-with-arrow(heart with arrow)",
+   "heart-with-ribbon(heart with ribbon)"
+  ],
+  "u06-001": [
+   "wastebasket(wastebasket)"
+  ],
+  "u06-003": [
+   "keycap-7(keycap: 7)",
+   "seven-oclock(seven o’clock)",
+   "seven-thirty(seven-thirty)"
+  ],
+  "u06-004": [
+   "backhand-index-pointing-down(backhand index pointing down)",
+   "chart-decreasing(chart decreasing)",
+   "down-arrow(down arrow)",
+   "downwards-button(downwards button)",
+   "envelope-with-arrow(envelope with arrow)",
+   "fast-down-button(fast down button)",
+   "koala(koala)",
+   "palm-down-hand(palm down hand)",
+   "red-triangle-pointed-down(red triangle pointed down)",
+   "right-arrow-curving-down(right arrow curving down)"
+  ],
+  "u06-005": [
+   "beating-heart(beating heart)",
+   "blue-heart(blue heart)",
+   "bouquet(bouquet)",
+   "face-blowing-a-kiss(face blowing a kiss)",
+   "green-heart(green heart)",
+   "grey-heart(grey heart)",
+   "hand-with-index-finger-and-thumb-crossed(hand with index finger and thumb crossed)",
+   "heart-hands(heart hands)",
+   "heart-on-fire(heart on fire)",
+   "heart-with-arrow(heart with arrow)"
+  ],
+  "u06-006": [
+   "blue-book(blue book)",
+   "books(books)",
+   "green-book(green book)",
+   "open-book(open book)",
+   "orange-book(orange book)"
+  ],
+  "u06-010": [
+   "star(star)",
+   "dizzy(dizzy)",
+   "dotted-six-pointed-star(dotted six-pointed star)",
+   "eight-pointed-star(eight-pointed star)",
+   "glowing-star(glowing star)",
+   "man-singer(man singer)",
+   "night-with-stars(night with stars)",
+   "shooting-star(shooting star)",
+   "singer(singer)",
+   "sparkles(sparkles)"
+  ],
+  "u06-011": [
+   "high-voltage(high voltage)"
+  ],
+  "u06-017": [
+   "videocassette(videocassette)"
+  ],
+  "u06-019": [
+   "restroom(restroom)",
+   "mens-room(men’s room)",
+   "water-closet(water closet)",
+   "womens-room(women’s room)"
+  ],
+  "u06-025": [
+   "rabbit(rabbit)",
+   "rabbit-face(rabbit face)"
+  ],
+  "u06-027": [
+   "man-raising-hand(man raising hand)",
+   "palm-up-hand(palm up hand)",
+   "person-raising-hand(person raising hand)",
+   "woman-raising-hand(woman raising hand)"
+  ],
+  "u06-028": [
+   "flexed-biceps(flexed biceps)",
+   "mechanical-arm(mechanical arm)"
+  ],
+  "u06-029": [
+   "man-running(man running)",
+   "man-running-facing-right(man running: facing right)",
+   "person-running(person running)",
+   "person-running-facing-right(person running: facing right)",
+   "woman-running(woman running)",
+   "woman-running-facing-right(woman running: facing right)"
+  ],
+  "u06-030": [
+   "nail-polish(nail polish)"
+  ],
+  "u06-031": [
+   "ten-oclock(ten o’clock)",
+   "ten-thirty(ten-thirty)"
+  ],
+  "u06-033": [
+   "dog(dog)",
+   "bone(bone)",
+   "dog-face(dog face)",
+   "guide-dog(guide dog)",
+   "hot-dog(hot dog)",
+   "poodle(poodle)",
+   "service-dog(service dog)"
+  ],
+  "u06-036": [
+   "flute(flute)"
+  ],
+  "u06-039": [
+   "trophy(trophy)"
+  ],
+  "u06-044": [
+   "man-rowing-boat(man rowing boat)",
+   "person-rowing-boat(person rowing boat)",
+   "woman-rowing-boat(woman rowing boat)"
+  ],
+  "u06-047": [
+   "backhand-index-pointing-up(backhand index pointing up)",
+   "chart-increasing(chart increasing)",
+   "coat(coat)",
+   "cooking(cooking)",
+   "face-vomiting(face vomiting)",
+   "fast-up-button(fast up button)",
+   "index-pointing-up(index pointing up)",
+   "man-climbing(man climbing)",
+   "page-facing-up(page facing up)",
+   "palm-down-hand(palm down hand)"
+  ],
+  "u06-053": [
+   "eye-in-speech-bubble(eye in speech bubble)",
+   "left-speech-bubble(left speech bubble)",
+   "speech-balloon(speech balloon)"
+  ],
+  "u06-054": [
+   "five-oclock(five o’clock)",
+   "five-thirty(five-thirty)",
+   "folded-hands(folded hands)",
+   "keycap-5(keycap: 5)",
+   "leftwards-pushing-hand(leftwards pushing hand)",
+   "raised-hand(raised hand)",
+   "rightwards-pushing-hand(rightwards pushing hand)"
+  ],
+  "u06-055": [
+   "church(church)",
+   "cross-mark(cross mark)",
+   "cross-mark-button(cross mark button)",
+   "crossed-fingers(crossed fingers)",
+   "crossed-flags(crossed flags)",
+   "latin-cross(latin cross)",
+   "man-in-lotus-position(man in lotus position)",
+   "orthodox-cross(orthodox cross)",
+   "person-in-lotus-position(person in lotus position)",
+   "rescue-workers-helmet(rescue worker’s helmet)"
+  ],
+  "u07-002": [
+   "bikini(bikini)",
+   "briefs(briefs)",
+   "club-suit(club suit)",
+   "diamond-suit(diamond suit)",
+   "heart-suit(heart suit)",
+   "one-piece-swimsuit(one-piece swimsuit)",
+   "person-in-suit-levitating(person in suit levitating)",
+   "shorts(shorts)",
+   "spade-suit(spade suit)"
+  ],
+  "u07-003": [
+   "bank(bank)",
+   "atm-sign(ATM sign)",
+   "chart-increasing-with-yen(chart increasing with yen)",
+   "credit-card(credit card)",
+   "currency-exchange(currency exchange)",
+   "dollar-banknote(dollar banknote)",
+   "euro-banknote(euro banknote)",
+   "money-bag(money bag)",
+   "money-with-wings(money with wings)",
+   "pound-banknote(pound banknote)"
+  ],
+  "u07-004": [
+   "fish(fish)",
+   "fork-and-knife(fork and knife)",
+   "fork-and-knife-with-plate(fork and knife with plate)"
+  ],
+  "u07-005": [
+   "fly(fly)",
+   "airplane(airplane)",
+   "dove(dove)",
+   "kite(kite)",
+   "money-with-wings(money with wings)",
+   "wing(wing)"
+  ],
+  "u07-006": [
+   "airplane(airplane)",
+   "baggage-claim(baggage claim)",
+   "bullet-train(bullet train)",
+   "helicopter(helicopter)",
+   "locomotive(locomotive)",
+   "luggage(luggage)",
+   "metro(metro)",
+   "moai(moai)",
+   "railway-car(railway car)",
+   "rocket(rocket)"
+  ],
+  "u07-007": [
+   "sweat-droplets(sweat droplets)"
+  ],
+  "u07-008": [
+   "sun-behind-cloud(sun behind cloud)",
+   "sun-behind-large-cloud(sun behind large cloud)",
+   "sun-behind-rain-cloud(sun behind rain cloud)",
+   "sun-behind-small-cloud(sun behind small cloud)"
+  ],
+  "u07-010": [
+   "lotus(lotus)",
+   "relieved-face(relieved face)"
+  ],
+  "u07-011": [
+   "baby(baby)",
+   "boy(boy)",
+   "child(child)",
+   "girl(girl)",
+   "seedling(seedling)"
+  ],
+  "u07-012": [
+   "ice-cream(ice cream)",
+   "soft-ice-cream(soft ice cream)"
+  ],
+  "u07-013": [
+   "last-track-button(last track button)",
+   "next-track-button(next track button)"
+  ],
+  "u07-017": [
+   "palm-down-hand(palm down hand)"
+  ],
+  "u07-020": [
+   "anger-symbol(anger symbol)",
+   "atom-symbol(atom symbol)",
+   "baby-symbol(baby symbol)",
+   "japanese-symbol-for-beginner(Japanese symbol for beginner)",
+   "medical-symbol(medical symbol)",
+   "peace-symbol(peace symbol)",
+   "recycling-symbol(recycling symbol)",
+   "transgender-symbol(transgender symbol)",
+   "wheelchair-symbol(wheelchair symbol)"
+  ],
+  "u07-022": [
+   "inbox-tray(inbox tray)",
+   "incoming-envelope(incoming envelope)",
+   "mobile-phone-with-arrow(mobile phone with arrow)"
+  ],
+  "u07-023": [
+   "fork-and-knife-with-plate(fork and knife with plate)"
+  ],
+  "u07-024": [
+   "footprints(footprints)",
+   "man-walking(man walking)",
+   "man-walking-facing-right(man walking: facing right)",
+   "person-walking(person walking)",
+   "person-walking-facing-right(person walking: facing right)",
+   "woman-walking(woman walking)",
+   "woman-walking-facing-right(woman walking: facing right)"
+  ],
+  "u07-025": [
+   "inbox-tray(inbox tray)",
+   "keycap-0(keycap: 0)"
+  ],
+  "u07-026": [
+   "people-hugging(people hugging)"
+  ],
+  "u07-027": [
+   "ear(ear)",
+   "ear-of-corn(ear of corn)",
+   "ear-with-hearing-aid(ear with hearing aid)",
+   "sheaf-of-rice(sheaf of rice)"
+  ],
+  "u07-029": [
+   "fax-machine(fax machine)",
+   "slot-machine(slot machine)"
+  ],
+  "u07-030": [
+   "leftwards-pushing-hand(leftwards pushing hand)",
+   "rightwards-pushing-hand(rightwards pushing hand)"
+  ],
+  "u07-031": [
+   "cat-with-tears-of-joy(cat with tears of joy)",
+   "face-with-tears-of-joy(face with tears of joy)",
+   "grinning-face(grinning face)",
+   "grinning-face-with-smiling-eyes(grinning face with smiling eyes)",
+   "grinning-squinting-face(grinning squinting face)",
+   "rolling-on-the-floor-laughing(rolling on the floor laughing)"
+  ],
+  "u07-032": [
+   "divide(divide)",
+   "heavy-equals-sign(heavy equals sign)",
+   "minus(minus)",
+   "straight-ruler(straight ruler)",
+   "triangular-ruler(triangular ruler)"
+  ],
+  "u07-034": [
+   "face-savoring-food(face savoring food)",
+   "fork-and-knife(fork and knife)",
+   "fork-and-knife-with-plate(fork and knife with plate)",
+   "hamburger(hamburger)",
+   "spoon(spoon)"
+  ],
+  "u07-036": [
+   "ginger-root(ginger root)"
+  ],
+  "u07-038": [
+   "locked(locked)"
+  ],
+  "u07-040": [
+   "dagger(dagger)",
+   "fork-and-knife(fork and knife)",
+   "fork-and-knife-with-plate(fork and knife with plate)",
+   "kitchen-knife(kitchen knife)"
+  ],
+  "u07-042": [
+   "baby-bottle(baby bottle)",
+   "bubble-tea(bubble tea)",
+   "cow(cow)",
+   "cow-face(cow face)",
+   "glass-of-milk(glass of milk)",
+   "goat(goat)"
+  ],
+  "u07-044": [
+   "a-button-blood-type(A button (blood type))",
+   "ab-button-blood-type(AB button (blood type))",
+   "b-button-blood-type(B button (blood type))",
+   "o-button-blood-type(O button (blood type))"
+  ],
+  "u07-045": [
+   "man-running(man running)",
+   "man-running-facing-right(man running: facing right)",
+   "person-running(person running)",
+   "person-running-facing-right(person running: facing right)",
+   "woman-running(woman running)",
+   "woman-running-facing-right(woman running: facing right)"
+  ],
+  "u07-048": [
+   "birthday-cake(birthday cake)",
+   "candy(candy)",
+   "chocolate-bar(chocolate bar)",
+   "cookie(cookie)",
+   "cupcake(cupcake)",
+   "custard(custard)",
+   "dango(dango)",
+   "doughnut(doughnut)",
+   "ice-cream(ice cream)",
+   "lollipop(lollipop)"
+  ],
+  "u07-049": [
+   "drop-of-blood(drop of blood)",
+   "droplet(droplet)",
+   "palm-down-hand(palm down hand)",
+   "umbrella-with-rain-drops(umbrella with rain drops)"
+  ],
+  "u07-050": [
+   "keycap-3(keycap: 3)",
+   "love-you-gesture(love-you gesture)",
+   "ok-hand(OK hand)",
+   "three-oclock(three o’clock)",
+   "three-thirty(three-thirty)"
+  ],
+  "u07-051": [
+   "japanese-post-office(Japanese post office)",
+   "post-office(post office)",
+   "postal-horn(postal horn)",
+   "triangular-flag(triangular flag)"
+  ],
+  "u07-054": [
+   "egg(egg)",
+   "cooking(cooking)",
+   "hatching-chick(hatching chick)",
+   "nest-with-eggs(nest with eggs)"
+  ],
+  "u07-055": [
+   "barber-pole(barber pole)",
+   "carpentry-saw(carpentry saw)",
+   "cut-of-meat(cut of meat)",
+   "man-getting-haircut(man getting haircut)",
+   "person-getting-haircut(person getting haircut)",
+   "scissors(scissors)",
+   "woman-getting-haircut(woman getting haircut)"
+  ],
+  "u08-001": [
+   "medical-symbol(medical symbol)"
+  ],
+  "u08-003": [
+   "coin(coin)"
+  ],
+  "u08-007": [
+   "ear(ear)",
+   "eye(eye)",
+   "eyes(eyes)",
+   "mouth(mouth)",
+   "nose(nose)",
+   "skull(skull)",
+   "tongue(tongue)"
+  ],
+  "u08-009": [
+   "lying-face(lying face)"
+  ],
+  "u08-010": [
+   "label(label)"
+  ],
+  "u08-013": [
+   "bullseye(bullseye)"
+  ],
+  "u08-014": [
+   "backhand-index-pointing-down(backhand index pointing down)",
+   "backhand-index-pointing-left(backhand index pointing left)",
+   "backhand-index-pointing-right(backhand index pointing right)",
+   "backhand-index-pointing-up(backhand index pointing up)",
+   "call-me-hand(call me hand)",
+   "clapping-hands(clapping hands)",
+   "crossed-fingers(crossed fingers)",
+   "face-with-hand-over-mouth(face with hand over mouth)",
+   "face-with-open-eyes-and-hand-over-mouth(face with open eyes and hand over mouth)",
+   "folded-hands(folded hands)"
+  ],
+  "u08-015": [
+   "rat(rat)"
+  ],
+  "u08-020": [
+   "judge(judge)",
+   "man-judge(man judge)",
+   "man-police-officer(man police officer)",
+   "police-officer(police officer)",
+   "woman-judge(woman judge)",
+   "woman-police-officer(woman police officer)"
+  ],
+  "u08-021": [
+   "boy(boy)"
+  ],
+  "u08-022": [
+   "kimono(kimono)"
+  ],
+  "u08-024": [
+   "convenience-store(convenience store)",
+   "department-store(department store)",
+   "jar(jar)"
+  ],
+  "u08-026": [
+   "yin-yang(yin yang)"
+  ],
+  "u08-028": [
+   "fire(fire)",
+   "fire-engine(fire engine)",
+   "fire-extinguisher(fire extinguisher)",
+   "firecracker(firecracker)",
+   "firefighter(firefighter)",
+   "heart-on-fire(heart on fire)",
+   "man-firefighter(man firefighter)",
+   "woman-firefighter(woman firefighter)"
+  ],
+  "u08-029": [
+   "articulated-lorry(articulated lorry)",
+   "delivery-truck(delivery truck)",
+   "minibus(minibus)",
+   "sport-utility-vehicle(sport utility vehicle)",
+   "taxi(taxi)"
+  ],
+  "u08-031": [
+   "straight-ruler(straight ruler)"
+  ],
+  "u08-032": [
+   "1st-place-medal(1st place medal)",
+   "2nd-place-medal(2nd place medal)",
+   "3rd-place-medal(3rd place medal)",
+   "military-medal(military medal)",
+   "sports-medal(sports medal)"
+  ],
+  "u08-035": [
+   "brain(brain)",
+   "nerd-face(nerd face)"
+  ],
+  "u08-036": [
+   "leg(leg)",
+   "mechanical-leg(mechanical leg)",
+   "poultry-leg(poultry leg)"
+  ],
+  "u08-038": [
+   "singer(singer)",
+   "man-singer(man singer)",
+   "microphone(microphone)",
+   "woman-singer(woman singer)"
+  ],
+  "u08-039": [
+   "people-hugging(people hugging)",
+   "waving-hand(waving hand)"
+  ],
+  "u08-040": [
+   "keycap-9(keycap: 9)",
+   "nine-oclock(nine o’clock)",
+   "nine-thirty(nine-thirty)"
+  ],
+  "u08-042": [
+   "alien(alien)",
+   "alien-monster(alien monster)",
+   "ghost(ghost)",
+   "goblin(goblin)",
+   "octopus(octopus)",
+   "ogre(ogre)"
+  ],
+  "u08-043": [
+   "biting-lip(biting lip)",
+   "worried-face(worried face)"
+  ],
+  "u08-044": [
+   "down-right-arrow(down-right arrow)"
+  ],
+  "u08-046": [
+   "bear(bear)",
+   "honey-pot(honey pot)",
+   "koala(koala)",
+   "polar-bear(polar bear)",
+   "teddy-bear(teddy bear)"
+  ],
+  "u08-047": [
+   "cat-with-tears-of-joy(cat with tears of joy)",
+   "face-holding-back-tears(face holding back tears)",
+   "face-with-tears-of-joy(face with tears of joy)",
+   "rolling-on-the-floor-laughing(rolling on the floor laughing)",
+   "smiling-face-with-tear(smiling face with tear)"
+  ],
+  "u08-050": [
+   "bullseye(bullseye)"
+  ],
+  "u08-051": [
+   "bicycle(bicycle)"
+  ],
+  "u08-052": [
+   "hundred-points(hundred points)",
+   "oncoming-fist(oncoming fist)"
+  ],
+  "u08-053": [
+   "tiger(tiger)",
+   "tiger-face(tiger face)"
+  ],
+  "u08-054": [
+   "dna(dna)",
+   "jellyfish(jellyfish)",
+   "ring-buoy(ring buoy)"
+  ],
+  "u08-055": [
+   "thought-balloon(thought balloon)"
+  ],
+  "u08-057": [
+   "triangular-ruler(triangular ruler)"
+  ],
+  "u09-003": [
+   "ginger-root(ginger root)"
+  ],
+  "u09-004": [
+   "pinching-hand(pinching hand)"
+  ],
+  "u09-007": [
+   "parrot(parrot)"
+  ],
+  "u09-009": [
+   "drum(drum)",
+   "long-drum(long drum)",
+   "oil-drum(oil drum)"
+  ],
+  "u09-010": [
+   "man-bowing(man bowing)",
+   "person-bowing(person bowing)",
+   "woman-bowing(woman bowing)"
+  ],
+  "u09-011": [
+   "cool-button(COOL button)",
+   "face-with-tongue(face with tongue)",
+   "folding-hand-fan(folding hand fan)",
+   "smiling-face-with-sunglasses(smiling face with sunglasses)"
+  ],
+  "u09-012": [
+   "hospital(hospital)"
+  ],
+  "u09-013": [
+   "person(person)",
+   "construction-worker(construction worker)",
+   "disguised-face(disguised face)",
+   "man-fairy(man fairy)",
+   "man-getting-haircut(man getting haircut)",
+   "ninja(ninja)",
+   "older-person(older person)",
+   "person-biking(person biking)",
+   "person-bouncing-ball(person bouncing ball)",
+   "person-bowing(person bowing)"
+  ],
+  "u09-015": [
+   "bed(bed)",
+   "person-in-bed(person in bed)",
+   "sleeping-face(sleeping face)",
+   "sleepy-face(sleepy face)",
+   "yawning-face(yawning face)",
+   "zzz(ZZZ)"
+  ],
+  "u09-016": [
+   "coin(coin)",
+   "dollar-banknote(dollar banknote)",
+   "heavy-dollar-sign(heavy dollar sign)",
+   "money-bag(money bag)",
+   "money-with-wings(money with wings)"
+  ],
+  "u09-020": [
+   "four-leaf-clover(four leaf clover)",
+   "four-oclock(four o’clock)",
+   "four-thirty(four-thirty)",
+   "keycap-4(keycap: 4)"
+  ],
+  "u09-021": [
+   "butterfly(butterfly)",
+   "peacock(peacock)",
+   "pleading-face(pleading face)"
+  ],
+  "u09-022": [
+   "face-vomiting(face vomiting)",
+   "face-with-medical-mask(face with medical mask)",
+   "face-with-thermometer(face with thermometer)",
+   "nauseated-face(nauseated face)",
+   "pill(pill)",
+   "sneezing-face(sneezing face)",
+   "syringe(syringe)"
+  ],
+  "u09-023": [
+   "disappointed-face(disappointed face)",
+   "no-entry(no entry)",
+   "weary-face(weary face)"
+  ],
+  "u09-024": [
+   "couch-and-lamp(couch and lamp)",
+   "diya-lamp(diya lamp)",
+   "man-genie(man genie)",
+   "woman-genie(woman genie)"
+  ],
+  "u09-027": [
+   "2nd-place-medal(2nd place medal)",
+   "coin(coin)",
+   "grey-heart(grey heart)"
+  ],
+  "u09-028": [
+   "wood(wood)",
+   "axe(axe)"
+  ],
+  "u09-029": [
+   "astonished-face(astonished face)",
+   "money-bag(money bag)",
+   "tired-face(tired face)"
+  ],
+  "u09-033": [
+   "globe-with-meridians(globe with meridians)",
+   "wireless(wireless)"
+  ],
+  "u09-034": [
+   "chocolate-bar(chocolate bar)",
+   "cookie(cookie)",
+   "fondue(fondue)"
+  ],
+  "u09-035": [
+   "chart-increasing-with-yen(chart increasing with yen)"
+  ],
+  "u09-036": [
+   "kitchen-knife(kitchen knife)"
+  ],
+  "u09-039": [
+   "cook(cook)",
+   "man-cook(man cook)",
+   "woman-cook(woman cook)"
+  ],
+  "u09-041": [
+   "eight-oclock(eight o’clock)",
+   "eight-thirty(eight-thirty)",
+   "keycap-8(keycap: 8)",
+   "pool-8-ball(pool 8 ball)"
+  ],
+  "u09-044": [
+   "health-worker(health worker)",
+   "man-health-worker(man health worker)",
+   "woman-health-worker(woman health worker)"
+  ],
+  "u09-045": [
+   "bus-stop(bus stop)",
+   "hand-with-fingers-splayed(hand with fingers splayed)",
+   "horizontal-traffic-light(horizontal traffic light)",
+   "leftwards-pushing-hand(leftwards pushing hand)",
+   "raised-hand(raised hand)",
+   "rightwards-pushing-hand(rightwards pushing hand)",
+   "stop-button(stop button)",
+   "stop-sign(stop sign)",
+   "vertical-traffic-light(vertical traffic light)"
+  ],
+  "u09-046": [
+   "man-feeding-baby(man feeding baby)",
+   "santa-claus(Santa Claus)"
+  ],
+  "u09-049": [
+   "currency-exchange(currency exchange)"
+  ],
+  "u09-052": [
+   "potato(potato)",
+   "roasted-sweet-potato(roasted sweet potato)"
+  ],
+  "u09-053": [
+   "candy(candy)",
+   "chocolate-bar(chocolate bar)",
+   "lollipop(lollipop)"
+  ],
+  "u09-054": [
+   "man-beard(man: beard)",
+   "person-beard(person: beard)",
+   "woman-beard(woman: beard)"
+  ],
+  "u09-057": [
+   "military-helmet(military helmet)",
+   "ninja(ninja)"
+  ],
+  "u10-002": [
+   "umbrella(umbrella)",
+   "beach-with-umbrella(beach with umbrella)",
+   "closed-umbrella(closed umbrella)",
+   "umbrella-on-ground(umbrella on ground)",
+   "umbrella-with-rain-drops(umbrella with rain drops)"
+  ],
+  "u10-003": [
+   "balloon(balloon)",
+   "eye-in-speech-bubble(eye in speech bubble)",
+   "left-speech-bubble(left speech bubble)",
+   "right-anger-bubble(right anger bubble)",
+   "speech-balloon(speech balloon)",
+   "thought-balloon(thought balloon)"
+  ],
+  "u10-004": [
+   "children-crossing(children crossing)",
+   "horizontal-traffic-light(horizontal traffic light)",
+   "no-entry(no entry)",
+   "vertical-traffic-light(vertical traffic light)"
+  ],
+  "u10-006": [
+   "house(house)",
+   "derelict-house(derelict house)",
+   "house-with-garden(house with garden)",
+   "houses(houses)",
+   "hut(hut)",
+   "potted-plant(potted plant)"
+  ],
+  "u10-007": [
+   "chess-pawn(chess pawn)"
+  ],
+  "u10-008": [
+   "salt(salt)"
+  ],
+  "u10-009": [
+   "exploding-head(exploding head)",
+   "face-in-clouds(face in clouds)",
+   "head-shaking-horizontally(head shaking horizontally)",
+   "head-shaking-vertically(head shaking vertically)",
+   "speaking-head(speaking head)",
+   "woman-with-headscarf(woman with headscarf)"
+  ],
+  "u10-011": [
+   "military-medal(military medal)",
+   "sports-medal(sports medal)"
+  ],
+  "u10-014": [
+   "fallen-leaf(fallen leaf)"
+  ],
+  "u10-015": [
+   "cross-mark(cross mark)",
+   "multiply(multiply)"
+  ],
+  "u10-016": [
+   "fast-forward-button(fast-forward button)"
+  ],
+  "u10-017": [
+   "diya-lamp(diya lamp)",
+   "oil-drum(oil drum)"
+  ],
+  "u10-022": [
+   "bullet-train(bullet train)",
+   "high-speed-train(high-speed train)",
+   "man-running(man running)",
+   "man-running-facing-right(man running: facing right)",
+   "person-running(person running)",
+   "person-running-facing-right(person running: facing right)",
+   "woman-running(woman running)",
+   "woman-running-facing-right(woman running: facing right)"
+  ],
+  "u10-024": [
+   "hundred-points(hundred points)",
+   "musical-score(musical score)"
+  ],
+  "u10-026": [
+   "spiral-shell(spiral shell)"
+  ],
+  "u10-028": [
+   "necktie(necktie)",
+   "running-shirt(running shirt)",
+   "t-shirt(t-shirt)",
+   "womans-clothes(woman’s clothes)"
+  ],
+  "u10-031": [
+   "check-box-with-check(check box with check)",
+   "check-mark(check mark)",
+   "check-mark-button(check mark button)"
+  ],
+  "u10-032": [
+   "bell-pepper(bell pepper)",
+   "brown-mushroom(brown mushroom)",
+   "carrot(carrot)",
+   "cucumber(cucumber)",
+   "eggplant(eggplant)",
+   "pea-pod(pea pod)",
+   "peanuts(peanuts)",
+   "potato(potato)",
+   "tomato(tomato)"
+  ],
+  "u10-034": [
+   "panda(panda)",
+   "pine-decoration(pine decoration)"
+  ],
+  "u10-035": [
+   "bomb(bomb)",
+   "fire(fire)",
+   "flushed-face(flushed face)",
+   "folding-hand-fan(folding hand fan)",
+   "hot-beverage(hot beverage)",
+   "hot-dog(hot dog)",
+   "hot-face(hot face)",
+   "hot-pepper(hot pepper)",
+   "hot-springs(hot springs)",
+   "melting-face(melting face)"
+  ],
+  "u10-037": [
+   "coral(coral)"
+  ],
+  "u10-040": [
+   "accordion(accordion)",
+   "banjo(banjo)",
+   "control-knobs(control knobs)",
+   "drum(drum)",
+   "flute(flute)",
+   "guitar(guitar)",
+   "level-slider(level slider)",
+   "maracas(maracas)",
+   "microphone(microphone)",
+   "musical-keyboard(musical keyboard)"
+  ],
+  "u10-044": [
+   "deciduous-tree(deciduous tree)",
+   "evergreen-tree(evergreen tree)"
+  ],
+  "u10-045": [
+   "face-holding-back-tears(face holding back tears)",
+   "face-with-open-eyes-and-hand-over-mouth(face with open eyes and hand over mouth)",
+   "face-with-peeking-eye(face with peeking eye)",
+   "flushed-face(flushed face)",
+   "melting-face(melting face)",
+   "see-no-evil-monkey(see-no-evil monkey)"
+  ],
+  "u10-046": [
+   "hot-beverage(hot beverage)",
+   "sparkling-heart(sparkling heart)",
+   "sunrise(sunrise)",
+   "sunrise-over-mountains(sunrise over mountains)"
+  ],
+  "u10-048": [
+   "man-in-lotus-position(man in lotus position)",
+   "person-in-lotus-position(person in lotus position)",
+   "woman-in-lotus-position(woman in lotus position)"
+  ],
+  "u10-052": [
+   "anatomical-heart(anatomical heart)",
+   "cherries(cherries)",
+   "cut-of-meat(cut of meat)",
+   "downwards-button(downwards button)",
+   "hollow-red-circle(hollow red circle)",
+   "mahjong-red-dragon(mahjong red dragon)",
+   "red-apple(red apple)",
+   "red-circle(red circle)",
+   "red-envelope(red envelope)",
+   "red-exclamation-mark(red exclamation mark)"
+  ],
+  "u10-056": [
+   "scarf(scarf)"
+  ],
+  "u11-002": [
+   "crown(crown)"
+  ],
+  "u11-003": [
+   "fork-and-knife(fork and knife)"
+  ],
+  "u11-006": [
+   "man-shrugging(man shrugging)",
+   "person-shrugging(person shrugging)",
+   "woman-shrugging(woman shrugging)"
+  ],
+  "u11-007": [
+   "hourglass-done(hourglass done)",
+   "hourglass-not-done(hourglass not done)"
+  ],
+  "u11-011": [
+   "books(books)"
+  ],
+  "u11-013": [
+   "wheel(wheel)"
+  ],
+  "u11-017": [
+   "camera(camera)",
+   "camera-with-flash(camera with flash)",
+   "film-projector(film projector)",
+   "joystick(joystick)",
+   "radio(radio)",
+   "television(television)",
+   "video-camera(video camera)",
+   "video-game(video game)",
+   "videocassette(videocassette)"
+  ],
+  "u11-020": [
+   "ferris-wheel(ferris wheel)",
+   "playground-slide(playground slide)",
+   "roller-coaster(roller coaster)"
+  ],
+  "u11-023": [
+   "steaming-bowl(steaming bowl)"
+  ],
+  "u11-024": [
+   "anatomical-heart(anatomical heart)",
+   "long-drum(long drum)"
+  ],
+  "u11-026": [
+   "firecracker(firecracker)",
+   "popcorn(popcorn)"
+  ],
+  "u11-027": [
+   "fallen-leaf(fallen leaf)",
+   "four-leaf-clover(four leaf clover)",
+   "herb(herb)",
+   "japanese-symbol-for-beginner(Japanese symbol for beginner)",
+   "leaf-fluttering-in-wind(leaf fluttering in wind)",
+   "maple-leaf(maple leaf)"
+  ],
+  "u11-028": [
+   "backhand-index-pointing-right(backhand index pointing right)",
+   "chart-increasing(chart increasing)",
+   "left-arrow-curving-right(left arrow curving right)",
+   "magnifying-glass-tilted-right(magnifying glass tilted right)",
+   "man-in-manual-wheelchair-facing-right(man in manual wheelchair: facing right)",
+   "man-in-motorized-wheelchair-facing-right(man in motorized wheelchair: facing right)",
+   "man-kneeling-facing-right(man kneeling: facing right)",
+   "man-running-facing-right(man running: facing right)",
+   "man-walking-facing-right(man walking: facing right)",
+   "man-with-white-cane-facing-right(man with white cane: facing right)"
+  ],
+  "u11-030": [
+   "flushed-face(flushed face)",
+   "hot-face(hot face)",
+   "melting-face(melting face)",
+   "sun-with-face(sun with face)"
+  ],
+  "u11-034": [
+   "cookie(cookie)"
+  ],
+  "u11-035": [
+   "e-mail(e-mail)",
+   "envelope(envelope)",
+   "envelope-with-arrow(envelope with arrow)",
+   "inbox-tray(inbox tray)",
+   "incoming-envelope(incoming envelope)",
+   "love-letter(love letter)",
+   "outbox-tray(outbox tray)"
+  ],
+  "u11-036": [
+   "guard(guard)",
+   "man-guard(man guard)",
+   "woman-guard(woman guard)"
+  ],
+  "u11-040": [
+   "bouquet(bouquet)",
+   "calendar(calendar)",
+   "heart-with-arrow(heart with arrow)",
+   "kissing-face(kissing face)",
+   "kissing-face-with-closed-eyes(kissing face with closed eyes)",
+   "kissing-face-with-smiling-eyes(kissing face with smiling eyes)",
+   "lipstick(lipstick)",
+   "two-hearts(two hearts)"
+  ],
+  "u11-043": [
+   "heavy-equals-sign(heavy equals sign)"
+  ],
+  "u11-044": [
+   "hundred-points(hundred points)"
+  ],
+  "u11-045": [
+   "bowl-with-spoon(bowl with spoon)"
+  ],
+  "u11-046": [
+   "man-getting-haircut(man getting haircut)",
+   "person-getting-haircut(person getting haircut)",
+   "smiling-face-with-sunglasses(smiling face with sunglasses)",
+   "woman-getting-haircut(woman getting haircut)"
+  ],
+  "u11-047": [
+   "flat-shoe(flat shoe)"
+  ],
+  "u11-048": [
+   "straight-ruler(straight ruler)",
+   "triangular-ruler(triangular ruler)"
+  ],
+  "u11-050": [
+   "yin-yang(yin yang)"
+  ],
+  "u11-052": [
+   "dumpling(dumpling)"
+  ],
+  "u11-055": [
+   "person-in-bed(person in bed)",
+   "sleeping-face(sleeping face)",
+   "sleepy-face(sleepy face)",
+   "tired-face(tired face)",
+   "weary-face(weary face)",
+   "wheel(wheel)",
+   "yawning-face(yawning face)",
+   "zzz(ZZZ)"
+  ],
+  "u11-056": [
+   "man-juggling(man juggling)",
+   "person-juggling(person juggling)",
+   "woman-juggling(woman juggling)"
+  ],
+  "u12-003": [
+   "bread(bread)",
+   "bagel(bagel)",
+   "baguette-bread(baguette bread)",
+   "croissant(croissant)",
+   "flatbread(flatbread)",
+   "sandwich(sandwich)"
+  ],
+  "u12-005": [
+   "bus(bus)",
+   "bus-stop(bus stop)",
+   "minibus(minibus)",
+   "oncoming-bus(oncoming bus)",
+   "tram-car(tram car)",
+   "trolleybus(trolleybus)"
+  ],
+  "u12-006": [
+   "artist-palette(artist palette)",
+   "framed-picture(framed picture)"
+  ],
+  "u12-007": [
+   "man-cartwheeling(man cartwheeling)",
+   "person-cartwheeling(person cartwheeling)",
+   "woman-cartwheeling(woman cartwheeling)"
+  ],
+  "u12-008": [
+   "cinema(cinema)",
+   "film-frames(film frames)",
+   "film-projector(film projector)",
+   "movie-camera(movie camera)"
+  ],
+  "u12-009": [
+   "violin(violin)"
+  ],
+  "u12-011": [
+   "antenna-bars(antenna bars)",
+   "mobile-phone(mobile phone)",
+   "mobile-phone-off(mobile phone off)",
+   "mobile-phone-with-arrow(mobile phone with arrow)",
+   "no-mobile-phones(no mobile phones)",
+   "selfie(selfie)",
+   "telephone(telephone)",
+   "telephone-receiver(telephone receiver)",
+   "vibration-mode(vibration mode)"
+  ],
+  "u12-013": [
+   "teacher(teacher)",
+   "man-teacher(man teacher)",
+   "woman-teacher(woman teacher)"
+  ],
+  "u12-014": [
+   "puzzle-piece(puzzle piece)"
+  ],
+  "u12-016": [
+   "chair(chair)",
+   "seat(seat)"
+  ],
+  "u12-017": [
+   "monkey(monkey)",
+   "hear-no-evil-monkey(hear-no-evil monkey)",
+   "monkey-face(monkey face)",
+   "orangutan(orangutan)",
+   "see-no-evil-monkey(see-no-evil monkey)",
+   "speak-no-evil-monkey(speak-no-evil monkey)"
+  ],
+  "u12-019": [
+   "globe-showing-europe-africa(globe showing Europe-Africa)"
+  ],
+  "u12-020": [
+   "alembic(alembic)",
+   "amphora(amphora)",
+   "anchor(anchor)",
+   "balance-scale(balance scale)",
+   "bow-and-arrow(bow and arrow)",
+   "carpentry-saw(carpentry saw)",
+   "clamp(clamp)",
+   "crystal-ball(crystal ball)",
+   "fire(fire)",
+   "flashlight(flashlight)"
+  ],
+  "u12-021": [
+   "end-arrow(END arrow)"
+  ],
+  "u12-022": [
+   "loudspeaker(loudspeaker)"
+  ],
+  "u12-025": [
+   "anxious-face-with-sweat(anxious face with sweat)",
+   "blue-book(blue book)",
+   "blue-circle(blue circle)",
+   "blue-heart(blue heart)",
+   "blue-square(blue square)",
+   "blueberries(blueberries)",
+   "cold-face(cold face)",
+   "jeans(jeans)",
+   "large-blue-diamond(large blue diamond)",
+   "light-blue-heart(light blue heart)"
+  ],
+  "u12-026": [
+   "ticket(ticket)",
+   "admission-tickets(admission tickets)"
+  ],
+  "u12-027": [
+   "man(man)",
+   "construction-worker(construction worker)",
+   "male-sign(male sign)",
+   "man-artist(man artist)",
+   "man-astronaut(man astronaut)",
+   "man-biking(man biking)",
+   "man-bouncing-ball(man bouncing ball)",
+   "man-bowing(man bowing)",
+   "man-cartwheeling(man cartwheeling)",
+   "man-climbing(man climbing)"
+  ],
+  "u12-028": [
+   "face-vomiting(face vomiting)",
+   "man-bouncing-ball(man bouncing ball)",
+   "man-playing-handball(man playing handball)",
+   "person-bouncing-ball(person bouncing ball)",
+   "person-playing-handball(person playing handball)",
+   "woman-bouncing-ball(woman bouncing ball)",
+   "woman-playing-handball(woman playing handball)"
+  ],
+  "u12-029": [
+   "wrapped-gift(wrapped gift)"
+  ],
+  "u12-031": [
+   "nose(nose)",
+   "bullet-train(bullet train)",
+   "disguised-face(disguised face)",
+   "face-with-steam-from-nose(face with steam from nose)",
+   "pig-nose(pig nose)"
+  ],
+  "u12-032": [
+   "castle(castle)",
+   "post-office(post office)"
+  ],
+  "u12-033": [
+   "club-suit(club suit)",
+   "cocktail-glass(cocktail glass)",
+   "tropical-drink(tropical drink)",
+   "wine-glass(wine glass)"
+  ],
+  "u12-034": [
+   "national-park(national park)"
+  ],
+  "u12-035": [
+   "house(house)",
+   "house-with-garden(house with garden)"
+  ],
+  "u12-036": [
+   "information(information)"
+  ],
+  "u12-037": [
+   "rose(rose)"
+  ],
+  "u12-038": [
+   "rolling-on-the-floor-laughing(rolling on the floor laughing)"
+  ],
+  "u12-040": [
+   "eleven-oclock(eleven o’clock)",
+   "eleven-thirty(eleven-thirty)"
+  ],
+  "u12-041": [
+   "cooking(cooking)",
+   "sun(sun)",
+   "sun-with-face(sun with face)"
+  ],
+  "u12-043": [
+   "loudspeaker(loudspeaker)"
+  ],
+  "u12-044": [
+   "hundred-points(hundred points)"
+  ],
+  "u12-045": [
+   "dashing-away(dashing away)"
+  ],
+  "u12-046": [
+   "petri-dish(petri dish)"
+  ],
+  "u12-048": [
+   "placard(placard)"
+  ],
+  "u12-049": [
+   "ballet-shoes(ballet shoes)",
+   "folding-hand-fan(folding hand fan)",
+   "man-dancing(man dancing)",
+   "maracas(maracas)",
+   "mirror-ball(mirror ball)",
+   "woman-dancing(woman dancing)"
+  ],
+  "u12-052": [
+   "honeybee(honeybee)"
+  ],
+  "u12-055": [
+   "flexed-biceps(flexed biceps)"
+  ],
+  "u12-056": [
+   "face-with-thermometer(face with thermometer)"
+  ],
+  "u13-005": [
+   "up-arrow(up arrow)"
+  ],
+  "u13-006": [
+   "rainbow(rainbow)",
+   "rainbow-flag(rainbow flag)"
+  ],
+  "u13-008": [
+   "rock(rock)",
+   "curling-stone(curling stone)",
+   "man-climbing(man climbing)",
+   "man-singer(man singer)",
+   "oncoming-fist(oncoming fist)",
+   "person-climbing(person climbing)",
+   "safety-pin(safety pin)",
+   "singer(singer)",
+   "woman-climbing(woman climbing)",
+   "woman-singer(woman singer)"
+  ],
+  "u13-010": [
+   "pig(pig)",
+   "pig-face(pig face)"
+  ],
+  "u13-011": [
+   "bed(bed)",
+   "b-button-blood-type(B button (blood type))",
+   "person-in-bed(person in bed)",
+   "sleeping-face(sleeping face)"
+  ],
+  "u13-012": [
+   "man-getting-massage(man getting massage)",
+   "man-in-lotus-position(man in lotus position)",
+   "man-in-steamy-room(man in steamy room)",
+   "person-getting-massage(person getting massage)",
+   "person-in-lotus-position(person in lotus position)",
+   "person-in-steamy-room(person in steamy room)",
+   "pinched-fingers(pinched fingers)",
+   "woman-getting-massage(woman getting massage)",
+   "woman-in-lotus-position(woman in lotus position)",
+   "woman-in-steamy-room(woman in steamy room)"
+  ],
+  "u13-014": [
+   "panda(panda)"
+  ],
+  "u13-015": [
+   "call-me-hand(call me hand)",
+   "man-raising-hand(man raising hand)",
+   "palm-up-hand(palm up hand)",
+   "person-raising-hand(person raising hand)",
+   "woman-raising-hand(woman raising hand)"
+  ],
+  "u13-018": [
+   "pouring-liquid(pouring liquid)"
+  ],
+  "u13-021": [
+   "goat(goat)",
+   "capricorn(Capricorn)"
+  ],
+  "u13-022": [
+   "handbag(handbag)",
+   "clutch-bag(clutch bag)",
+   "purse(purse)"
+  ],
+  "u13-025": [
+   "boy(boy)"
+  ],
+  "u13-026": [
+   "sneezing-face(sneezing face)",
+   "syringe(syringe)"
+  ],
+  "u13-027": [
+   "man-mage(man mage)",
+   "play-button(play button)",
+   "play-or-pause-button(play or pause button)",
+   "playground-slide(playground slide)",
+   "woman-mage(woman mage)"
+  ],
+  "u13-028": [
+   "closed-mailbox-with-lowered-flag(closed mailbox with lowered flag)",
+   "closed-mailbox-with-raised-flag(closed mailbox with raised flag)",
+   "e-mail(e-mail)",
+   "envelope-with-arrow(envelope with arrow)",
+   "inbox-tray(inbox tray)",
+   "incoming-envelope(incoming envelope)",
+   "love-letter(love letter)",
+   "open-mailbox-with-lowered-flag(open mailbox with lowered flag)",
+   "open-mailbox-with-raised-flag(open mailbox with raised flag)",
+   "outbox-tray(outbox tray)"
+  ],
+  "u13-030": [
+   "kangaroo(kangaroo)"
+  ],
+  "u13-031": [
+   "anger-symbol(anger symbol)",
+   "angry-face(angry face)",
+   "man-frowning(man frowning)",
+   "man-pouting(man pouting)",
+   "person-frowning(person frowning)",
+   "person-pouting(person pouting)",
+   "salt(salt)",
+   "woman-frowning(woman frowning)",
+   "woman-pouting(woman pouting)"
+  ],
+  "u13-033": [
+   "anguished-face(anguished face)",
+   "frowning-face-with-open-mouth(frowning face with open mouth)",
+   "ghost(ghost)",
+   "man-vampire(man vampire)",
+   "man-zombie(man zombie)",
+   "ogre(ogre)",
+   "woman-vampire(woman vampire)",
+   "woman-zombie(woman zombie)"
+  ],
+  "u13-036": [
+   "nerd-face(nerd face)"
+  ],
+  "u13-037": [
+   "coin(coin)",
+   "purse(purse)"
+  ],
+  "u13-040": [
+   "toilet(toilet)",
+   "mens-room(men’s room)",
+   "plunger(plunger)",
+   "restroom(restroom)",
+   "roll-of-paper(roll of paper)",
+   "water-closet(water closet)",
+   "womens-room(women’s room)"
+  ],
+  "u13-044": [
+   "face-exhaling(face exhaling)",
+   "leaf-fluttering-in-wind(leaf fluttering in wind)",
+   "wind-face(wind face)"
+  ],
+  "u13-045": [
+   "name-badge(name badge)"
+  ],
+  "u13-047": [
+   "hot-dog(hot dog)"
+  ],
+  "u13-048": [
+   "crystal-ball(crystal ball)"
+  ],
+  "u13-050": [
+   "1st-place-medal(1st place medal)",
+   "coin(coin)",
+   "money-bag(money bag)",
+   "sports-medal(sports medal)"
+  ],
+  "u13-051": [
+   "ladder(ladder)",
+   "man-climbing(man climbing)",
+   "person-climbing(person climbing)",
+   "woman-climbing(woman climbing)"
+  ],
+  "u13-052": [
+   "hook(hook)",
+   "man-playing-handball(man playing handball)",
+   "palm-up-hand(palm up hand)",
+   "person-playing-handball(person playing handball)",
+   "woman-playing-handball(woman playing handball)"
+  ],
+  "u13-053": [
+   "chicken(chicken)",
+   "poultry-leg(poultry leg)"
+  ],
+  "u13-054": [
+   "japanese-service-charge-button(Japanese “service charge” button)",
+   "service-dog(service dog)"
+  ],
+  "u13-055": [
+   "sloth(sloth)"
+  ],
+  "u13-056": [
+   "baby-bottle(baby bottle)",
+   "bottle-with-popping-cork(bottle with popping cork)",
+   "lotion-bottle(lotion bottle)",
+   "sake(sake)"
+  ],
+  "u14-004": [
+   "thumbs-down(thumbs down)"
+  ],
+  "u14-005": [
+   "watch(watch)",
+   "see-no-evil-monkey(see-no-evil monkey)"
+  ],
+  "u14-008": [
+   "ping-pong(ping pong)"
+  ],
+  "u14-010": [
+   "light-blue-heart(light blue heart)",
+   "pink-heart(pink heart)"
+  ],
+  "u14-015": [
+   "ewe(ewe)"
+  ],
+  "u14-019": [
+   "handbag(handbag)",
+   "lady-beetle(lady beetle)",
+   "old-woman(old woman)",
+   "woman(woman)",
+   "woman-bald(woman: bald)",
+   "woman-curly-hair(woman: curly hair)",
+   "woman-red-hair(woman: red hair)",
+   "woman-white-hair(woman: white hair)",
+   "womans-clothes(woman’s clothes)"
+  ],
+  "u14-025": [
+   "frog(frog)"
+  ],
+  "u14-027": [
+   "pencil(pencil)",
+   "memo(memo)"
+  ],
+  "u14-028": [
+   "clapping-hands(clapping hands)"
+  ],
+  "u14-030": [
+   "hotel(hotel)",
+   "bed(bed)",
+   "bellhop-bell(bellhop bell)",
+   "couch-and-lamp(couch and lamp)",
+   "love-hotel(love hotel)",
+   "person-in-bed(person in bed)",
+   "shopping-bags(shopping bags)"
+  ],
+  "u14-032": [
+   "door(door)"
+  ],
+  "u14-034": [
+   "bubble-tea(bubble tea)",
+   "hot-beverage(hot beverage)",
+   "teacup-without-handle(teacup without handle)",
+   "teapot(teapot)"
+  ],
+  "u14-035": [
+   "brown-circle(brown circle)",
+   "brown-heart(brown heart)",
+   "brown-square(brown square)",
+   "hiking-boot(hiking boot)",
+   "mans-shoe(man’s shoe)"
+  ],
+  "u14-036": [
+   "down-arrow(down arrow)"
+  ],
+  "u14-042": [
+   "face-with-tears-of-joy(face with tears of joy)",
+   "rolling-on-the-floor-laughing(rolling on the floor laughing)",
+   "winking-face-with-tongue(winking face with tongue)"
+  ],
+  "u14-043": [
+   "exclamation-question-mark(exclamation question mark)",
+   "man-raising-hand(man raising hand)",
+   "person-raising-hand(person raising hand)",
+   "red-question-mark(red question mark)",
+   "white-question-mark(white question mark)",
+   "woman-raising-hand(woman raising hand)"
+  ],
+  "u14-044": [
+   "palm-up-hand(palm up hand)"
+  ],
+  "u14-047": [
+   "man-in-steamy-room(man in steamy room)",
+   "person-in-steamy-room(person in steamy room)",
+   "sun-with-face(sun with face)",
+   "woman-in-steamy-room(woman in steamy room)"
+  ],
+  "u14-048": [
+   "man-juggling(man juggling)",
+   "person-juggling(person juggling)",
+   "woman-juggling(woman juggling)"
+  ],
+  "u14-050": [
+   "ringed-planet(ringed planet)"
+  ],
+  "u14-051": [
+   "candle(candle)"
+  ],
+  "u14-052": [
+   "backpack(backpack)",
+   "clutch-bag(clutch bag)",
+   "handbag(handbag)",
+   "luggage(luggage)",
+   "money-bag(money bag)",
+   "shopping-bags(shopping bags)"
+  ],
+  "u14-054": [
+   "potted-plant(potted plant)"
+  ],
+  "u14-058": [
+   "beer-mug(beer mug)",
+   "speedboat(speedboat)"
+  ],
+  "u14-059": [
+   "head-shaking-vertically(head shaking vertically)",
+   "saluting-face(saluting face)",
+   "thumbs-up(thumbs up)"
+  ],
+  "u15-004": [
+   "turtle(turtle)"
+  ],
+  "u15-006": [
+   "bell-with-slash(bell with slash)",
+   "face-with-open-eyes-and-hand-over-mouth(face with open eyes and hand over mouth)",
+   "face-without-mouth(face without mouth)",
+   "muted-speaker(muted speaker)",
+   "shushing-face(shushing face)",
+   "speak-no-evil-monkey(speak-no-evil monkey)",
+   "zipper-mouth-face(zipper-mouth face)"
+  ],
+  "u15-010": [
+   "hundred-points(hundred points)"
+  ],
+  "u15-012": [
+   "flat-shoe(flat shoe)",
+   "high-heeled-shoe(high-heeled shoe)",
+   "hiking-boot(hiking boot)",
+   "mans-shoe(man’s shoe)",
+   "running-shoe(running shoe)",
+   "thong-sandal(thong sandal)",
+   "womans-boot(woman’s boot)",
+   "womans-sandal(woman’s sandal)"
+  ],
+  "u15-013": [
+   "wastebasket(wastebasket)"
+  ],
+  "u15-014": [
+   "bright-button(bright button)",
+   "candle(candle)",
+   "diya-lamp(diya lamp)",
+   "feather(feather)",
+   "firecracker(firecracker)",
+   "flashlight(flashlight)",
+   "horizontal-traffic-light(horizontal traffic light)",
+   "light-blue-heart(light blue heart)",
+   "light-bulb(light bulb)",
+   "light-rail(light rail)"
+  ],
+  "u15-016": [
+   "shower(shower)"
+  ],
+  "u15-018": [
+   "anxious-face-with-sweat(anxious face with sweat)",
+   "cloud-with-snow(cloud with snow)",
+   "coat(coat)",
+   "cold-face(cold face)",
+   "downcast-face-with-sweat(downcast face with sweat)",
+   "droplet(droplet)",
+   "face-with-medical-mask(face with medical mask)",
+   "grinning-face-with-sweat(grinning face with sweat)",
+   "ice(ice)",
+   "scarf(scarf)"
+  ],
+  "u15-021": [
+   "curling-stone(curling stone)",
+   "gem-stone(gem stone)",
+   "rock(rock)"
+  ],
+  "u15-022": [
+   "window(window)"
+  ],
+  "u15-025": [
+   "anger-symbol(anger symbol)",
+   "angry-face(angry face)",
+   "angry-face-with-horns(angry face with horns)",
+   "face-with-steam-from-nose(face with steam from nose)",
+   "goblin(goblin)",
+   "right-anger-bubble(right anger bubble)"
+  ],
+  "u15-026": [
+   "face-holding-back-tears(face holding back tears)",
+   "folded-hands(folded hands)",
+   "pleading-face(pleading face)"
+  ],
+  "u15-028": [
+   "downcast-face-with-sweat(downcast face with sweat)",
+   "sad-but-relieved-face(sad but relieved face)"
+  ],
+  "u15-029": [
+   "blossom(blossom)",
+   "bouquet(bouquet)",
+   "cactus(cactus)",
+   "cherry-blossom(cherry blossom)",
+   "chestnut(chestnut)",
+   "four-leaf-clover(four leaf clover)",
+   "herb(herb)",
+   "hibiscus(hibiscus)",
+   "hyacinth(hyacinth)",
+   "palm-tree(palm tree)"
+  ],
+  "u15-030": [
+   "page-facing-up(page facing up)",
+   "page-with-curl(page with curl)"
+  ],
+  "u15-032": [
+   "fearful-face(fearful face)"
+  ],
+  "u15-033": [
+   "crutch(crutch)",
+   "sos-button(SOS button)"
+  ],
+  "u15-034": [
+   "globe-showing-asia-australia(globe showing Asia-Australia)"
+  ],
+  "u15-038": [
+   "accordion(accordion)",
+   "ballot-box-with-ballot(ballot box with ballot)",
+   "bento-box(bento box)",
+   "beverage-box(beverage box)",
+   "card-file-box(card file box)",
+   "check-box-with-check(check box with check)",
+   "inbox-tray(inbox tray)",
+   "outbox-tray(outbox tray)",
+   "package(package)",
+   "takeout-box(takeout box)"
+  ],
+  "u15-040": [
+   "1st-place-medal(1st place medal)",
+   "2nd-place-medal(2nd place medal)",
+   "3rd-place-medal(3rd place medal)",
+   "place-of-worship(place of worship)"
+  ],
+  "u15-041": [
+   "persevering-face(persevering face)"
+  ],
+  "u15-043": [
+   "department-store(department store)"
+  ],
+  "u15-047": [
+   "airplane(airplane)",
+   "airplane-arrival(airplane arrival)",
+   "airplane-departure(airplane departure)",
+   "baggage-claim(baggage claim)",
+   "man-pilot(man pilot)",
+   "pilot(pilot)",
+   "small-airplane(small airplane)",
+   "woman-pilot(woman pilot)"
+  ],
+  "u15-048": [
+   "backhand-index-pointing-down(backhand index pointing down)",
+   "backhand-index-pointing-left(backhand index pointing left)",
+   "backhand-index-pointing-right(backhand index pointing right)",
+   "backhand-index-pointing-up(backhand index pointing up)",
+   "hook(hook)",
+   "hundred-points(hundred points)",
+   "index-pointing-up(index pointing up)"
+  ],
+  "u15-051": [
+   "articulated-lorry(articulated lorry)",
+   "delivery-truck(delivery truck)",
+   "fire-engine(fire engine)",
+   "pickup-truck(pickup truck)"
+  ],
+  "u15-052": [
+   "winking-face-with-tongue(winking face with tongue)"
+  ],
+  "u15-053": [
+   "spoon(spoon)",
+   "bowl-with-spoon(bowl with spoon)"
+  ],
+  "u15-055": [
+   "man-student(man student)",
+   "student(student)",
+   "woman-student(woman student)"
+  ],
+  "u15-058": [
+   "field-hockey(field hockey)"
+  ],
+  "u15-059": [
+   "bikini(bikini)",
+   "closed-umbrella(closed umbrella)",
+   "clutch-bag(clutch bag)",
+   "crown(crown)",
+   "dress(dress)",
+   "footprints(footprints)",
+   "glasses(glasses)",
+   "graduation-cap(graduation cap)",
+   "handbag(handbag)",
+   "high-heeled-shoe(high-heeled shoe)"
+  ],
+  "u16-002": [
+   "popcorn(popcorn)"
+  ],
+  "u16-004": [
+   "back-arrow(BACK arrow)",
+   "door(door)",
+   "face-holding-back-tears(face holding back tears)",
+   "raised-back-of-hand(raised back of hand)"
+  ],
+  "u16-005": [
+   "flexed-biceps(flexed biceps)",
+   "lion(lion)"
+  ],
+  "u16-007": [
+   "heart-decoration(heart decoration)",
+   "lab-coat(lab coat)",
+   "man-with-white-cane(man with white cane)",
+   "man-with-white-cane-facing-right(man with white cane: facing right)",
+   "person-with-white-cane(person with white cane)",
+   "person-with-white-cane-facing-right(person with white cane: facing right)",
+   "polar-bear(polar bear)",
+   "star(star)",
+   "tooth(tooth)",
+   "transgender-flag(transgender flag)"
+  ],
+  "u16-008": [
+   "leg(leg)"
+  ],
+  "u16-009": [
+   "part-alternation-mark(part alternation mark)"
+  ],
+  "u16-010": [
+   "axe(axe)",
+   "cut-of-meat(cut of meat)",
+   "man-getting-haircut(man getting haircut)",
+   "person-getting-haircut(person getting haircut)",
+   "woman-getting-haircut(woman getting haircut)"
+  ],
+  "u16-012": [
+   "biting-lip(biting lip)",
+   "face-blowing-a-kiss(face blowing a kiss)",
+   "kiss-mark(kiss mark)",
+   "kissing-cat(kissing cat)",
+   "kissing-face(kissing face)",
+   "kissing-face-with-smiling-eyes(kissing face with smiling eyes)",
+   "mouth(mouth)"
+  ],
+  "u16-016": [
+   "identification-card(identification card)"
+  ],
+  "u16-017": [
+   "deciduous-tree(deciduous tree)"
+  ],
+  "u16-020": [
+   "framed-picture(framed picture)"
+  ],
+  "u16-022": [
+   "man-gesturing-ok(man gesturing OK)",
+   "ok-button(OK button)",
+   "ok-hand(OK hand)",
+   "person-gesturing-ok(person gesturing OK)",
+   "saluting-face(saluting face)",
+   "woman-gesturing-ok(woman gesturing OK)"
+  ],
+  "u16-024": [
+   "alien(alien)",
+   "alien-monster(alien monster)"
+  ],
+  "u16-026": [
+   "cloud(cloud)",
+   "cloud-with-lightning(cloud with lightning)",
+   "cloud-with-lightning-and-rain(cloud with lightning and rain)",
+   "cloud-with-rain(cloud with rain)",
+   "cloud-with-snow(cloud with snow)",
+   "dashing-away(dashing away)",
+   "fog(fog)",
+   "sun-behind-cloud(sun behind cloud)",
+   "sun-behind-large-cloud(sun behind large cloud)",
+   "sun-behind-rain-cloud(sun behind rain cloud)"
+  ],
+  "u16-027": [
+   "envelope-with-arrow(envelope with arrow)"
+  ],
+  "u16-029": [
+   "dress(dress)",
+   "clutch-bag(clutch bag)",
+   "handbag(handbag)",
+   "high-heeled-shoe(high-heeled shoe)",
+   "purse(purse)",
+   "sari(sari)",
+   "womans-boot(woman’s boot)",
+   "womans-clothes(woman’s clothes)"
+  ],
+  "u16-032": [
+   "performing-arts(performing arts)"
+  ],
+  "u16-035": [
+   "globe-showing-americas(globe showing Americas)",
+   "globe-showing-asia-australia(globe showing Asia-Australia)",
+   "globe-showing-europe-africa(globe showing Europe-Africa)",
+   "globe-with-meridians(globe with meridians)",
+   "world-map(world map)"
+  ],
+  "u16-036": [
+   "ring(ring)",
+   "registered(registered)",
+   "ring-buoy(ring buoy)"
+  ],
+  "u16-039": [
+   "angry-face-with-horns(angry face with horns)",
+   "heart-decoration(heart decoration)",
+   "hyacinth(hyacinth)",
+   "purple-circle(purple circle)",
+   "purple-heart(purple heart)",
+   "purple-square(purple square)",
+   "smiling-face-with-horns(smiling face with horns)"
+  ],
+  "u16-040": [
+   "school(school)",
+   "backpack(backpack)",
+   "books(books)",
+   "bus(bus)",
+   "card-index(card index)",
+   "notebook-with-decorative-cover(notebook with decorative cover)",
+   "videocassette(videocassette)"
+  ],
+  "u16-041": [
+   "waving-hand(waving hand)"
+  ],
+  "u16-043": [
+   "luggage(luggage)"
+  ],
+  "u16-044": [
+   "globe-with-meridians(globe with meridians)"
+  ],
+  "u16-045": [
+   "balloon(balloon)",
+   "clinking-glasses(clinking glasses)",
+   "confetti-ball(confetti ball)",
+   "party-popper(party popper)",
+   "partying-face(partying face)"
+  ],
+  "u16-046": [
+   "speech-balloon(speech balloon)"
+  ],
+  "u16-048": [
+   "ginger-root(ginger root)",
+   "health-worker(health worker)",
+   "man-health-worker(man health worker)",
+   "red-apple(red apple)",
+   "woman-health-worker(woman health worker)"
+  ],
+  "u16-049": [
+   "cinema(cinema)",
+   "clapper-board(clapper board)",
+   "film-frames(film frames)",
+   "film-projector(film projector)",
+   "movie-camera(movie camera)",
+   "popcorn(popcorn)"
+  ],
+  "u16-050": [
+   "spider(spider)",
+   "spider-web(spider web)"
+  ],
+  "u16-051": [
+   "people-hugging(people hugging)"
+  ],
+  "u16-052": [
+   "wheel(wheel)",
+   "ferris-wheel(ferris wheel)",
+   "wheel-of-dharma(wheel of dharma)"
+  ],
+  "u16-053": [
+   "lemon(lemon)",
+   "lime(lime)"
+  ],
+  "u16-055": [
+   "construction-worker(construction worker)",
+   "man-construction-worker(man construction worker)",
+   "woman-construction-worker(woman construction worker)"
+  ],
+  "u17-001": [
+   "face-savoring-food(face savoring food)"
+  ],
+  "u17-003": [
+   "japanese-passing-grade-button(Japanese “passing grade” button)"
+  ],
+  "u17-005": [
+   "motorway(motorway)"
+  ],
+  "u17-008": [
+   "american-football(american football)",
+   "rugby-football(rugby football)",
+   "soccer-ball(soccer ball)"
+  ],
+  "u17-009": [
+   "man-in-steamy-room(man in steamy room)",
+   "mens-room(men’s room)",
+   "person-in-steamy-room(person in steamy room)",
+   "woman-in-steamy-room(woman in steamy room)",
+   "womens-room(women’s room)"
+  ],
+  "u17-011": [
+   "man-supervillain(man supervillain)",
+   "thumbs-down(thumbs down)",
+   "woman-supervillain(woman supervillain)"
+  ],
+  "u17-013": [
+   "mrs-claus(Mrs. Claus)",
+   "mx-claus(Mx Claus)",
+   "santa-claus(Santa Claus)"
+  ],
+  "u17-016": [
+   "palms-up-together(palms up together)"
+  ],
+  "u17-018": [
+   "artist-palette(artist palette)",
+   "framed-picture(framed picture)",
+   "performing-arts(performing arts)"
+  ],
+  "u17-019": [
+   "beverage-box(beverage box)",
+   "birthday-cake(birthday cake)",
+   "candy(candy)",
+   "chocolate-bar(chocolate bar)",
+   "cookie(cookie)",
+   "cupcake(cupcake)",
+   "custard(custard)",
+   "dango(dango)",
+   "doughnut(doughnut)",
+   "face-with-tongue(face with tongue)"
+  ],
+  "u17-023": [
+   "triangular-ruler(triangular ruler)"
+  ],
+  "u17-024": [
+   "fallen-leaf(fallen leaf)",
+   "moon-cake(moon cake)"
+  ],
+  "u17-025": [
+   "japanese-symbol-for-beginner(Japanese symbol for beginner)",
+   "oncoming-taxi(oncoming taxi)",
+   "taxi(taxi)",
+   "yellow-circle(yellow circle)",
+   "yellow-heart(yellow heart)",
+   "yellow-square(yellow square)"
+  ],
+  "u17-029": [
+   "chart-increasing-with-yen(chart increasing with yen)"
+  ],
+  "u17-037": [
+   "polar-bear(polar bear)"
+  ],
+  "u17-040": [
+   "repeat-single-button(repeat single button)"
+  ],
+  "u17-041": [
+   "church(church)",
+   "baby-angel(baby angel)",
+   "bell(bell)"
+  ],
+  "u17-042": [
+   "metro(metro)"
+  ],
+  "u17-044": [
+   "pen(pen)",
+   "black-nib(black nib)",
+   "fountain-pen(fountain pen)",
+   "locked-with-pen(locked with pen)"
+  ],
+  "u17-045": [
+   "calendar(calendar)",
+   "spiral-calendar(spiral calendar)",
+   "tear-off-calendar(tear-off calendar)"
+  ],
+  "u17-046": [
+   "leftwards-hand(leftwards hand)",
+   "leftwards-pushing-hand(leftwards pushing hand)",
+   "palm-up-hand(palm up hand)",
+   "pinched-fingers(pinched fingers)",
+   "rightwards-hand(rightwards hand)",
+   "rightwards-pushing-hand(rightwards pushing hand)"
+  ],
+  "u17-047": [
+   "shaking-face(shaking face)"
+  ],
+  "u17-052": [
+   "barber-pole(barber pole)",
+   "man-getting-haircut(man getting haircut)",
+   "person-getting-haircut(person getting haircut)",
+   "woman-getting-haircut(woman getting haircut)"
+  ],
+  "u17-053": [
+   "baguette-bread(baguette bread)",
+   "croissant(croissant)",
+   "french-fries(french fries)"
+  ],
+  "u17-056": [
+   "mirror(mirror)",
+   "mirror-ball(mirror ball)"
+  ],
+  "u18-001": [
+   "cityscape(cityscape)",
+   "cityscape-at-dusk(cityscape at dusk)",
+   "office-building(office building)"
+  ],
+  "u18-003": [
+   "wine-glass(wine glass)"
+  ],
+  "u18-005": [
+   "magnet(magnet)"
+  ],
+  "u18-006": [
+   "coffin(coffin)",
+   "expressionless-face(expressionless face)",
+   "flushed-face(flushed face)",
+   "headstone(headstone)",
+   "man-zombie(man zombie)",
+   "skull(skull)",
+   "skull-and-crossbones(skull and crossbones)",
+   "woman-zombie(woman zombie)"
+  ],
+  "u18-012": [
+   "face-with-diagonal-mouth(face with diagonal mouth)",
+   "man-shrugging(man shrugging)",
+   "person-shrugging(person shrugging)",
+   "woman-shrugging(woman shrugging)"
+  ],
+  "u18-016": [
+   "birthday-cake(birthday cake)",
+   "fish-cake-with-swirl(fish cake with swirl)",
+   "moon-cake(moon cake)",
+   "shortcake(shortcake)"
+  ],
+  "u18-020": [
+   "salt(salt)",
+   "squinting-face-with-tongue(squinting face with tongue)"
+  ],
+  "u18-021": [
+   "black-circle(black circle)",
+   "blue-circle(blue circle)",
+   "brown-circle(brown circle)",
+   "circled-m(circled M)",
+   "green-circle(green circle)",
+   "hollow-red-circle(hollow red circle)",
+   "orange-circle(orange circle)",
+   "purple-circle(purple circle)",
+   "record-button(record button)",
+   "red-circle(red circle)"
+  ],
+  "u18-022": [
+   "black-medium-square(black medium square)",
+   "speaker-medium-volume(speaker medium volume)",
+   "star(star)",
+   "white-medium-square(white medium square)"
+  ],
+  "u18-024": [
+   "bomb(bomb)"
+  ],
+  "u18-025": [
+   "hundred-points(hundred points)"
+  ],
+  "u18-026": [
+   "lion(lion)",
+   "leo(Leo)",
+   "seal(seal)"
+  ],
+  "u18-027": [
+   "hot-beverage(hot beverage)"
+  ],
+  "u18-029": [
+   "dashing-away(dashing away)"
+  ],
+  "u18-031": [
+   "cooking(cooking)"
+  ],
+  "u18-032": [
+   "pickup-truck(pickup truck)"
+  ],
+  "u18-033": [
+   "soft-ice-cream(soft ice cream)"
+  ],
+  "u18-036": [
+   "fish(fish)",
+   "blowfish(blowfish)",
+   "fish-cake-with-swirl(fish cake with swirl)",
+   "fishing-pole(fishing pole)",
+   "pisces(Pisces)",
+   "shark(shark)",
+   "tropical-fish(tropical fish)"
+  ],
+  "u18-038": [
+   "bicycle(bicycle)"
+  ],
+  "u18-039": [
+   "goblin(goblin)"
+  ],
+  "u18-040": [
+   "busts-in-silhouette(busts in silhouette)"
+  ],
+  "u18-043": [
+   "mens-room(men’s room)",
+   "restroom(restroom)",
+   "toilet(toilet)",
+   "toothbrush(toothbrush)",
+   "water-closet(water closet)",
+   "womens-room(women’s room)"
+  ],
+  "u18-045": [
+   "ferris-wheel(ferris wheel)",
+   "national-park(national park)",
+   "playground-slide(playground slide)",
+   "roller-coaster(roller coaster)"
+  ],
+  "u18-047": [
+   "hand-with-index-finger-and-thumb-crossed(hand with index finger and thumb crossed)"
+  ],
+  "u18-049": [
+   "ice-skate(ice skate)",
+   "roller-skate(roller skate)",
+   "skateboard(skateboard)"
+  ],
+  "u18-050": [
+   "confused-face(confused face)",
+   "ok-hand(OK hand)"
+  ],
+  "u18-051": [
+   "person-with-skullcap(person with skullcap)"
+  ],
+  "u18-052": [
+   "crying-cat(crying cat)",
+   "crying-face(crying face)",
+   "face-holding-back-tears(face holding back tears)",
+   "loudly-crying-face(loudly crying face)"
+  ],
+  "u18-053": [
+   "1st-place-medal(1st place medal)",
+   "first-quarter-moon(first quarter moon)",
+   "first-quarter-moon-face(first quarter moon face)"
+  ],
+  "u18-057": [
+   "briefcase(briefcase)",
+   "japanese-post-office(Japanese post office)",
+   "laptop(laptop)",
+   "man-office-worker(man office worker)",
+   "office-building(office building)",
+   "office-worker(office worker)",
+   "post-office(post office)",
+   "woman-office-worker(woman office worker)"
+  ],
+  "u19-002": [
+   "grinning-face-with-sweat(grinning face with sweat)",
+   "worried-face(worried face)"
+  ],
+  "u19-003": [
+   "mosquito(mosquito)",
+   "sneezing-face(sneezing face)"
+  ],
+  "u19-004": [
+   "desert-island(desert island)"
+  ],
+  "u19-005": [
+   "low-battery(low battery)"
+  ],
+  "u19-008": [
+   "american-football(american football)",
+   "bowl-with-spoon(bowl with spoon)",
+   "steaming-bowl(steaming bowl)"
+  ],
+  "u19-009": [
+   "carrot(carrot)"
+  ],
+  "u19-010": [
+   "leftwards-hand(leftwards hand)",
+   "rightwards-hand(rightwards hand)"
+  ],
+  "u19-013": [
+   "baggage-claim(baggage claim)"
+  ],
+  "u19-015": [
+   "artist-palette(artist palette)",
+   "bullseye(bullseye)",
+   "carousel-horse(carousel horse)",
+   "fireworks(fireworks)",
+   "fishing-pole(fishing pole)",
+   "game-die(game die)",
+   "performing-arts(performing arts)",
+   "radio(radio)",
+   "video-game(video game)"
+  ],
+  "u19-018": [
+   "american-football(american football)",
+   "baseball(baseball)",
+   "basketball(basketball)",
+   "bowling(bowling)",
+   "chequered-flag(chequered flag)",
+   "fishing-pole(fishing pole)",
+   "flag-in-hole(flag in hole)",
+   "horse-racing(horse racing)",
+   "man-biking(man biking)",
+   "man-mountain-biking(man mountain biking)"
+  ],
+  "u19-019": [
+   "footprints(footprints)",
+   "paw-prints(paw prints)"
+  ],
+  "u19-020": [
+   "palm-up-hand(palm up hand)"
+  ],
+  "u19-022": [
+   "man-mage(man mage)",
+   "woman-mage(woman mage)"
+  ],
+  "u19-023": [
+   "crown(crown)",
+   "prince(prince)"
+  ],
+  "u19-024": [
+   "beverage-box(beverage box)",
+   "cup-with-straw(cup with straw)"
+  ],
+  "u19-025": [
+   "notebook(notebook)",
+   "ledger(ledger)",
+   "notebook-with-decorative-cover(notebook with decorative cover)"
+  ],
+  "u19-027": [
+   "t-rex(T-Rex)",
+   "test-tube(test tube)"
+  ],
+  "u19-028": [
+   "no-entry(no entry)"
+  ],
+  "u19-029": [
+   "balance-scale(balance scale)",
+   "libra(Libra)",
+   "man-juggling(man juggling)",
+   "person-juggling(person juggling)",
+   "woman-juggling(woman juggling)"
+  ],
+  "u19-031": [
+   "robot(robot)"
+  ],
+  "u19-032": [
+   "seat(seat)",
+   "chair(chair)"
+  ],
+  "u19-033": [
+   "artist-palette(artist palette)"
+  ],
+  "u19-034": [
+   "alarm-clock(alarm clock)",
+   "eight-oclock(eight o’clock)",
+   "eight-thirty(eight-thirty)",
+   "eleven-oclock(eleven o’clock)",
+   "eleven-thirty(eleven-thirty)",
+   "five-oclock(five o’clock)",
+   "five-thirty(five-thirty)",
+   "four-oclock(four o’clock)",
+   "four-thirty(four-thirty)",
+   "hourglass-done(hourglass done)"
+  ],
+  "u19-035": [
+   "soccer-ball(soccer ball)"
+  ],
+  "u19-036": [
+   "eight-thirty(eight-thirty)",
+   "eleven-thirty(eleven-thirty)",
+   "five-thirty(five-thirty)",
+   "four-thirty(four-thirty)",
+   "nine-thirty(nine-thirty)",
+   "one-thirty(one-thirty)",
+   "seven-thirty(seven-thirty)",
+   "six-thirty(six-thirty)",
+   "ten-thirty(ten-thirty)",
+   "three-thirty(three-thirty)"
+  ],
+  "u19-037": [
+   "smiling-face-with-smiling-eyes(smiling face with smiling eyes)",
+   "smiling-face-with-tear(smiling face with tear)"
+  ],
+  "u19-038": [
+   "flushed-face(flushed face)",
+   "shaking-face(shaking face)",
+   "winking-face-with-tongue(winking face with tongue)",
+   "zany-face(zany face)"
+  ],
+  "u19-039": [
+   "alien(alien)",
+   "alien-monster(alien monster)",
+   "ghost(ghost)",
+   "goblin(goblin)",
+   "ogre(ogre)",
+   "pile-of-poo(pile of poo)",
+   "robot(robot)",
+   "skull(skull)",
+   "skull-and-crossbones(skull and crossbones)",
+   "troll(troll)"
+  ],
+  "u19-042": [
+   "coral(coral)",
+   "jellyfish(jellyfish)",
+   "sailboat(sailboat)",
+   "seal(seal)",
+   "spiral-shell(spiral shell)"
+  ],
+  "u19-053": [
+   "grinning-face-with-big-eyes(grinning face with big eyes)",
+   "leopard(leopard)",
+   "pleading-face(pleading face)",
+   "tiger(tiger)",
+   "tiger-face(tiger face)"
+  ],
+  "u19-055": [
+   "mouth(mouth)",
+   "anxious-face-with-sweat(anxious face with sweat)",
+   "face-with-diagonal-mouth(face with diagonal mouth)",
+   "face-with-hand-over-mouth(face with hand over mouth)",
+   "face-with-open-eyes-and-hand-over-mouth(face with open eyes and hand over mouth)",
+   "face-with-open-mouth(face with open mouth)",
+   "face-with-symbols-on-mouth(face with symbols on mouth)",
+   "face-without-mouth(face without mouth)",
+   "frowning-face-with-open-mouth(frowning face with open mouth)",
+   "grinning-cat(grinning cat)"
+  ],
+  "u20-002": [
+   "alembic(alembic)",
+   "test-tube(test tube)"
+  ],
+  "u20-010": [
+   "goal-net(goal net)",
+   "man-bouncing-ball(man bouncing ball)",
+   "person-bouncing-ball(person bouncing ball)",
+   "woman-bouncing-ball(woman bouncing ball)"
+  ],
+  "u20-012": [
+   "coin(coin)",
+   "pirate-flag(pirate flag)"
+  ],
+  "u20-013": [
+   "basket(basket)"
+  ],
+  "u20-014": [
+   "folded-hands(folded hands)",
+   "high-voltage(high voltage)",
+   "leftwards-pushing-hand(leftwards pushing hand)",
+   "raised-hand(raised hand)",
+   "rightwards-pushing-hand(rightwards pushing hand)",
+   "speaker-high-volume(speaker high volume)"
+  ],
+  "u20-015": [
+   "handshake(handshake)"
+  ],
+  "u20-016": [
+   "pleading-face(pleading face)"
+  ],
+  "u20-018": [
+   "green-apple(green apple)",
+   "pie(pie)",
+   "red-apple(red apple)"
+  ],
+  "u20-020": [
+   "new-moon(new moon)",
+   "sunglasses(sunglasses)"
+  ],
+  "u20-021": [
+   "sun(sun)",
+   "cityscape-at-dusk(cityscape at dusk)",
+   "sun-behind-cloud(sun behind cloud)",
+   "sun-behind-large-cloud(sun behind large cloud)",
+   "sun-behind-rain-cloud(sun behind rain cloud)",
+   "sun-behind-small-cloud(sun behind small cloud)",
+   "sun-with-face(sun with face)",
+   "sunflower(sunflower)",
+   "sunrise(sunrise)",
+   "sunrise-over-mountains(sunrise over mountains)"
+  ],
+  "u20-023": [
+   "coat(coat)",
+   "lab-coat(lab coat)"
+  ],
+  "u20-025": [
+   "mouse(mouse)",
+   "computer-mouse(computer mouse)",
+   "mouse-face(mouse face)",
+   "mouse-trap(mouse trap)"
+  ],
+  "u20-026": [
+   "lotus(lotus)",
+   "man-getting-haircut(man getting haircut)",
+   "mouth(mouth)",
+   "person-getting-haircut(person getting haircut)",
+   "rose(rose)",
+   "woman-getting-haircut(woman getting haircut)"
+  ],
+  "u20-029": [
+   "light-bulb(light bulb)"
+  ],
+  "u20-030": [
+   "face-with-hand-over-mouth(face with hand over mouth)",
+   "face-without-mouth(face without mouth)",
+   "hear-no-evil-monkey(hear-no-evil monkey)",
+   "japanese-secret-button(Japanese “secret” button)",
+   "ninja(ninja)",
+   "see-no-evil-monkey(see-no-evil monkey)",
+   "speak-no-evil-monkey(speak-no-evil monkey)",
+   "zipper-mouth-face(zipper-mouth face)"
+  ],
+  "u20-031": [
+   "clapping-hands(clapping hands)",
+   "office-building(office building)"
+  ],
+  "u20-033": [
+   "repeat-single-button(repeat single button)"
+  ],
+  "u20-035": [
+   "cityscape-at-dusk(cityscape at dusk)"
+  ],
+  "u20-036": [
+   "clapping-hands(clapping hands)",
+   "folding-hand-fan(folding hand fan)"
+  ],
+  "u20-037": [
+   "red-envelope(red envelope)",
+   "wrapped-gift(wrapped gift)"
+  ],
+  "u20-039": [
+   "crossed-fingers(crossed fingers)",
+   "red-envelope(red envelope)",
+   "saluting-face(saluting face)"
+  ],
+  "u20-040": [
+   "pouring-liquid(pouring liquid)"
+  ],
+  "u20-041": [
+   "parrot(parrot)",
+   "speech-balloon(speech balloon)"
+  ],
+  "u20-044": [
+   "knot(knot)"
+  ],
+  "u20-045": [
+   "man-juggling(man juggling)",
+   "person-juggling(person juggling)",
+   "woman-juggling(woman juggling)"
+  ],
+  "u20-046": [
+   "badger(badger)",
+   "bear(bear)",
+   "honey-pot(honey pot)",
+   "honeybee(honeybee)"
+  ],
+  "u20-047": [
+   "boy(boy)",
+   "child(child)",
+   "girl(girl)"
+  ],
+  "u20-051": [
+   "lotion-bottle(lotion bottle)"
+  ],
+  "u20-052": [
+   "trophy(trophy)"
+  ],
+  "u20-054": [
+   "pinching-hand(pinching hand)"
+  ],
+  "u21-003": [
+   "movie-camera(movie camera)",
+   "record-button(record button)"
+  ],
+  "u21-004": [
+   "butter(butter)"
+  ],
+  "u21-005": [
+   "ear-with-hearing-aid(ear with hearing aid)"
+  ],
+  "u21-007": [
+   "check-box-with-check(check box with check)",
+   "mobile-phone-off(mobile phone off)"
+  ],
+  "u21-008": [
+   "bell(bell)",
+   "broken-chain(broken chain)",
+   "broken-heart(broken heart)"
+  ],
+  "u21-009": [
+   "seal(seal)"
+  ],
+  "u21-011": [
+   "artist(artist)",
+   "artist-palette(artist palette)",
+   "man-artist(man artist)",
+   "woman-artist(woman artist)"
+  ],
+  "u21-015": [
+   "face-with-medical-mask(face with medical mask)",
+   "health-worker(health worker)",
+   "hospital(hospital)",
+   "lab-coat(lab coat)",
+   "man-health-worker(man health worker)",
+   "pill(pill)",
+   "stethoscope(stethoscope)",
+   "syringe(syringe)",
+   "woman-health-worker(woman health worker)",
+   "x-ray(x-ray)"
+  ],
+  "u21-019": [
+   "clinking-glasses(clinking glasses)",
+   "cocktail-glass(cocktail glass)",
+   "glass-of-milk(glass of milk)",
+   "magnifying-glass-tilted-left(magnifying glass tilted left)",
+   "magnifying-glass-tilted-right(magnifying glass tilted right)",
+   "pouring-liquid(pouring liquid)",
+   "tumbler-glass(tumbler glass)",
+   "wine-glass(wine glass)"
+  ],
+  "u21-022": [
+   "koala(koala)"
+  ],
+  "u21-027": [
+   "high-heeled-shoe(high-heeled shoe)"
+  ],
+  "u21-029": [
+   "bridge-at-night(bridge at night)"
+  ],
+  "u21-030": [
+   "radio(radio)",
+   "radio-button(radio button)"
+  ],
+  "u21-035": [
+   "ant(ant)",
+   "beetle(beetle)",
+   "bug(bug)",
+   "butterfly(butterfly)",
+   "cockroach(cockroach)",
+   "cricket(cricket)",
+   "fly(fly)",
+   "honeybee(honeybee)",
+   "lady-beetle(lady beetle)",
+   "mosquito(mosquito)"
+  ],
+  "u21-036": [
+   "banana(banana)",
+   "monkey(monkey)",
+   "monkey-face(monkey face)"
+  ],
+  "u21-041": [
+   "man-running(man running)",
+   "man-running-facing-right(man running: facing right)",
+   "person-running(person running)",
+   "person-running-facing-right(person running: facing right)",
+   "woman-running(woman running)",
+   "woman-running-facing-right(woman running: facing right)"
+  ],
+  "u21-042": [
+   "beaming-face-with-smiling-eyes(beaming face with smiling eyes)",
+   "cat-with-wry-smile(cat with wry smile)",
+   "face-savoring-food(face savoring food)",
+   "grimacing-face(grimacing face)",
+   "grinning-cat(grinning cat)",
+   "grinning-cat-with-smiling-eyes(grinning cat with smiling eyes)",
+   "grinning-face(grinning face)",
+   "grinning-face-with-big-eyes(grinning face with big eyes)",
+   "grinning-face-with-smiling-eyes(grinning face with smiling eyes)",
+   "grinning-face-with-sweat(grinning face with sweat)"
+  ],
+  "u21-044": [
+   "locked-with-pen(locked with pen)"
+  ],
+  "u21-046": [
+   "camera(camera)",
+   "camera-with-flash(camera with flash)",
+   "cinema(cinema)",
+   "movie-camera(movie camera)",
+   "selfie(selfie)",
+   "video-camera(video camera)"
+  ],
+  "u21-047": [
+   "light-bulb(light bulb)",
+   "thought-balloon(thought balloon)"
+  ],
+  "u21-050": [
+   "clutch-bag(clutch bag)",
+   "dress(dress)",
+   "handbag(handbag)",
+   "high-heeled-shoe(high-heeled shoe)",
+   "jeans(jeans)",
+   "lab-coat(lab coat)",
+   "mans-shoe(man’s shoe)",
+   "purse(purse)",
+   "running-shoe(running shoe)",
+   "t-shirt(t-shirt)"
+  ],
+  "u21-053": [
+   "canoe(canoe)",
+   "ferry(ferry)",
+   "man-rowing-boat(man rowing boat)",
+   "motor-boat(motor boat)",
+   "person-rowing-boat(person rowing boat)",
+   "sailboat(sailboat)",
+   "ship(ship)",
+   "speedboat(speedboat)",
+   "woman-rowing-boat(woman rowing boat)"
+  ],
+  "u21-056": [
+   "broken-heart(broken heart)"
+  ],
+  "u22-001": [
+   "hundred-points(hundred points)",
+   "zipper-mouth-face(zipper-mouth face)"
+  ],
+  "u22-004": [
+   "star-of-david(star of David)",
+   "synagogue(synagogue)"
+  ],
+  "u22-005": [
+   "yin-yang(yin yang)"
+  ],
+  "u22-006": [
+   "globe-showing-americas(globe showing Americas)",
+   "globe-showing-asia-australia(globe showing Asia-Australia)",
+   "globe-showing-europe-africa(globe showing Europe-Africa)",
+   "globe-with-meridians(globe with meridians)"
+  ],
+  "u22-008": [
+   "construction-worker(construction worker)",
+   "man-construction-worker(man construction worker)",
+   "sweat-droplets(sweat droplets)",
+   "woman-construction-worker(woman construction worker)"
+  ],
+  "u22-009": [
+   "broccoli(broccoli)",
+   "leafy-green(leafy green)"
+  ],
+  "u22-013": [
+   "soap(soap)",
+   "bubbles(bubbles)"
+  ],
+  "u22-016": [
+   "bell-with-slash(bell with slash)",
+   "confused-face(confused face)",
+   "expressionless-face(expressionless face)",
+   "hear-no-evil-monkey(hear-no-evil monkey)",
+   "hourglass-not-done(hourglass not done)",
+   "japanese-not-free-of-charge-button(Japanese “not free of charge” button)",
+   "man-facepalming(man facepalming)",
+   "man-gesturing-no(man gesturing NO)",
+   "no-bicycles(no bicycles)",
+   "no-entry(no entry)"
+  ],
+  "u22-017": [
+   "ear(ear)",
+   "hear-no-evil-monkey(hear-no-evil monkey)"
+  ],
+  "u22-018": [
+   "smiling-face-with-tear(smiling face with tear)"
+  ],
+  "u22-019": [
+   "dollar-banknote(dollar banknote)",
+   "euro-banknote(euro banknote)",
+   "money-with-wings(money with wings)",
+   "pound-banknote(pound banknote)",
+   "yen-banknote(yen banknote)"
+  ],
+  "u22-020": [
+   "magnet(magnet)"
+  ],
+  "u22-021": [
+   "grey-heart(grey heart)"
+  ],
+  "u22-023": [
+   "pear(pear)"
+  ],
+  "u22-024": [
+   "tokyo-tower(Tokyo tower)"
+  ],
+  "u22-026": [
+   "keycap-2(keycap: 2)",
+   "two-hearts(two hearts)",
+   "two-oclock(two o’clock)",
+   "two-hump-camel(two-hump camel)",
+   "two-thirty(two-thirty)"
+  ],
+  "u22-027": [
+   "coffin(coffin)",
+   "funeral-urn(funeral urn)",
+   "skull(skull)",
+   "skull-and-crossbones(skull and crossbones)"
+  ],
+  "u22-029": [
+   "no-one-under-eighteen(no one under eighteen)"
+  ],
+  "u22-030": [
+   "expressionless-face(expressionless face)",
+   "neutral-face(neutral face)",
+   "straight-ruler(straight ruler)"
+  ],
+  "u22-031": [
+   "onion(onion)"
+  ],
+  "u22-033": [
+   "umbrella-on-ground(umbrella on ground)"
+  ],
+  "u22-034": [
+   "billed-cap(billed cap)",
+   "graduation-cap(graduation cap)",
+   "person-with-skullcap(person with skullcap)"
+  ],
+  "u22-035": [
+   "ant(ant)",
+   "baby-chick(baby chick)",
+   "badger(badger)",
+   "bat(bat)",
+   "bear(bear)",
+   "beaver(beaver)",
+   "beetle(beetle)",
+   "bird(bird)",
+   "bison(bison)",
+   "black-cat(black cat)"
+  ],
+  "u22-036": [
+   "card-file-box(card file box)",
+   "card-index(card index)",
+   "card-index-dividers(card index dividers)",
+   "club-suit(club suit)",
+   "credit-card(credit card)",
+   "diamond-suit(diamond suit)",
+   "flower-playing-cards(flower playing cards)",
+   "heart-suit(heart suit)",
+   "identification-card(identification card)",
+   "joker(joker)"
+  ],
+  "u22-038": [
+   "anatomical-heart(anatomical heart)",
+   "beating-heart(beating heart)",
+   "black-heart(black heart)",
+   "blue-heart(blue heart)",
+   "broken-heart(broken heart)",
+   "brown-heart(brown heart)",
+   "face-blowing-a-kiss(face blowing a kiss)",
+   "green-heart(green heart)",
+   "grey-heart(grey heart)",
+   "growing-heart(growing heart)"
+  ],
+  "u22-039": [
+   "man-surfing(man surfing)",
+   "person-surfing(person surfing)",
+   "water-wave(water wave)",
+   "woman-surfing(woman surfing)"
+  ],
+  "u22-040": [
+   "bacon(bacon)",
+   "bagel(bagel)",
+   "bowl-with-spoon(bowl with spoon)",
+   "cooking(cooking)",
+   "croissant(croissant)",
+   "doughnut(doughnut)",
+   "egg(egg)",
+   "fork-and-knife(fork and knife)",
+   "pancakes(pancakes)",
+   "waffle(waffle)"
+  ],
+  "u22-041": [
+   "guide-dog(guide dog)",
+   "hamsa(hamsa)"
+  ],
+  "u22-042": [
+   "jeans(jeans)",
+   "t-shirt(t-shirt)"
+  ],
+  "u22-044": [
+   "hundred-points(hundred points)"
+  ],
+  "u22-049": [
+   "face-savoring-food(face savoring food)",
+   "full-moon(full moon)",
+   "full-moon-face(full moon face)",
+   "hundred-points(hundred points)",
+   "pregnant-man(pregnant man)",
+   "pregnant-person(pregnant person)"
+  ],
+  "u22-051": [
+   "red-apple(red apple)"
+  ],
+  "u22-052": [
+   "crutch(crutch)",
+   "face-with-head-bandage(face with head-bandage)"
+  ],
+  "u22-056": [
+   "brown-mushroom(brown mushroom)",
+   "cactus(cactus)",
+   "droplet(droplet)",
+   "high-voltage(high voltage)",
+   "honeybee(honeybee)",
+   "lady-beetle(lady beetle)",
+   "mount-fuji(mount fuji)",
+   "rainbow(rainbow)",
+   "snail(snail)",
+   "sunrise(sunrise)"
+  ],
+  "u22-058": [
+   "clipboard(clipboard)"
+  ],
+  "u23-002": [
+   "crocodile(crocodile)",
+   "leopard(leopard)",
+   "ram(ram)",
+   "tiger(tiger)",
+   "water-buffalo(water buffalo)"
+  ],
+  "u23-003": [
+   "dotted-line-face(dotted line face)",
+   "face-with-peeking-eye(face with peeking eye)",
+   "see-no-evil-monkey(see-no-evil monkey)"
+  ],
+  "u23-007": [
+   "blossom(blossom)",
+   "bouquet(bouquet)",
+   "cherry-blossom(cherry blossom)",
+   "flower-playing-cards(flower playing cards)",
+   "hibiscus(hibiscus)",
+   "hyacinth(hyacinth)",
+   "lotus(lotus)",
+   "rose(rose)",
+   "sunflower(sunflower)",
+   "tulip(tulip)"
+  ],
+  "u23-010": [
+   "christmas-tree(Christmas tree)",
+   "evergreen-tree(evergreen tree)",
+   "mrs-claus(Mrs. Claus)",
+   "mx-claus(Mx Claus)",
+   "santa-claus(Santa Claus)",
+   "wrapped-gift(wrapped gift)"
+  ],
+  "u23-011": [
+   "cloud-with-snow(cloud with snow)",
+   "skier(skier)",
+   "skis(skis)",
+   "sled(sled)",
+   "snow-capped-mountain(snow-capped mountain)",
+   "snowboarder(snowboarder)",
+   "snowflake(snowflake)",
+   "snowman(snowman)",
+   "snowman-without-snow(snowman without snow)"
+  ],
+  "u23-013": [
+   "crying-face(crying face)",
+   "face-blowing-a-kiss(face blowing a kiss)"
+  ],
+  "u23-014": [
+   "globe-showing-europe-africa(globe showing Europe-Africa)"
+  ],
+  "u23-018": [
+   "exploding-head(exploding head)"
+  ],
+  "u23-020": [
+   "chequered-flag(chequered flag)",
+   "crown(crown)",
+   "glowing-star(glowing star)",
+   "money-bag(money bag)",
+   "smiling-face-with-sunglasses(smiling face with sunglasses)",
+   "trophy(trophy)"
+  ],
+  "u23-021": [
+   "boxing-glove(boxing glove)",
+   "softball(softball)"
+  ],
+  "u23-023": [
+   "bell(bell)",
+   "bell-pepper(bell pepper)",
+   "bell-with-slash(bell with slash)",
+   "bellhop-bell(bellhop bell)",
+   "wind-chime(wind chime)"
+  ],
+  "u23-024": [
+   "drop-of-blood(drop of blood)",
+   "face-with-medical-mask(face with medical mask)",
+   "hospital(hospital)",
+   "medical-symbol(medical symbol)",
+   "pill(pill)",
+   "stethoscope(stethoscope)",
+   "syringe(syringe)"
+  ],
+  "u23-026": [
+   "elevator(elevator)",
+   "mountain-cableway(mountain cableway)",
+   "palm-up-hand(palm up hand)"
+  ],
+  "u23-027": [
+   "alien(alien)",
+   "alien-monster(alien monster)",
+   "angry-face-with-horns(angry face with horns)",
+   "baby-angel(baby angel)",
+   "crystal-ball(crystal ball)",
+   "dragon(dragon)",
+   "dragon-face(dragon face)",
+   "ghost(ghost)",
+   "goblin(goblin)",
+   "man-fairy(man fairy)"
+  ],
+  "u23-028": [
+   "speech-balloon(speech balloon)"
+  ],
+  "u23-029": [
+   "construction-worker(construction worker)",
+   "man-construction-worker(man construction worker)",
+   "woman-construction-worker(woman construction worker)"
+  ],
+  "u23-031": [
+   "man-running(man running)",
+   "man-running-facing-right(man running: facing right)",
+   "person-running(person running)",
+   "person-running-facing-right(person running: facing right)",
+   "woman-running(woman running)",
+   "woman-running-facing-right(woman running: facing right)"
+  ],
+  "u23-033": [
+   "ship(ship)",
+   "anchor(anchor)",
+   "passenger-ship(passenger ship)",
+   "trident-emblem(trident emblem)"
+  ],
+  "u23-034": [
+   "thought-balloon(thought balloon)"
+  ],
+  "u23-035": [
+   "grey-heart(grey heart)",
+   "light-blue-heart(light blue heart)",
+   "pink-heart(pink heart)"
+  ],
+  "u23-041": [
+   "open-hands(open hands)"
+  ],
+  "u23-042": [
+   "wolf(wolf)"
+  ],
+  "u23-043": [
+   "check-box-with-check(check box with check)",
+   "mobile-phone-off(mobile phone off)",
+   "palm-up-hand(palm up hand)"
+  ],
+  "u23-046": [
+   "aquarius(Aquarius)",
+   "cup-with-straw(cup with straw)",
+   "droplet(droplet)",
+   "man-playing-water-polo(man playing water polo)",
+   "non-potable-water(non-potable water)",
+   "person-playing-water-polo(person playing water polo)",
+   "potable-water(potable water)",
+   "pouring-liquid(pouring liquid)",
+   "shower(shower)",
+   "sweat-droplets(sweat droplets)"
+  ],
+  "u23-049": [
+   "cooked-rice(cooked rice)",
+   "curry-rice(curry rice)",
+   "rice-ball(rice ball)",
+   "rice-cracker(rice cracker)",
+   "sheaf-of-rice(sheaf of rice)"
+  ],
+  "u23-050": [
+   "japanese-here-button(Japanese “here” button)",
+   "man-raising-hand(man raising hand)",
+   "person-raising-hand(person raising hand)",
+   "woman-raising-hand(woman raising hand)"
+  ],
+  "u23-051": [
+   "closed-umbrella(closed umbrella)",
+   "cloud-with-lightning-and-rain(cloud with lightning and rain)",
+   "cloud-with-rain(cloud with rain)",
+   "rainbow(rainbow)",
+   "sun-behind-rain-cloud(sun behind rain cloud)",
+   "umbrella(umbrella)",
+   "umbrella-on-ground(umbrella on ground)",
+   "umbrella-with-rain-drops(umbrella with rain drops)"
+  ],
+  "u23-052": [
+   "pick(pick)",
+   "hair-pick(hair pick)",
+   "hammer-and-pick(hammer and pick)",
+   "man-raising-hand(man raising hand)",
+   "palm-down-hand(palm down hand)",
+   "person-raising-hand(person raising hand)",
+   "woman-raising-hand(woman raising hand)"
+  ],
+  "u24-004": [
+   "bank(bank)",
+   "building-construction(building construction)",
+   "castle(castle)",
+   "cityscape-at-dusk(cityscape at dusk)",
+   "classical-building(classical building)",
+   "construction-worker(construction worker)",
+   "convenience-store(convenience store)",
+   "department-store(department store)",
+   "factory(factory)",
+   "hospital(hospital)"
+  ],
+  "u24-009": [
+   "accordion(accordion)",
+   "flute(flute)",
+   "guitar(guitar)",
+   "long-drum(long drum)",
+   "maracas(maracas)",
+   "musical-keyboard(musical keyboard)",
+   "saxophone(saxophone)",
+   "trumpet(trumpet)",
+   "violin(violin)"
+  ],
+  "u24-012": [
+   "call-me-hand(call me hand)",
+   "mobile-phone-with-arrow(mobile phone with arrow)",
+   "sad-but-relieved-face(sad but relieved face)"
+  ],
+  "u24-016": [
+   "dollar-banknote(dollar banknote)",
+   "euro-banknote(euro banknote)",
+   "money-with-wings(money with wings)",
+   "musical-note(musical note)",
+   "musical-notes(musical notes)",
+   "musical-score(musical score)",
+   "pound-banknote(pound banknote)",
+   "spiral-notepad(spiral notepad)",
+   "yen-banknote(yen banknote)"
+  ],
+  "u24-017": [
+   "angry-face(angry face)",
+   "anguished-face(anguished face)",
+   "crying-face(crying face)",
+   "disappointed-face(disappointed face)",
+   "expressionless-face(expressionless face)",
+   "face-with-steam-from-nose(face with steam from nose)",
+   "loudly-crying-face(loudly crying face)",
+   "neutral-face(neutral face)",
+   "unamused-face(unamused face)",
+   "weary-face(weary face)"
+  ],
+  "u24-018": [
+   "japanese-dolls(Japanese dolls)",
+   "nesting-dolls(nesting dolls)"
+  ],
+  "u24-024": [
+   "dove(dove)",
+   "lotus(lotus)",
+   "man-in-lotus-position(man in lotus position)",
+   "peace-symbol(peace symbol)",
+   "person-in-lotus-position(person in lotus position)",
+   "relieved-face(relieved face)",
+   "victory-hand(victory hand)",
+   "woman-in-lotus-position(woman in lotus position)"
+  ],
+  "u24-025": [
+   "clapping-hands(clapping hands)",
+   "man-superhero(man superhero)",
+   "person-in-bed(person in bed)",
+   "red-envelope(red envelope)",
+   "saluting-face(saluting face)",
+   "sleeping-face(sleeping face)",
+   "sleepy-face(sleepy face)",
+   "sparkling-heart(sparkling heart)",
+   "thumbs-down(thumbs down)",
+   "thumbs-up(thumbs up)"
+  ],
+  "u24-026": [
+   "teddy-bear(teddy bear)",
+   "yo-yo(yo-yo)"
+  ],
+  "u24-032": [
+   "confetti-ball(confetti ball)",
+   "face-with-tongue(face with tongue)",
+   "maracas(maracas)",
+   "mirror-ball(mirror ball)",
+   "party-popper(party popper)",
+   "partying-face(partying face)",
+   "tropical-drink(tropical drink)",
+   "winking-face-with-tongue(winking face with tongue)",
+   "womans-hat(woman’s hat)"
+  ],
+  "u24-034": [
+   "man-shrugging(man shrugging)",
+   "person-shrugging(person shrugging)",
+   "woman-shrugging(woman shrugging)"
+  ],
+  "u24-035": [
+   "bikini(bikini)",
+   "pool-8-ball(pool 8 ball)"
+  ],
+  "u24-037": [
+   "atm-sign(ATM sign)",
+   "chart-increasing-with-yen(chart increasing with yen)",
+   "coin(coin)",
+   "credit-card(credit card)",
+   "currency-exchange(currency exchange)",
+   "dollar-banknote(dollar banknote)",
+   "euro-banknote(euro banknote)",
+   "gem-stone(gem stone)",
+   "hand-with-index-finger-and-thumb-crossed(hand with index finger and thumb crossed)",
+   "heavy-dollar-sign(heavy dollar sign)"
+  ],
+  "u24-038": [
+   "clipboard(clipboard)",
+   "no-entry(no entry)"
+  ],
+  "u24-039": [
+   "watermelon(watermelon)"
+  ],
+  "u24-041": [
+   "hamsa(hamsa)"
+  ],
+  "u24-042": [
+   "construction-worker(construction worker)",
+   "man-construction-worker(man construction worker)",
+   "mobile-phone-with-arrow(mobile phone with arrow)",
+   "woman-construction-worker(woman construction worker)"
+  ],
+  "u24-043": [
+   "child(child)"
+  ],
+  "u24-044": [
+   "baby-bottle(baby bottle)"
+  ],
+  "u24-045": [
+   "bikini(bikini)",
+   "man-swimming(man swimming)",
+   "person-swimming(person swimming)",
+   "ring-buoy(ring buoy)",
+   "woman-swimming(woman swimming)"
+  ],
+  "u24-047": [
+   "raising-hands(raising hands)"
+  ],
+  "u24-048": [
+   "rock(rock)"
+  ],
+  "u24-050": [
+   "cow(cow)",
+   "cow-face(cow face)",
+   "ear-of-corn(ear of corn)",
+   "ewe(ewe)",
+   "goat(goat)",
+   "horse(horse)",
+   "horse-face(horse face)",
+   "ox(ox)",
+   "pig(pig)",
+   "pig-face(pig face)"
+  ],
+  "u24-051": [
+   "clapping-hands(clapping hands)",
+   "mending-heart(mending heart)"
+  ],
+  "u24-054": [
+   "petri-dish(petri dish)"
+  ],
+  "u25-006": [
+   "writing-hand(writing hand)"
+  ],
+  "u25-008": [
+   "key(key)"
+  ],
+  "u25-010": [
+   "guard(guard)",
+   "frowning-face-with-open-mouth(frowning face with open mouth)",
+   "man-guard(man guard)",
+   "woman-guard(woman guard)"
+  ],
+  "u25-011": [
+   "expressionless-face(expressionless face)",
+   "neutral-face(neutral face)",
+   "unamused-face(unamused face)"
+  ],
+  "u25-015": [
+   "smiling-face-with-halo(smiling face with halo)"
+  ],
+  "u25-016": [
+   "door(door)"
+  ],
+  "u25-017": [
+   "bell(bell)",
+   "bell-with-slash(bell with slash)",
+   "ear(ear)",
+   "headphone(headphone)",
+   "loudspeaker(loudspeaker)",
+   "megaphone(megaphone)",
+   "microphone(microphone)",
+   "musical-note(musical note)",
+   "musical-notes(musical notes)",
+   "muted-speaker(muted speaker)"
+  ],
+  "u25-018": [
+   "broccoli(broccoli)"
+  ],
+  "u25-020": [
+   "snake(snake)",
+   "ophiuchus(Ophiuchus)"
+  ],
+  "u25-022": [
+   "thinking-face(thinking face)"
+  ],
+  "u25-026": [
+   "ferry(ferry)",
+   "passenger-ship(passenger ship)",
+   "ship(ship)"
+  ],
+  "u25-027": [
+   "bubbles(bubbles)",
+   "soap(soap)",
+   "toothbrush(toothbrush)"
+  ],
+  "u25-029": [
+   "eyes(eyes)"
+  ],
+  "u25-030": [
+   "baseball(baseball)",
+   "billed-cap(billed cap)"
+  ],
+  "u25-032": [
+   "cooking(cooking)",
+   "face-with-open-eyes-and-hand-over-mouth(face with open eyes and hand over mouth)",
+   "man-police-officer(man police officer)",
+   "police-officer(police officer)",
+   "sunrise-over-mountains(sunrise over mountains)",
+   "woman-police-officer(woman police officer)"
+  ],
+  "u25-036": [
+   "mountain(mountain)",
+   "man-climbing(man climbing)",
+   "man-mountain-biking(man mountain biking)",
+   "mount-fuji(mount fuji)",
+   "mountain-cableway(mountain cableway)",
+   "mountain-railway(mountain railway)",
+   "person-climbing(person climbing)",
+   "person-mountain-biking(person mountain biking)",
+   "snow-capped-mountain(snow-capped mountain)",
+   "volcano(volcano)"
+  ],
+  "u25-037": [
+   "black-cat(black cat)",
+   "black-circle(black circle)",
+   "black-flag(black flag)",
+   "black-heart(black heart)",
+   "black-large-square(black large square)",
+   "black-medium-square(black medium square)",
+   "black-medium-small-square(black medium-small square)",
+   "black-nib(black nib)",
+   "black-small-square(black small square)",
+   "black-square-button(black square button)"
+  ],
+  "u25-044": [
+   "kangaroo(kangaroo)"
+  ],
+  "u25-045": [
+   "avocado(avocado)",
+   "bacon(bacon)",
+   "baguette-bread(baguette bread)",
+   "beans(beans)",
+   "bell-pepper(bell pepper)",
+   "bento-box(bento box)",
+   "blueberries(blueberries)",
+   "bread(bread)",
+   "brown-mushroom(brown mushroom)",
+   "bubble-tea(bubble tea)"
+  ],
+  "u25-046": [
+   "notebook-with-decorative-cover(notebook with decorative cover)"
+  ],
+  "u25-047": [
+   "black-large-square(black large square)",
+   "black-medium-square(black medium square)",
+   "black-medium-small-square(black medium-small square)",
+   "black-small-square(black small square)",
+   "black-square-button(black square button)",
+   "blue-square(blue square)",
+   "brown-square(brown square)",
+   "cross-mark-button(cross mark button)",
+   "green-square(green square)",
+   "orange-square(orange square)"
+  ],
+  "u25-048": [
+   "girl(girl)"
+  ],
+  "u25-052": [
+   "plunger(plunger)"
+  ],
+  "u25-053": [
+   "cloud(cloud)",
+   "cloud-with-lightning(cloud with lightning)",
+   "cloud-with-rain(cloud with rain)",
+   "cloud-with-snow(cloud with snow)",
+   "cyclone(cyclone)",
+   "droplet(droplet)",
+   "fog(fog)",
+   "rainbow(rainbow)",
+   "snowflake(snowflake)",
+   "sun(sun)"
+  ],
+  "u25-054": [
+   "man-police-officer(man police officer)",
+   "oncoming-police-car(oncoming police car)",
+   "police-car(police car)",
+   "police-car-light(police car light)",
+   "police-officer(police officer)",
+   "woman-police-officer(woman police officer)"
+  ],
+  "u25-056": [
+   "fork-and-knife(fork and knife)",
+   "man-feeding-baby(man feeding baby)",
+   "person-feeding-baby(person feeding baby)",
+   "woman-feeding-baby(woman feeding baby)"
+  ],
+  "u25-057": [
+   "bullet-train(bullet train)",
+   "high-speed-train(high-speed train)",
+   "light-rail(light rail)",
+   "locomotive(locomotive)",
+   "mountain-railway(mountain railway)",
+   "railway-car(railway car)",
+   "railway-track(railway track)",
+   "station(station)",
+   "suspension-railway(suspension railway)",
+   "train(train)"
+  ],
+  "u25-058": [
+   "downcast-face-with-sweat(downcast face with sweat)",
+   "man-getting-massage(man getting massage)",
+   "persevering-face(persevering face)",
+   "person-getting-massage(person getting massage)",
+   "woman-getting-massage(woman getting massage)"
+  ],
+  "u26-001": [
+   "magnifying-glass-tilted-left(magnifying glass tilted left)",
+   "magnifying-glass-tilted-right(magnifying glass tilted right)"
+  ],
+  "u26-002": [
+   "chopsticks(chopsticks)",
+   "steaming-bowl(steaming bowl)",
+   "takeout-box(takeout box)"
+  ],
+  "u26-004": [
+   "keycap-6(keycap: 6)",
+   "six-oclock(six o’clock)",
+   "six-thirty(six-thirty)"
+  ],
+  "u26-005": [
+   "basket(basket)"
+  ],
+  "u26-009": [
+   "zipper-mouth-face(zipper-mouth face)"
+  ],
+  "u26-013": [
+   "purse(purse)",
+   "clutch-bag(clutch bag)",
+   "handbag(handbag)"
+  ],
+  "u26-016": [
+   "bow-and-arrow(bow and arrow)",
+   "folded-hands(folded hands)",
+   "man-bowing(man bowing)",
+   "person-bowing(person bowing)",
+   "woman-bowing(woman bowing)",
+   "wrapped-gift(wrapped gift)"
+  ],
+  "u26-018": [
+   "microphone(microphone)"
+  ],
+  "u26-021": [
+   "nose(nose)",
+   "pig-nose(pig nose)"
+  ],
+  "u26-024": [
+   "jar(jar)"
+  ],
+  "u26-027": [
+   "saluting-face(saluting face)"
+  ],
+  "u26-028": [
+   "man-tipping-hand(man tipping hand)",
+   "person-tipping-hand(person tipping hand)",
+   "woman-tipping-hand(woman tipping hand)"
+  ],
+  "u26-030": [
+   "non-potable-water(non-potable water)"
+  ],
+  "u26-031": [
+   "ring-buoy(ring buoy)"
+  ],
+  "u26-032": [
+   "abacus(abacus)"
+  ],
+  "u26-033": [
+   "baby(baby)",
+   "baby-angel(baby angel)",
+   "baby-bottle(baby bottle)",
+   "baby-chick(baby chick)",
+   "baby-symbol(baby symbol)",
+   "breast-feeding(breast-feeding)",
+   "front-facing-baby-chick(front-facing baby chick)",
+   "hatching-chick(hatching chick)",
+   "man-feeding-baby(man feeding baby)",
+   "person-feeding-baby(person feeding baby)"
+  ],
+  "u26-035": [
+   "zebra(zebra)"
+  ],
+  "u26-038": [
+   "anguished-face(anguished face)",
+   "face-with-hand-over-mouth(face with hand over mouth)",
+   "face-with-open-eyes-and-hand-over-mouth(face with open eyes and hand over mouth)",
+   "face-with-raised-eyebrow(face with raised eyebrow)",
+   "frowning-face-with-open-mouth(frowning face with open mouth)",
+   "shaking-face(shaking face)",
+   "wrapped-gift(wrapped gift)"
+  ],
+  "u26-039": [
+   "breast-feeding(breast-feeding)",
+   "mrs-claus(Mrs. Claus)",
+   "woman-feeding-baby(woman feeding baby)"
+  ],
+  "u26-040": [
+   "cup-with-straw(cup with straw)",
+   "soft-ice-cream(soft ice cream)",
+   "speaker-low-volume(speaker low volume)"
+  ],
+  "u26-041": [
+   "computer-disk(computer disk)",
+   "computer-mouse(computer mouse)",
+   "desktop-computer(desktop computer)",
+   "dvd(dvd)",
+   "floppy-disk(floppy disk)",
+   "keyboard(keyboard)",
+   "laptop(laptop)",
+   "man-technologist(man technologist)",
+   "optical-disk(optical disk)",
+   "printer(printer)"
+  ],
+  "u26-044": [
+   "palms-up-together(palms up together)"
+  ],
+  "u26-045": [
+   "long-drum(long drum)"
+  ],
+  "u26-048": [
+   "man-rowing-boat(man rowing boat)",
+   "person-rowing-boat(person rowing boat)",
+   "woman-rowing-boat(woman rowing boat)"
+  ],
+  "u26-049": [
+   "hundred-points(hundred points)"
+  ],
+  "u26-050": [
+   "black-large-square(black large square)",
+   "dodo(dodo)",
+   "hollow-red-circle(hollow red circle)",
+   "large-blue-diamond(large blue diamond)",
+   "large-orange-diamond(large orange diamond)",
+   "mammoth(mammoth)",
+   "white-large-square(white large square)",
+   "zany-face(zany face)"
+  ],
+  "u26-052": [
+   "cinema(cinema)",
+   "film-frames(film frames)",
+   "film-projector(film projector)",
+   "movie-camera(movie camera)"
+  ],
+  "u26-054": [
+   "ring-buoy(ring buoy)",
+   "safety-pin(safety pin)",
+   "safety-vest(safety vest)"
+  ],
+  "u26-057": [
+   "crying-face(crying face)",
+   "disappointed-face(disappointed face)",
+   "pensive-face(pensive face)"
+  ],
+  "u27-001": [
+   "goblin(goblin)"
+  ],
+  "u27-002": [
+   "atm-sign(ATM sign)",
+   "biohazard(biohazard)",
+   "divide(divide)",
+   "female-sign(female sign)",
+   "heavy-dollar-sign(heavy dollar sign)",
+   "heavy-equals-sign(heavy equals sign)",
+   "litter-in-bin-sign(litter in bin sign)",
+   "male-sign(male sign)",
+   "minus(minus)",
+   "multiply(multiply)"
+  ],
+  "u27-008": [
+   "globe-showing-asia-australia(globe showing Asia-Australia)",
+   "koala(koala)"
+  ],
+  "u27-010": [
+   "man-bouncing-ball(man bouncing ball)",
+   "man-mage(man mage)",
+   "person-bouncing-ball(person bouncing ball)",
+   "play-button(play button)",
+   "play-or-pause-button(play or pause button)",
+   "playground-slide(playground slide)",
+   "woman-bouncing-ball(woman bouncing ball)",
+   "woman-mage(woman mage)"
+  ],
+  "u27-011": [
+   "student(student)",
+   "man-student(man student)",
+   "woman-student(woman student)"
+  ],
+  "u27-013": [
+   "credit-card(credit card)",
+   "heavy-dollar-sign(heavy dollar sign)",
+   "money-with-wings(money with wings)"
+  ],
+  "u27-014": [
+   "bread(bread)"
+  ],
+  "u27-015": [
+   "beach-with-umbrella(beach with umbrella)",
+   "bikini(bikini)",
+   "dolphin(dolphin)",
+   "man-surfing(man surfing)",
+   "palm-tree(palm tree)",
+   "person-surfing(person surfing)",
+   "smiling-face-with-sunglasses(smiling face with sunglasses)",
+   "spiral-shell(spiral shell)",
+   "spouting-whale(spouting whale)",
+   "sun-with-face(sun with face)"
+  ],
+  "u27-017": [
+   "face-with-open-mouth(face with open mouth)"
+  ],
+  "u27-018": [
+   "crutch(crutch)",
+   "dango(dango)",
+   "field-hockey(field hockey)",
+   "ice-hockey(ice hockey)",
+   "lacrosse(lacrosse)",
+   "oden(oden)"
+  ],
+  "u27-021": [
+   "hair-pick(hair pick)",
+   "man-getting-haircut(man getting haircut)",
+   "person-getting-haircut(person getting haircut)",
+   "woman-getting-haircut(woman getting haircut)"
+  ],
+  "u27-023": [
+   "fork-and-knife(fork and knife)",
+   "fork-and-knife-with-plate(fork and knife with plate)"
+  ],
+  "u27-024": [
+   "bread(bread)"
+  ],
+  "u27-032": [
+   "key(key)",
+   "locked(locked)",
+   "locked-with-key(locked with key)",
+   "locked-with-pen(locked with pen)",
+   "old-key(old key)",
+   "unlocked(unlocked)"
+  ],
+  "u27-034": [
+   "folding-hand-fan(folding hand fan)"
+  ],
+  "u27-038": [
+   "registered(registered)"
+  ],
+  "u27-040": [
+   "flexed-biceps(flexed biceps)"
+  ],
+  "u27-043": [
+   "check-mark-button(check mark button)"
+  ],
+  "u27-044": [
+   "hole(hole)",
+   "flag-in-hole(flag in hole)"
+  ],
+  "u27-045": [
+   "globe-showing-americas(globe showing Americas)",
+   "globe-showing-asia-australia(globe showing Asia-Australia)",
+   "globe-showing-europe-africa(globe showing Europe-Africa)",
+   "globe-with-meridians(globe with meridians)"
+  ],
+  "u27-046": [
+   "confused-face(confused face)",
+   "man-bowing(man bowing)",
+   "person-bowing(person bowing)",
+   "woman-bowing(woman bowing)"
+  ],
+  "u27-049": [
+   "black-flag(black flag)",
+   "chequered-flag(chequered flag)",
+   "closed-mailbox-with-lowered-flag(closed mailbox with lowered flag)",
+   "closed-mailbox-with-raised-flag(closed mailbox with raised flag)",
+   "flag-in-hole(flag in hole)",
+   "open-mailbox-with-lowered-flag(open mailbox with lowered flag)",
+   "open-mailbox-with-raised-flag(open mailbox with raised flag)",
+   "pirate-flag(pirate flag)",
+   "rainbow-flag(rainbow flag)",
+   "transgender-flag(transgender flag)"
+  ],
+  "u27-050": [
+   "alarm-clock(alarm clock)",
+   "waving-hand(waving hand)"
+  ],
+  "u27-053": [
+   "eye(eye)",
+   "beaming-face-with-smiling-eyes(beaming face with smiling eyes)",
+   "eye-in-speech-bubble(eye in speech bubble)",
+   "eyes(eyes)",
+   "face-with-peeking-eye(face with peeking eye)",
+   "glasses(glasses)",
+   "goggles(goggles)",
+   "grinning-cat-with-smiling-eyes(grinning cat with smiling eyes)",
+   "grinning-face-with-smiling-eyes(grinning face with smiling eyes)",
+   "kissing-cat(kissing cat)"
+  ],
+  "u27-054": [
+   "crescent-moon(crescent moon)",
+   "first-quarter-moon(first quarter moon)",
+   "first-quarter-moon-face(first quarter moon face)",
+   "full-moon(full moon)",
+   "full-moon-face(full moon face)",
+   "last-quarter-moon(last quarter moon)",
+   "last-quarter-moon-face(last quarter moon face)",
+   "moon-cake(moon cake)",
+   "moon-viewing-ceremony(moon viewing ceremony)",
+   "new-moon(new moon)"
+  ],
+  "u28-001": [
+   "envelope-with-arrow(envelope with arrow)"
+  ],
+  "u28-002": [
+   "pie(pie)"
+  ],
+  "u28-004": [
+   "fire(fire)",
+   "heart-on-fire(heart on fire)",
+   "jellyfish(jellyfish)"
+  ],
+  "u28-005": [
+   "face-savoring-food(face savoring food)",
+   "fork-and-knife(fork and knife)"
+  ],
+  "u28-007": [
+   "nail-polish(nail polish)",
+   "pensive-face(pensive face)",
+   "unamused-face(unamused face)",
+   "yawning-face(yawning face)"
+  ],
+  "u28-010": [
+   "trade-mark(trade mark)"
+  ],
+  "u28-017": [
+   "train(train)",
+   "bullet-train(bullet train)",
+   "high-speed-train(high-speed train)",
+   "locomotive(locomotive)",
+   "railway-car(railway car)",
+   "railway-track(railway track)",
+   "station(station)"
+  ],
+  "u28-019": [
+   "map-of-japan(map of Japan)"
+  ],
+  "u28-021": [
+   "taxi(taxi)",
+   "oncoming-taxi(oncoming taxi)"
+  ],
+  "u28-022": [
+   "martial-arts-uniform(martial arts uniform)"
+  ],
+  "u28-024": [
+   "broken-heart(broken heart)",
+   "confounded-face(confounded face)",
+   "confused-face(confused face)",
+   "crying-cat(crying cat)",
+   "crying-face(crying face)",
+   "disappointed-face(disappointed face)",
+   "downcast-face-with-sweat(downcast face with sweat)",
+   "droplet(droplet)",
+   "face-holding-back-tears(face holding back tears)",
+   "frowning-face(frowning face)"
+  ],
+  "u28-030": [
+   "man-standing(man standing)",
+   "person-standing(person standing)",
+   "woman-standing(woman standing)"
+  ],
+  "u28-031": [
+   "dim-button(dim button)",
+   "low-battery(low battery)",
+   "speaker-low-volume(speaker low volume)"
+  ],
+  "u28-033": [
+   "aerial-tramway(aerial tramway)",
+   "articulated-lorry(articulated lorry)",
+   "automobile(automobile)",
+   "delivery-truck(delivery truck)",
+   "mountain-railway(mountain railway)",
+   "oncoming-automobile(oncoming automobile)",
+   "oncoming-police-car(oncoming police car)",
+   "pickup-truck(pickup truck)",
+   "police-car(police car)",
+   "police-car-light(police car light)"
+  ],
+  "u28-036": [
+   "coat(coat)",
+   "lab-coat(lab coat)"
+  ],
+  "u28-037": [
+   "cheese-wedge(cheese wedge)",
+   "fondue(fondue)",
+   "mouse-trap(mouse trap)",
+   "pizza(pizza)"
+  ],
+  "u28-041": [
+   "free-button(FREE button)",
+   "japanese-free-of-charge-button(Japanese “free of charge” button)",
+   "japanese-not-free-of-charge-button(Japanese “not free of charge” button)"
+  ],
+  "u28-042": [
+   "beating-heart(beating heart)",
+   "blue-heart(blue heart)",
+   "bouquet(bouquet)",
+   "face-blowing-a-kiss(face blowing a kiss)",
+   "green-heart(green heart)",
+   "grey-heart(grey heart)",
+   "hand-with-index-finger-and-thumb-crossed(hand with index finger and thumb crossed)",
+   "heart-hands(heart hands)",
+   "heart-on-fire(heart on fire)",
+   "heart-with-arrow(heart with arrow)"
+  ],
+  "u28-044": [
+   "elevator(elevator)"
+  ],
+  "u28-045": [
+   "baby-bottle(baby bottle)"
+  ],
+  "u28-046": [
+   "window(window)"
+  ],
+  "u28-049": [
+   "backhand-index-pointing-left(backhand index pointing left)",
+   "left-arrow(left arrow)",
+   "left-arrow-curving-right(left arrow curving right)",
+   "left-luggage(left luggage)",
+   "left-speech-bubble(left speech bubble)",
+   "leftwards-hand(leftwards hand)",
+   "magnifying-glass-tilted-left(magnifying glass tilted left)",
+   "reverse-button(reverse button)",
+   "right-arrow-curving-left(right arrow curving left)"
+  ],
+  "u28-050": [
+   "fax-machine(fax machine)"
+  ],
+  "u28-052": [
+   "blue-book(blue book)",
+   "books(books)",
+   "closed-book(closed book)",
+   "green-book(green book)",
+   "notebook-with-decorative-cover(notebook with decorative cover)",
+   "open-book(open book)",
+   "orange-book(orange book)"
+  ],
+  "u28-054": [
+   "man-raising-hand(man raising hand)",
+   "person-raising-hand(person raising hand)",
+   "woman-raising-hand(woman raising hand)"
+  ],
+  "u28-056": [
+   "foot(foot)",
+   "kick-scooter(kick scooter)",
+   "leg(leg)",
+   "mans-shoe(man’s shoe)",
+   "running-shoe(running shoe)"
+  ],
+  "u28-058": [
+   "bust-in-silhouette(bust in silhouette)"
+  ],
+  "u28-059": [
+   "cookie(cookie)",
+   "fortune-cookie(fortune cookie)"
+  ],
+  "u29-001": [
+   "crystal-ball(crystal ball)",
+   "magic-wand(magic wand)",
+   "man-elf(man elf)",
+   "man-mage(man mage)",
+   "sparkles(sparkles)",
+   "top-hat(top hat)",
+   "woman-elf(woman elf)",
+   "woman-mage(woman mage)"
+  ],
+  "u29-003": [
+   "busts-in-silhouette(busts in silhouette)"
+  ],
+  "u29-004": [
+   "baggage-claim(baggage claim)",
+   "left-luggage(left luggage)"
+  ],
+  "u29-006": [
+   "check-mark(check mark)",
+   "divide(divide)",
+   "heart-exclamation(heart exclamation)",
+   "heavy-dollar-sign(heavy dollar sign)",
+   "heavy-equals-sign(heavy equals sign)",
+   "hollow-red-circle(hollow red circle)",
+   "minus(minus)",
+   "rock(rock)"
+  ],
+  "u29-008": [
+   "cooking(cooking)"
+  ],
+  "u29-010": [
+   "handshake(handshake)"
+  ],
+  "u29-011": [
+   "leftwards-pushing-hand(leftwards pushing hand)",
+   "rightwards-pushing-hand(rightwards pushing hand)"
+  ],
+  "u29-016": [
+   "green-salad(green salad)",
+   "leafy-green(leafy green)"
+  ],
+  "u29-019": [
+   "passport-control(passport control)"
+  ],
+  "u29-020": [
+   "crutch(crutch)",
+   "ear-with-hearing-aid(ear with hearing aid)",
+   "rescue-workers-helmet(rescue worker’s helmet)"
+  ],
+  "u29-021": [
+   "magnifying-glass-tilted-left(magnifying glass tilted left)",
+   "magnifying-glass-tilted-right(magnifying glass tilted right)",
+   "microbe(microbe)",
+   "microscope(microscope)",
+   "satellite-antenna(satellite antenna)",
+   "telescope(telescope)",
+   "test-tube(test tube)"
+  ],
+  "u29-024": [
+   "water-pistol(water pistol)"
+  ],
+  "u29-026": [
+   "farmer(farmer)",
+   "cow(cow)",
+   "cow-face(cow face)",
+   "ear-of-corn(ear of corn)",
+   "ewe(ewe)",
+   "goat(goat)",
+   "horse(horse)",
+   "horse-face(horse face)",
+   "man-farmer(man farmer)",
+   "ox(ox)"
+  ],
+  "u29-029": [
+   "man-superhero(man superhero)",
+   "woman-superhero(woman superhero)"
+  ],
+  "u29-035": [
+   "man-getting-massage(man getting massage)",
+   "person-getting-massage(person getting massage)",
+   "woman-getting-massage(woman getting massage)"
+  ],
+  "u29-036": [
+   "ear-of-corn(ear of corn)",
+   "popcorn(popcorn)"
+  ],
+  "u29-037": [
+   "cat(cat)",
+   "black-cat(black cat)",
+   "cat-face(cat face)",
+   "cat-with-tears-of-joy(cat with tears of joy)",
+   "cat-with-wry-smile(cat with wry smile)",
+   "crying-cat(crying cat)",
+   "grinning-cat(grinning cat)",
+   "grinning-cat-with-smiling-eyes(grinning cat with smiling eyes)",
+   "kissing-cat(kissing cat)",
+   "leopard(leopard)"
+  ],
+  "u29-039": [
+   "recycling-symbol(recycling symbol)"
+  ],
+  "u29-040": [
+   "baggage-claim(baggage claim)",
+   "camera(camera)",
+   "mountain-railway(mountain railway)"
+  ],
+  "u29-043": [
+   "bridge-at-night(bridge at night)",
+   "glowing-star(glowing star)",
+   "kissing-face-with-smiling-eyes(kissing face with smiling eyes)",
+   "night-with-stars(night with stars)",
+   "person-in-bed(person in bed)",
+   "shooting-star(shooting star)",
+   "sleeping-face(sleeping face)",
+   "sleepy-face(sleepy face)",
+   "sparkling-heart(sparkling heart)",
+   "yawning-face(yawning face)"
+  ],
+  "u29-045": [
+   "airplane(airplane)",
+   "airplane-arrival(airplane arrival)",
+   "airplane-departure(airplane departure)",
+   "small-airplane(small airplane)"
+  ],
+  "u29-046": [
+   "lab-coat(lab coat)",
+   "magnifying-glass-tilted-left(magnifying glass tilted left)",
+   "magnifying-glass-tilted-right(magnifying glass tilted right)",
+   "microscope(microscope)",
+   "petri-dish(petri dish)",
+   "test-tube(test tube)"
+  ],
+  "u29-049": [
+   "no-one-under-eighteen(no one under eighteen)"
+  ],
+  "u29-050": [
+   "level-slider(level slider)"
+  ],
+  "u29-053": [
+   "face-savoring-food(face savoring food)",
+   "fork-and-knife(fork and knife)",
+   "hamburger(hamburger)",
+   "pizza(pizza)",
+   "poultry-leg(poultry leg)",
+   "weary-face(weary face)"
+  ],
+  "u29-055": [
+   "american-football(american football)"
+  ],
+  "u29-057": [
+   "telephone(telephone)",
+   "antenna-bars(antenna bars)",
+   "mobile-phone(mobile phone)",
+   "mobile-phone-off(mobile phone off)",
+   "mobile-phone-with-arrow(mobile phone with arrow)",
+   "no-mobile-phones(no mobile phones)",
+   "telephone-receiver(telephone receiver)",
+   "vibration-mode(vibration mode)"
+  ],
+  "u29-058": [
+   "dashing-away(dashing away)",
+   "face-exhaling(face exhaling)",
+   "no-smoking(no smoking)",
+   "prohibited(prohibited)"
+  ],
+  "u30-001": [
+   "thought-balloon(thought balloon)"
+  ],
+  "u30-002": [
+   "electric-plug(electric plug)",
+   "flashlight(flashlight)",
+   "high-voltage(high voltage)",
+   "light-bulb(light bulb)",
+   "railway-car(railway car)"
+  ],
+  "u30-003": [
+   "anguished-face(anguished face)",
+   "face-with-raised-eyebrow(face with raised eyebrow)",
+   "flushed-face(flushed face)",
+   "frowning-face-with-open-mouth(frowning face with open mouth)",
+   "pinched-fingers(pinched fingers)"
+  ],
+  "u30-004": [
+   "knot(knot)",
+   "necktie(necktie)"
+  ],
+  "u30-006": [
+   "sloth(sloth)"
+  ],
+  "u30-007": [
+   "rocket(rocket)",
+   "astronaut(astronaut)",
+   "man-astronaut(man astronaut)",
+   "woman-astronaut(woman astronaut)"
+  ],
+  "u30-008": [
+   "coral(coral)",
+   "dolphin(dolphin)",
+   "jellyfish(jellyfish)",
+   "man-surfing(man surfing)",
+   "octopus(octopus)",
+   "person-surfing(person surfing)",
+   "seal(seal)",
+   "spouting-whale(spouting whale)",
+   "water-wave(water wave)",
+   "whale(whale)"
+  ],
+  "u30-009": [
+   "anatomical-heart(anatomical heart)"
+  ],
+  "u30-010": [
+   "helicopter(helicopter)"
+  ],
+  "u30-012": [
+   "speak-no-evil-monkey(speak-no-evil monkey)",
+   "speaking-head(speaking head)"
+  ],
+  "u30-018": [
+   "tennis(tennis)",
+   "ping-pong(ping pong)",
+   "running-shoe(running shoe)"
+  ],
+  "u30-019": [
+   "ice(ice)",
+   "ice-cream(ice cream)",
+   "ice-hockey(ice hockey)",
+   "ice-skate(ice skate)",
+   "shaved-ice(shaved ice)",
+   "soft-ice-cream(soft ice cream)"
+  ],
+  "u30-027": [
+   "yin-yang(yin yang)"
+  ],
+  "u30-028": [
+   "japanese-dolls(Japanese dolls)",
+   "moon-cake(moon cake)"
+  ],
+  "u30-029": [
+   "toolbox(toolbox)"
+  ],
+  "u30-031": [
+   "derelict-house(derelict house)",
+   "empty-nest(empty nest)",
+   "hammer(hammer)",
+   "house(house)",
+   "house-with-garden(house with garden)",
+   "hut(hut)",
+   "nut-and-bolt(nut and bolt)",
+   "wrench(wrench)"
+  ],
+  "u30-035": [
+   "face-with-medical-mask(face with medical mask)",
+   "medical-symbol(medical symbol)",
+   "x-ray(x-ray)"
+  ],
+  "u30-036": [
+   "hamburger(hamburger)"
+  ],
+  "u30-042": [
+   "waving-hand(waving hand)"
+  ],
+  "u30-044": [
+   "face-with-hand-over-mouth(face with hand over mouth)",
+   "face-with-open-eyes-and-hand-over-mouth(face with open eyes and hand over mouth)",
+   "man-facepalming(man facepalming)",
+   "person-facepalming(person facepalming)",
+   "shaking-face(shaking face)",
+   "woman-facepalming(woman facepalming)"
+  ],
+  "u30-045": [
+   "fly(fly)",
+   "mosquito(mosquito)"
+  ],
+  "u30-047": [
+   "last-quarter-moon(last quarter moon)",
+   "last-quarter-moon-face(last quarter moon face)",
+   "last-track-button(last track button)"
+  ],
+  "u30-049": [
+   "amphora(amphora)",
+   "baby-bottle(baby bottle)",
+   "beer-mug(beer mug)",
+   "bottle-with-popping-cork(bottle with popping cork)",
+   "clinking-glasses(clinking glasses)",
+   "cocktail-glass(cocktail glass)",
+   "cup-with-straw(cup with straw)",
+   "glass-of-milk(glass of milk)",
+   "hot-beverage(hot beverage)",
+   "mate(mate)"
+  ],
+  "u30-055": [
+   "bright-button(bright button)",
+   "candle(candle)",
+   "diya-lamp(diya lamp)",
+   "feather(feather)",
+   "firecracker(firecracker)",
+   "flashlight(flashlight)",
+   "horizontal-traffic-light(horizontal traffic light)",
+   "light-blue-heart(light blue heart)",
+   "light-bulb(light bulb)",
+   "light-rail(light rail)"
+  ],
+  "u31-001": [
+   "necktie(necktie)"
+  ],
+  "u31-005": [
+   "control-knobs(control knobs)",
+   "passport-control(passport control)"
+  ],
+  "u31-012": [
+   "billed-cap(billed cap)",
+   "man-feeding-baby(man feeding baby)"
+  ],
+  "u31-013": [
+   "loudspeaker(loudspeaker)",
+   "speaker-high-volume(speaker high volume)"
+  ],
+  "u31-014": [
+   "basketball(basketball)",
+   "man-bouncing-ball(man bouncing ball)",
+   "person-bouncing-ball(person bouncing ball)",
+   "woman-bouncing-ball(woman bouncing ball)"
+  ],
+  "u31-015": [
+   "jeans(jeans)"
+  ],
+  "u31-017": [
+   "ant(ant)"
+  ],
+  "u31-023": [
+   "large-orange-diamond(large orange diamond)",
+   "orange-book(orange book)",
+   "orange-circle(orange circle)",
+   "orange-heart(orange heart)",
+   "orange-square(orange square)",
+   "small-orange-diamond(small orange diamond)",
+   "tangerine(tangerine)"
+  ],
+  "u31-024": [
+   "anger-symbol(anger symbol)",
+   "angry-face(angry face)",
+   "cocktail-glass(cocktail glass)",
+   "confounded-face(confounded face)",
+   "face-with-steam-from-nose(face with steam from nose)",
+   "face-with-symbols-on-mouth(face with symbols on mouth)",
+   "right-anger-bubble(right anger bubble)",
+   "salt(salt)",
+   "weary-face(weary face)"
+  ],
+  "u31-025": [
+   "cat(cat)",
+   "cat-face(cat face)",
+   "dog(dog)",
+   "dog-face(dog face)",
+   "hamster(hamster)",
+   "rabbit(rabbit)",
+   "rabbit-face(rabbit face)"
+  ],
+  "u31-027": [
+   "bubbles(bubbles)"
+  ],
+  "u31-028": [
+   "middle-finger(middle finger)"
+  ],
+  "u31-033": [
+   "face-blowing-a-kiss(face blowing a kiss)",
+   "face-with-open-mouth(face with open mouth)",
+   "heart-hands(heart hands)",
+   "index-pointing-at-the-viewer(index pointing at the viewer)",
+   "kissing-face(kissing face)",
+   "love-you-gesture(love-you gesture)",
+   "smiling-face-with-hearts(smiling face with hearts)",
+   "waving-hand(waving hand)"
+  ],
+  "u31-040": [
+   "dotted-line-face(dotted line face)",
+   "expressionless-face(expressionless face)",
+   "face-with-diagonal-mouth(face with diagonal mouth)",
+   "face-with-rolling-eyes(face with rolling eyes)",
+   "man-shrugging(man shrugging)",
+   "man-tipping-hand(man tipping hand)",
+   "nail-polish(nail polish)",
+   "neutral-face(neutral face)",
+   "person-shrugging(person shrugging)",
+   "person-tipping-hand(person tipping hand)"
+  ],
+  "u31-041": [
+   "house(house)",
+   "house-with-garden(house with garden)"
+  ],
+  "u31-046": [
+   "anxious-face-with-sweat(anxious face with sweat)",
+   "biting-lip(biting lip)",
+   "fearful-face(fearful face)",
+   "sad-but-relieved-face(sad but relieved face)",
+   "worried-face(worried face)"
+  ],
+  "u31-056": [
+   "man-bowing(man bowing)",
+   "person-bowing(person bowing)",
+   "woman-bowing(woman bowing)"
+  ],
+  "u31-058": [
+   "writing-hand(writing hand)"
+  ],
+  "u32-002": [
+   "ring(ring)"
+  ],
+  "u32-005": [
+   "envelope(envelope)",
+   "envelope-with-arrow(envelope with arrow)",
+   "incoming-envelope(incoming envelope)",
+   "red-envelope(red envelope)"
+  ],
+  "u32-006": [
+   "american-football(american football)",
+   "baseball(baseball)",
+   "basketball(basketball)",
+   "bowling(bowling)",
+   "confetti-ball(confetti ball)",
+   "cricket-game(cricket game)",
+   "crystal-ball(crystal ball)",
+   "field-hockey(field hockey)",
+   "lacrosse(lacrosse)",
+   "man-bouncing-ball(man bouncing ball)"
+  ],
+  "u32-008": [
+   "battery(battery)",
+   "low-battery(low battery)"
+  ],
+  "u32-011": [
+   "man(man)",
+   "man-bald(man: bald)",
+   "man-curly-hair(man: curly hair)",
+   "man-red-hair(man: red hair)",
+   "man-white-hair(man: white hair)",
+   "old-man(old man)",
+   "old-woman(old woman)",
+   "older-person(older person)",
+   "person(person)",
+   "person-bald(person: bald)"
+  ],
+  "u32-016": [
+   "brain(brain)"
+  ],
+  "u32-018": [
+   "thought-balloon(thought balloon)"
+  ],
+  "u32-019": [
+   "face-without-mouth(face without mouth)",
+   "neutral-face(neutral face)"
+  ],
+  "u32-021": [
+   "cooking(cooking)"
+  ],
+  "u32-023": [
+   "pinching-hand(pinching hand)"
+  ],
+  "u32-028": [
+   "first-quarter-moon(first quarter moon)",
+   "first-quarter-moon-face(first quarter moon face)",
+   "last-quarter-moon(last quarter moon)",
+   "last-quarter-moon-face(last quarter moon face)"
+  ],
+  "u32-030": [
+   "round-pushpin(round pushpin)"
+  ],
+  "u32-031": [
+   "feather(feather)"
+  ],
+  "u32-032": [
+   "man-rowing-boat(man rowing boat)",
+   "person-rowing-boat(person rowing boat)",
+   "speedboat(speedboat)",
+   "woman-rowing-boat(woman rowing boat)"
+  ],
+  "u32-037": [
+   "b-button-blood-type(B button (blood type))"
+  ],
+  "u32-039": [
+   "kite(kite)"
+  ],
+  "u32-040": [
+   "tomato(tomato)"
+  ],
+  "u32-041": [
+   "scarf(scarf)"
+  ],
+  "u32-043": [
+   "water-wave(water wave)",
+   "waving-hand(waving hand)"
+  ],
+  "u32-044": [
+   "billed-cap(billed cap)",
+   "construction-worker(construction worker)",
+   "cowboy-hat-face(cowboy hat face)",
+   "graduation-cap(graduation cap)",
+   "man-construction-worker(man construction worker)",
+   "partying-face(partying face)",
+   "person-with-skullcap(person with skullcap)",
+   "rescue-workers-helmet(rescue worker’s helmet)",
+   "top-hat(top hat)",
+   "woman-construction-worker(woman construction worker)"
+  ],
+  "u32-047": [
+   "file-cabinet(file cabinet)",
+   "newspaper(newspaper)",
+   "page-facing-up(page facing up)",
+   "page-with-curl(page with curl)",
+   "red-paper-lantern(red paper lantern)",
+   "roll-of-paper(roll of paper)",
+   "rolled-up-newspaper(rolled-up newspaper)",
+   "scissors(scissors)",
+   "scroll(scroll)"
+  ],
+  "u32-050": [
+   "lab-coat(lab coat)",
+   "microscope(microscope)",
+   "test-tube(test tube)"
+  ],
+  "u32-053": [
+   "cherry-blossom(cherry blossom)",
+   "honeybee(honeybee)",
+   "hyacinth(hyacinth)"
+  ],
+  "u32-056": [
+   "nesting-dolls(nesting dolls)"
+  ],
+  "u32-058": [
+   "beaming-face-with-smiling-eyes(beaming face with smiling eyes)",
+   "birthday-cake(birthday cake)",
+   "face-with-tears-of-joy(face with tears of joy)",
+   "grinning-face(grinning face)",
+   "grinning-face-with-big-eyes(grinning face with big eyes)",
+   "grinning-face-with-smiling-eyes(grinning face with smiling eyes)",
+   "grinning-squinting-face(grinning squinting face)",
+   "man-cartwheeling(man cartwheeling)",
+   "partying-face(partying face)",
+   "person-cartwheeling(person cartwheeling)"
+  ]
+ },
+ "none": [
+  "fourteenth",
+  "season",
+  "worth",
+  "area",
+  "lend",
+  "tourist",
+  "mile",
+  "example",
+  "aim",
+  "chew",
+  "reply",
+  "achieve",
+  "depend",
+  "honor",
+  "rude",
+  "thief",
+  "junk",
+  "activity",
+  "captain",
+  "brave",
+  "still",
+  "happen",
+  "sixteen",
+  "thirteenth",
+  "heaven",
+  "neither",
+  "toward(s)",
+  "pupil",
+  "fantastic",
+  "dare",
+  "should",
+  "connect",
+  "hobby",
+  "wear",
+  "memory",
+  "include",
+  "tonight",
+  "difference",
+  "seventeenth",
+  "strategy",
+  "uncle",
+  "complain",
+  "effort",
+  "grammar",
+  "essay",
+  "abroad",
+  "cough",
+  "join",
+  "without",
+  "only",
+  "destroy",
+  "deep",
+  "elder",
+  "weekday",
+  "bush",
+  "company",
+  "want",
+  "kilometer",
+  "environment",
+  "thirtieth",
+  "lesson",
+  "attention",
+  "anymore",
+  "lap",
+  "early",
+  "value",
+  "review",
+  "eastern",
+  "outside",
+  "December",
+  "tutor",
+  "design",
+  "worse",
+  "everywhere",
+  "impossible",
+  "topic",
+  "size",
+  "university",
+  "comment",
+  "furry",
+  "Monday",
+  "fact",
+  "course",
+  "pronoun",
+  "beside",
+  "suggest",
+  "its",
+  "recent",
+  "infinitive",
+  "sixty",
+  "most",
+  "November",
+  "standard",
+  "spread",
+  "instance",
+  "ache",
+  "skirt",
+  "girlfriend",
+  "hunger",
+  "march",
+  "warn",
+  "clerk",
+  "conference",
+  "industry",
+  "represent",
+  "bottom",
+  "alone",
+  "since",
+  "belong",
+  "everyday",
+  "impolite",
+  "solution",
+  "above",
+  "every",
+  "schoolwork",
+  "ever",
+  "labor",
+  "Sunday",
+  "enjoy",
+  "ours",
+  "upstairs",
+  "theirs",
+  "pronounce",
+  "oneself",
+  "international",
+  "everybody",
+  "capital",
+  "make",
+  "September",
+  "verb",
+  "sail",
+  "or",
+  "specially",
+  "let",
+  "lose",
+  "guidebook",
+  "owner",
+  "queue",
+  "improve",
+  "absent",
+  "own",
+  "spend",
+  "equipment",
+  "sense",
+  "so",
+  "Saturday",
+  "program",
+  "twice",
+  "yesterday",
+  "guy",
+  "succeed",
+  "blackboard",
+  "flee",
+  "avoid",
+  "subject",
+  "about",
+  "ninth",
+  "month",
+  "remain",
+  "wound",
+  "advice",
+  "supper",
+  "guest",
+  "outstanding",
+  "silk",
+  "specific",
+  "produce",
+  "local",
+  "her",
+  "probably",
+  "distance",
+  "servant",
+  "group",
+  "member",
+  "especially",
+  "immediately",
+  "material",
+  "phrase",
+  "latest",
+  "thank",
+  "because",
+  "English",
+  "thrill",
+  "July",
+  "jungle",
+  "hen",
+  "couple",
+  "fifteenth",
+  "plain",
+  "Friday",
+  "unpleasant",
+  "asleep",
+  "translate",
+  "indoors",
+  "feel",
+  "teen",
+  "it",
+  "eighth",
+  "such",
+  "also",
+  "method",
+  "dull",
+  "perhaps",
+  "huge",
+  "degree",
+  "pretend",
+  "homeless",
+  "shoulder",
+  "particular",
+  "organize",
+  "stay",
+  "brother",
+  "hardly",
+  "raincoat",
+  "noise",
+  "stamp",
+  "neighbor",
+  "remember",
+  "relation",
+  "swing",
+  "custom",
+  "ton",
+  "wealth",
+  "amazing",
+  "helpful",
+  "general",
+  "problem",
+  "thirteen",
+  "throat",
+  "aloud",
+  "pierce",
+  "support",
+  "wife",
+  "western",
+  "offend",
+  "argue",
+  "influence",
+  "overseas",
+  "state",
+  "task",
+  "while",
+  "bring",
+  "mystery",
+  "very",
+  "buy",
+  "something",
+  "already",
+  "price",
+  "arrive",
+  "laboratory",
+  "imagine",
+  "communicate",
+  "less",
+  "cage",
+  "themselves",
+  "pioneer",
+  "unfamiliar",
+  "village",
+  "sofa",
+  "knock",
+  "examine",
+  "necessary",
+  "eraser",
+  "pond",
+  "article",
+  "may",
+  "thousand",
+  "except",
+  "anywhere",
+  "ham",
+  "unable",
+  "beautiful",
+  "etiquette",
+  "into",
+  "bother",
+  "leave",
+  "authority",
+  "form",
+  "favorite",
+  "always",
+  "today",
+  "gentleman",
+  "himself",
+  "accessory",
+  "fit",
+  "character",
+  "disabled",
+  "expect",
+  "pair",
+  "keen",
+  "semester",
+  "just",
+  "tomorrow",
+  "boil",
+  "lifestyle",
+  "excellent",
+  "society",
+  "polite",
+  "shop",
+  "start",
+  "resolution",
+  "predict",
+  "although",
+  "unusual",
+  "whenever",
+  "cousin",
+  "attendant",
+  "sock",
+  "traditional",
+  "then",
+  "shelf",
+  "homework",
+  "sale",
+  "risk",
+  "opposite",
+  "wallet",
+  "primary",
+  "shall",
+  "path",
+  "underground",
+  "ago",
+  "camp",
+  "airport",
+  "similar",
+  "cruel",
+  "modest",
+  "autograph",
+  "excite",
+  "hate",
+  "wide",
+  "able",
+  "period",
+  "through",
+  "center/centre",
+  "meet",
+  "fourth",
+  "mend",
+  "casually",
+  "frustrate",
+  "must",
+  "professional",
+  "attempt",
+  "against",
+  "copy",
+  "escape",
+  "tragedy",
+  "find",
+  "borrow",
+  "same",
+  "alive",
+  "disturb",
+  "whose",
+  "could",
+  "honest",
+  "border",
+  "adverb",
+  "she",
+  "con",
+  "forget",
+  "China",
+  "voice",
+  "educate",
+  "song",
+  "prove",
+  "for",
+  "story",
+  "June",
+  "some",
+  "main",
+  "solve",
+  "language",
+  "talent",
+  "yeah",
+  "normal",
+  "cent",
+  "color",
+  "drug",
+  "rent",
+  "northern",
+  "everything",
+  "route",
+  "temperature",
+  "disappointing",
+  "explain",
+  "if",
+  "famous",
+  "sixth",
+  "possibly",
+  "few",
+  "itself",
+  "fun",
+  "short",
+  "humorous",
+  "year",
+  "prefer",
+  "relative",
+  "yourselves",
+  "from",
+  "magazine",
+  "tail",
+  "develop",
+  "outdoor",
+  "freeze",
+  "either",
+  "out",
+  "meter",
+  "fill",
+  "gum",
+  "fridge",
+  "chat",
+  "rubbish",
+  "postcard",
+  "Wednesday",
+  "manner",
+  "pleasure",
+  "success",
+  "fifth",
+  "impress",
+  "college",
+  "nobody",
+  "upon",
+  "week",
+  "America",
+  "fool",
+  "reason",
+  "than",
+  "yourself",
+  "give",
+  "instruction",
+  "separate",
+  "now",
+  "airline",
+  "mine",
+  "learn",
+  "charity",
+  "daily",
+  "proper",
+  "mall",
+  "poem",
+  "sentence",
+  "percent",
+  "marriage",
+  "Thursday",
+  "result",
+  "any",
+  "cause",
+  "unhealthy",
+  "draw",
+  "create",
+  "exam",
+  "donate",
+  "too",
+  "him",
+  "these",
+  "advertisement",
+  "whom",
+  "term",
+  "operation",
+  "coal",
+  "until",
+  "habit",
+  "tour",
+  "regular",
+  "many",
+  "them",
+  "pro",
+  "collect",
+  "seventeen",
+  "poor",
+  "government",
+  "dear",
+  "take",
+  "stupid",
+  "guilty",
+  "obey",
+  "almost",
+  "seventh",
+  "chance",
+  "microwave",
+  "master",
+  "cheer",
+  "across",
+  "oak",
+  "spot",
+  "yog(h)urt",
+  "greet",
+  "thing",
+  "experience",
+  "avenue",
+  "weak",
+  "rapid",
+  "France",
+  "moment",
+  "ancient",
+  "near",
+  "refrigerator",
+  "among",
+  "conjunction",
+  "carry",
+  "importance",
+  "provide",
+  "ourselves",
+  "partner",
+  "strict",
+  "fence",
+  "chalk",
+  "desk",
+  "attitude",
+  "before",
+  "crowd",
+  "interview",
+  "compare",
+  "use",
+  "spotlight",
+  "album",
+  "inside",
+  "fourteen",
+  "whole",
+  "thick",
+  "share",
+  "online",
+  "garage",
+  "somebody",
+  "noon",
+  "prison",
+  "enter",
+  "storm",
+  "challenge",
+  "specifically",
+  "interest",
+  "cola",
+  "golden",
+  "put",
+  "show",
+  "saying",
+  "sometimes",
+  "firm",
+  "suitable",
+  "excuse",
+  "choose",
+  "lead",
+  "by",
+  "add",
+  "count",
+  "permission",
+  "increase",
+  "hometown",
+  "documentary",
+  "better",
+  "teenager",
+  "but",
+  "follow",
+  "else",
+  "cotton",
+  "sister",
+  "statement",
+  "plastic",
+  "glue",
+  "alright",
+  "shoot",
+  "convenient",
+  "terrible",
+  "of",
+  "careful",
+  "more",
+  "diary",
+  "shout",
+  "eighty",
+  "supply",
+  "punish",
+  "somewhere",
+  "product",
+  "never",
+  "several",
+  "volunteer",
+  "district",
+  "all",
+  "reveal",
+  "rather",
+  "discovery",
+  "advantage",
+  "hill",
+  "anything",
+  "purpose",
+  "association",
+  "to",
+  "when",
+  "author",
+  "mention",
+  "tenth",
+  "hallway",
+  "yet",
+  "Atlantic",
+  "dialogue",
+  "fiction",
+  "dig",
+  "safe",
+  "afford",
+  "escalator",
+  "practice",
+  "schoolbag",
+  "kilo",
+  "other",
+  "matter",
+  "pressure",
+  "project",
+  "enemy",
+  "supermarket",
+  "vocabulary",
+  "comma",
+  "quality",
+  "grass",
+  "conversation",
+  "continue",
+  "furniture",
+  "comedy",
+  "object",
+  "Canada",
+  "invite",
+  "easily",
+  "president",
+  "though",
+  "god",
+  "the",
+  "population",
+  "condition",
+  "hum",
+  "sell",
+  "usual",
+  "display",
+  "around",
+  "accept",
+  "instead",
+  "anybody",
+  "teach",
+  "far",
+  "hope",
+  "province",
+  "our",
+  "sixteenth",
+  "twenty",
+  "important",
+  "model",
+  "mistake",
+  "they",
+  "coach",
+  "elementary",
+  "talented",
+  "mixture",
+  "duty",
+  "stream",
+  "below",
+  "kill",
+  "fold",
+  "discuss",
+  "final",
+  "none",
+  "even",
+  "insist",
+  "winter",
+  "opinion",
+  "nineteen",
+  "have",
+  "twentieth",
+  "husband",
+  "thirsty",
+  "mess",
+  "Mars",
+  "structure",
+  "meal",
+  "during",
+  "costume",
+  "unimportant",
+  "try",
+  "get",
+  "hall",
+  "legend",
+  "agent",
+  "gallery",
+  "regard",
+  "confident",
+  "till",
+  "foreign",
+  "homeland",
+  "myself",
+  "situation",
+  "pleasant",
+  "skin",
+  "become",
+  "surface",
+  "hour",
+  "found",
+  "often",
+  "trust",
+  "past",
+  "beyond",
+  "worst",
+  "someone",
+  "opportunity",
+  "kind",
+  "we",
+  "nearby",
+  "hers",
+  "with",
+  "marry",
+  "native",
+  "original",
+  "are",
+  "discussion",
+  "ninety",
+  "mix",
+  "postman",
+  "live",
+  "Paris",
+  "deaf",
+  "thought",
+  "those",
+  "October",
+  "that",
+  "forty",
+  "criticize",
+  "court",
+  "strange",
+  "decide",
+  "wrong",
+  "yours",
+  "lot",
+  "exhibition",
+  "minute",
+  "require",
+  "unless",
+  "allow",
+  "discover",
+  "stage",
+  "popularity",
+  "retire",
+  "chore",
+  "realistic",
+  "each",
+  "shame",
+  "lookout",
+  "prevent",
+  "singular",
+  "land",
+  "seek",
+  "introduce",
+  "return",
+  "popular",
+  "aunt",
+  "tiny",
+  "half",
+  "misleading",
+  "barbecue",
+  "be",
+  "aggressive",
+  "wonderful",
+  "therefore",
+  "Mr.",
+  "forbid",
+  "seldom",
+  "stomach",
+  "perform",
+  "along",
+  "might",
+  "elbow",
+  "August",
+  "eighteenth",
+  "least",
+  "cheat",
+  "February",
+  "useful",
+  "April",
+  "describe",
+  "careless",
+  "human",
+  "competition",
+  "promise",
+  "however",
+  "visit",
+  "operate",
+  "eleventh",
+  "terrorist",
+  "satisfy",
+  "bookcase",
+  "housework",
+  "how",
+  "read",
+  "say",
+  "in",
+  "fifteen",
+  "between",
+  "lay",
+  "twelfth",
+  "combine",
+  "dictionary",
+  "your",
+  "survey",
+  "appear",
+  "possible",
+  "another",
+  "wash",
+  "chase",
+  "sink",
+  "research",
+  "disadvantage",
+  "prepare",
+  "assistant",
+  "nineteenth",
+  "passage",
+  "zigzag",
+  "and",
+  "nor",
+  "which",
+  "background",
+  "physics",
+  "screen",
+  "dirty",
+  "India",
+  "welcome",
+  "social",
+  "cupboard",
+  "both",
+  "appointment",
+  "begin",
+  "Tuesday",
+  "announce",
+  "England",
+  "whether",
+  "plan",
+  "Brazilian",
+  "height",
+  "clear",
+  "symphony",
+  "century",
+  "spare",
+  "gentle",
+  "injure",
+  "behave",
+  "spoken",
+  "anyone",
+  "after",
+  "enough",
+  "common",
+  "he",
+  "establish",
+  "need",
+  "rank",
+  "seventy",
+  "number",
+  "progress",
+  "town",
+  "stair",
+  "yard",
+  "certain",
+  "illness",
+  "word",
+  "will",
+  "madam",
+  "chairman",
+  "really",
+  "dozen",
+  "report",
+  "gate",
+  "courage",
+  "there",
+  "warm",
+  "musician",
+  "pack",
+  "twin",
+  "prediction",
+  "awake",
+  "feature",
+  "street",
+  "penny",
+  "pocket",
+  "am",
+  "dormitory",
+  "tall",
+  "team",
+  "belt",
+  "seem",
+  "recite",
+  "pull",
+  "secretary",
+  "southern",
+  "afternoon",
+  "role",
+  "express",
+  "peel",
+  "sweep",
+  "busy",
+  "steal",
+  "tidy",
+  "understand",
+  "photograph",
+  "wake",
+  "pollution",
+  "sight",
+  "menu",
+  "fair",
+  "rural",
+  "thin",
+  "my",
+  "quite",
+  "match",
+  "opera",
+  "host",
+  "recipe",
+  "handsome",
+  "anyway",
+  "choice",
+  "ability",
+  "tense",
+  "unit",
+  "their",
+  "modern",
+  "much",
+  "January",
+  "cheap",
+  "scientific",
+  "fat",
+  "encourage",
+  "touch",
+  "plenty",
+  "concert",
+  "unfriendly"
+ ]
+}

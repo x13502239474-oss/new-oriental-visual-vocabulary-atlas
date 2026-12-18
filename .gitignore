@@ -1,0 +1,23 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# local test artifacts
+audit/test-export.json
+audit/test-import.json
+audit/test-import-bad.json
+audit/pwa-test.log
+
+# raw generated sheets (large, reproducible via ImageGen; sliced WebP files in site/images/words are committed)
+generated/sheets/
+
+# heavy local QA artifacts (kept out of the repo; regenerate locally)
+audit/previews/
+audit/image-tests/
+audit/screens/
+audit/tmp-slice.json
+audit/typo_ids.txt
+audit/log-*.txt
+audit/pwa-test.log

@@ -1,0 +1,33 @@
+{
+  "name": "new-oriental-visual-vocabulary-atlas",
+  "version": "1.2.0",
+  "private": true,
+  "description": "New Oriental Visual Vocabulary Atlas — 新东方初中英语视觉词汇图谱 PWA (One Word, One Image, One Memory).",
+  "scripts": {
+    "serve": "python -m http.server 4173 --directory site",
+    "build:data": "python scripts/build_data.py",
+    "build:manifest": "python scripts/build_manifest.py",
+    "build:typo": "python scripts/build_typo_svgs.py",
+    "build:icons": "node scripts/make_icons.mjs",
+    "slice:sheets": "node scripts/slice_sheets.mjs data/pilot-sheets.json",
+    "test:smoke": "node scripts/e2e-smoke.cjs",
+    "test:flows": "node scripts/e2e-flows.cjs",
+    "test:mobile": "node scripts/e2e-mobile.cjs",
+    "test:pwa": "node scripts/e2e-pwa.cjs",
+    "test:migration": "node scripts/e2e-migration.cjs"
+  },
+  "keywords": [
+    "pwa",
+    "vocabulary",
+    "flashcards",
+    "education"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "./",
+  "name": "Visual Vocabulary Atlas · 新东方初中英语视觉词汇图谱",
+  "short_name": "VVA Atlas",
+  "description": "One Word. One Image. One Memory. 新东方初中英语 1842 个词汇的视觉图谱、学习模式、复习中心与离线学习 PWA。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "theme_color": "#0E2238",
+  "background_color": "#FAFBF8",
+  "categories": ["education", "books", "productivity"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Visual Atlas",
+      "short_name": "Atlas",
+      "description": "打开视觉词汇图谱",
+      "url": "./#/atlas",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Study Mode",
+      "short_name": "Study",
+      "description": "开始一组词汇学习",
+      "url": "./#/study",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Review",
+      "short_name": "Review",
+      "description": "进入复习中心",
+      "url": "./#/review",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
