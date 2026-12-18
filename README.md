@@ -5,6 +5,8 @@
 基于俞敏洪《初中英语词汇词根 + 联想记忆法（乱序便携版）》EPUB 原文构建的纯静态 PWA。
 完整保留原书 **32 个 Word List、1,842 个正文词条** 的拼写、音标、词性、中文释义与全部词根联想 / 搭配 / 辨析笔记，并以「写实影像 + 知识图谱」的方式组织成可安装、可离线、可追踪进度的学习工具。
 
+- 线上地址：**https://x13502239474-oss.github.io/new-oriental-visual-vocabulary-atlas/**
+- 源码仓库：https://github.com/x13502239474-oss/new-oriental-visual-vocabulary-atlas
 - 站点目录：`site/`（可直接部署到 GitHub Pages / 任意静态托管）
 - 当前阶段：**全部 1,842 词均已配图** —— 1,604 张 MiniMax H3 写实摄影 + 238 张原创版式图解（见「影像生产」）
 - 学习数据：全部保存在本机浏览器 `localStorage`（key `vva:v1`），支持导出 / 导入合并与旧版记录兼容迁移
@@ -114,7 +116,7 @@ npm run test:migration   # 旧版记录键兼容迁移、无 localStorage 降级
 ## 6. 部署到 GitHub Pages
 
 1. 推送仓库到 GitHub，默认分支为 `main`。
-2. 仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。
+2. 仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**（本仓库已配置为 `build_type: workflow`）。
 3. 推送到 `main` 或手动运行 `Deploy Visual Vocabulary Atlas to GitHub Pages` 工作流，即发布 `site/` 目录。
 4. 站点所有资源、路由、Manifest、Service Worker 均使用相对路径（`./`），可直接在 `https://<user>.github.io/<repo>/` 子路径下运行，无需改配置。
 
