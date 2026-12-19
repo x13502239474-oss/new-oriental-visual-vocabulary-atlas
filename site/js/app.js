@@ -486,13 +486,21 @@ function viewWord(id) {
 
         <div class="detail-main">
           <header class="detail-head">
-            <div class="kicker"><span>WORD ${pad(w.index, 4)} / ${META.total}</span><span class="badge badge-source">原书词条</span><span class="badge ${masteredActive ? 'badge-navy' : ''}">${statusText}</span></div>
-            <h1 class="detail-word">${esc(w.headword)}</h1>
-            <div class="detail-phon">
-              <span>${esc(w.phonetics.join('  ·  ') || '原书未标音标')}</span>
-              ${(w.variants || []).map((v) => `<span class="variant">${esc(v)}</span>`).join('')}
+            <div class="detail-title-row">
+              <div class="detail-title-main">
+                <div class="kicker"><span>WORD ${pad(w.index, 4)} / ${META.total}</span><span class="badge badge-source">原书词条</span><span class="badge ${masteredActive ? 'badge-navy' : ''}">${statusText}</span></div>
+                <h1 class="detail-word">${esc(w.headword)}</h1>
+                <div class="detail-phon">
+                  <span>${esc(w.phonetics.join('  ·  ') || '原书未标音标')}</span>
+                  ${(w.variants || []).map((v) => `<span class="variant">${esc(v)}</span>`).join('')}
+                </div>
+                <div class="detail-pos">${(w.posTags || []).map((t) => `<span class="badge">${esc(t)}</span>`).join('')}${w.letters ? '' : ''}</div>
+              </div>
+              <nav class="detail-pager" aria-label="相邻词条">
+                ${prev ? `<a href="#/word/${prev.id}" data-word-link data-keep-back="1"><span class="pg-k">${icon('left')} 上一个 · ${pad(prev.unitIndex, 2)}</span><span class="pg-w">${esc(prev.headword)}</span></a>` : '<span></span>'}
+                ${next ? `<a class="next" href="#/word/${next.id}" data-word-link data-keep-back="1"><span class="pg-k">下一个 · ${pad(next.unitIndex, 2)} ${icon('right')}</span><span class="pg-w">${esc(next.headword)}</span></a>` : '<span></span>'}
+              </nav>
             </div>
-            <div class="detail-pos">${(w.posTags || []).map((t) => `<span class="badge">${esc(t)}</span>`).join('')}${w.letters ? '' : ''}</div>
             <div class="detail-actions">
               <button type="button" class="btn" data-action="speak" data-word="${esc(w.headword)}">${icon('volume')} 美式发音</button>
               <button type="button" class="icon-btn" data-action="speak" data-word="${esc(w.headword)}" title="再听一次" aria-label="再听一次发音">${icon('repeat')}</button>
@@ -543,10 +551,6 @@ function viewWord(id) {
             </div>
           </section>
 
-          <nav class="detail-pager" aria-label="相邻词条">
-            ${prev ? `<a href="#/word/${prev.id}" data-word-link data-keep-back="1"><span class="pg-k">${icon('left')} 上一个 · ${pad(prev.unitIndex, 2)}</span><span class="pg-w">${esc(prev.headword)}</span></a>` : '<span></span>'}
-            ${next ? `<a class="next" href="#/word/${next.id}" data-word-link data-keep-back="1"><span class="pg-k">下一个 · ${pad(next.unitIndex, 2)} ${icon('right')}</span><span class="pg-w">${esc(next.headword)}</span></a>` : '<span></span>'}
-          </nav>
         </div>
       </div>
     </div>
