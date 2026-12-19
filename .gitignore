@@ -23,3 +23,5 @@ audit/log-*.txt
 audit/pwa-test.log
 
 audit/server.log
+
+*.miora
