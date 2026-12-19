@@ -413,7 +413,7 @@ function viewAtlas() {
         <span class="atlas-count">${searching ? `全库匹配 ${list.length} 词` : `UNIT ${pad(s.unit)} · ${list.length} / ${unit.count} 词`}</span>
       </div>
 
-      ${items.length ? `<div class="atlas-body${pager ? ' has-pager' : ''}"><div class="word-grid">${cards}</div>${pager}</div>` : `<div class="empty-state">
+      ${items.length ? `<div class="word-grid">${cards}</div>${pager}` : `<div class="empty-state">
         <div class="empty-mark">${icon(searching ? 'search' : 'atlas')}</div>
         <h3>${searching ? '没有找到匹配的词条' : '这个筛选下还没有词'}</h3>
         <p>${searching ? '试试只输入英文词根或中文释义中的关键词；也可以清除搜索回到当前单元。' : '换一个筛选条件，或打开单元目录继续浏览其他 Word List。'}</p>
@@ -646,10 +646,10 @@ function viewLibrary() {
       ${letters.map((L) => `<button type="button" class="${s.letter === L ? 'is-active' : ''}" data-action="lib-letter" data-letter="${L}" ${(!letterCounts[L] && s.letter !== L) ? 'disabled' : ''}>${L}</button>`).join('')}
     </div>
     <div class="lib-summary"><span>${hasFilters ? '筛选结果' : '全部词条'} · ${list.length} 个词 · 按 A–Z 排列</span><span>PAGE ${pad(s.page)} / ${pad(pages)}</span></div>
-    ${items.length ? `<div class="lib-body${pager ? ' has-pager' : ''}"><div class="lib-table">
+    ${items.length ? `<div class="lib-table">
       <div class="lib-row lib-head"><span>#</span><span>图版</span><span>单词 / 音标</span><span>词性 · 中文释义</span><span>单元</span><span>收藏</span><span>掌握</span></div>
       ${rows}
-    </div>${pager}</div>` : `<div class="empty-state"><div class="empty-mark">${icon('search')}</div><h3>没有符合条件的词条</h3><p>放宽一个筛选条件，或清除搜索关键词后再试。</p><button type="button" class="btn btn-outline btn-sm" data-action="lib-reset">重置全部筛选</button></div>`}
+    </div>${pager}` : `<div class="empty-state"><div class="empty-mark">${icon('search')}</div><h3>没有符合条件的词条</h3><p>放宽一个筛选条件，或清除搜索关键词后再试。</p><button type="button" class="btn btn-outline btn-sm" data-action="lib-reset">重置全部筛选</button></div>`}
   </div></div>`;
 }
 
