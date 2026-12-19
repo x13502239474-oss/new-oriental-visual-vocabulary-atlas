@@ -1,7 +1,7 @@
 import { Store, STATUS } from './store.js';
 import {
   esc, icon, pad, posLabel, firstSense, shortMeaning, media, statusMark, groupNotes,
-  speakWord, shuffle, formatDate,
+  speakWord, playFeedbackTone, shuffle, formatDate,
 } from './ui.js';
 
 /* ==========================================================================
@@ -33,6 +33,8 @@ const ui = {
   review: { tab: 'pending', limit: 40 },
   study: { mode: 'visual', scope: 'sequential', unit: 1, count: 10, session: null, result: null },
   detailBack: null,
+  detailDictation: { id: null, typed: '', checked: false, ok: false },
+  autoSpeakId: null,
   deferredInstall: null,
   searchTimer: null,
   composing: false,
@@ -191,6 +193,16 @@ function render(opts = {}) {
   };
   document.title = name === 'word' && BY_ID.get(ROUTE.id) ? `${BY_ID.get(ROUTE.id).headword} · Visual Vocabulary Atlas` : (titles[name] || titles.home);
   if (scroll) window.scrollTo({ top: 0, behavior: 'auto' });
+
+  // Auto-pronounce the word after paging to it via the adjacent-word nav.
+  if (name === 'word' && ui.autoSpeakId) {
+    const speakId = ui.autoSpeakId;
+    ui.autoSpeakId = null;
+    if (speakId === ROUTE.id) {
+      const w = BY_ID.get(speakId);
+      if (w) setTimeout(() => speakWord(w.headword, store.state.settings.rate), 180);
+    }
+  }
 }
 
 function rerender() {
@@ -514,6 +526,7 @@ function viewWord(id) {
               <button type="button" class="assess-btn is-mastered ${masteredActive ? 'is-active' : ''}" data-action="assess" data-id="${w.id}" data-result="mastered" aria-pressed="${masteredActive ? 'true' : 'false'}">${icon('target')} 已掌握</button>
             </div>
             <div class="detail-history">学习 ${rec?.views || 0} 次 · 认识 ${rec?.correct || 0} 次 · 不认识 ${rec?.wrong || 0} 次${rec?.lastStudied ? ` · 最近学习 ${esc(formatDate(rec.lastStudied))}` : ' · 尚未开始学习'}</div>
+            ${dictationBox(w)}
           </header>
 
           <section class="detail-section">
@@ -789,6 +802,35 @@ function spellAccepted(word, guess) {
     .flatMap((h) => h.replace(/[()]/g, '').split('/'))
     .map(normalizeSpell).filter(Boolean);
   return candidates.includes(g);
+}
+
+function dictationBox(w) {
+  const d = ui.detailDictation;
+  if (d.id !== w.id) {
+    ui.detailDictation = { id: w.id, typed: '', checked: false, ok: false };
+  }
+  const st = ui.detailDictation;
+  const hint = firstSense(w);
+  const meaning = (hint.meaning || '').slice(0, 60);
+  let feedback = '';
+  if (st.checked) {
+    feedback = st.ok
+      ? `<div class="dict-feedback is-ok">${icon('check')} <b>拼写正确</b> — ${esc(w.headword)}</div>`
+      : `<div class="dict-feedback is-no">${icon('close')} <b>拼写有误</b> · 正确拼写：<b>${esc(w.headword)}</b></div>`;
+  }
+  return `<div class="dictation" data-dict-word="${esc(w.headword)}">
+    <div class="dictation-head">
+      <span class="kicker">拼写默写 · DICTATION</span>
+      <span class="dictation-tip">看中文，拼出英文</span>
+    </div>
+    <div class="dictation-prompt">${esc(meaning)}</div>
+    <div class="dictation-row">
+      <input id="detail-dictation-input" type="text" inputmode="latin" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="输入英文拼写后回车" aria-label="默写单词拼写" value="${esc(st.typed)}" ${st.checked ? 'data-checked="1"' : ''}>
+      <button type="button" class="btn btn-sm" data-action="dictation-check" data-id="${w.id}">${icon('check')} 核对</button>
+      ${st.checked ? `<button type="button" class="icon-btn" data-action="dictation-reset" data-id="${w.id}" title="再默写一次" aria-label="再默写一次">${icon('repeat')}</button>` : ''}
+    </div>
+    ${feedback}
+  </div>`;
 }
 
 function viewSession() {
@@ -1137,9 +1179,13 @@ function speakFromButton(btn) {
 function openWordFromLink(a) {
   const from = a.getAttribute('data-from');
   const keep = a.getAttribute('data-keep-back') === '1';
-  if (keep) return;
   const id = (a.getAttribute('href') || '').split('/').pop();
   if (!id) return;
+  if (keep) {
+    // Adjacent-word navigation in the detail page: speak the incoming word once.
+    ui.autoSpeakId = id;
+    return;
+  }
   if (from === 'atlas') {
     ui.detailBack = { id, href: currentHash().startsWith('#/atlas') ? currentHash() : `#/atlas?unit=${ui.atlas.unit}&page=${ui.atlas.page}`, label: '返回图谱' };
   } else if (from === 'library') {
@@ -1322,6 +1368,29 @@ function onGlobalClick(e) {
     }
     return;
   }
+  if (action === 'dictation-check' || action === 'dictation-reset') {
+    const id = el.getAttribute('data-id');
+    const w = BY_ID.get(id);
+    if (!w) return;
+    if (action === 'dictation-reset') {
+      ui.detailDictation = { id, typed: '', checked: false, ok: false };
+      render({ scroll: false });
+      const input = document.getElementById('detail-dictation-input');
+      if (input) input.focus();
+      return;
+    }
+    const input = document.getElementById('detail-dictation-input');
+    const typed = input ? input.value : (ui.detailDictation.typed || '');
+    const ok = spellAccepted(w, typed);
+    ui.detailDictation = { id, typed, checked: true, ok };
+    playFeedbackTone(ok);
+    // Record the dictation attempt as a self-assessment, consistent with the study records.
+    if (typed.trim()) store.mark(id, ok ? 'known' : 'unknown');
+    render({ scroll: false });
+    const again = document.querySelector('[data-action="dictation-reset"]');
+    if (again) again.focus();
+    return;
+  }
   if (action === 'study-answer') { answerStudy(el.getAttribute('data-result')); return; }
   if (action === 'study-again') {
     const from = ui.study.result?.from;
@@ -1396,6 +1465,8 @@ function onGlobalInput(e) {
   } else if (t.id === 'spell-input') {
     const ses = ui.study.session;
     if (ses) { ses.typed = t.value; ses.checked = false; }
+  } else if (t.id === 'detail-dictation-input') {
+    ui.detailDictation.typed = t.value;
   }
 }
 
@@ -1426,6 +1497,18 @@ function onGlobalKey(e) {
   if (e.key === 'Escape') {
     if (!$('#modal-root').hidden) { closeModal(); return; }
     if (ROUTE.name === 'study' && ui.study.session) { exitSession(); }
+    return;
+  }
+  // Dictation on the detail page: Enter submits, unless feedback is already shown.
+  if (e.target && e.target.id === 'detail-dictation-input') {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      const id = ui.detailDictation.id;
+      if (id && !ui.detailDictation.checked) {
+        const btn = document.querySelector(`[data-action="dictation-check"][data-id="${id}"]`);
+        if (btn) btn.click();
+      }
+    }
     return;
   }
   if (ROUTE.name !== 'study' || !ui.study.session) return;

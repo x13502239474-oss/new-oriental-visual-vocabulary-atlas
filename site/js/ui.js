@@ -139,6 +139,40 @@ export function speakWord(headword, rate = 0.9, btn = null) {
   }
 }
 
+let _feedbackCtx = null;
+/** Play a short synthesized chime for dictation feedback (no external audio file). */
+export function playFeedbackTone(correct = true) {
+  const AC = window.AudioContext || window.webkitAudioContext;
+  if (!AC) return false;
+  try {
+    if (!_feedbackCtx) _feedbackCtx = new AC();
+    const ctx = _feedbackCtx;
+    if (ctx.state === 'suspended') ctx.resume();
+    const now = ctx.currentTime;
+    // Correct: bright rising arpeggio C5-E5-G5. Wrong: softer falling A4-F4.
+    const seq = correct
+      ? [{ f: 523.25, t: 0 }, { f: 659.25, t: 0.09 }, { f: 783.99, t: 0.18 }]
+      : [{ f: 440, t: 0 }, { f: 349.23, t: 0.13 }];
+    for (const { f, t } of seq) {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(f, now + t);
+      gain.gain.setValueAtTime(0.0001, now + t);
+      gain.gain.exponentialRampToValueAtTime(correct ? 0.15 : 0.12, now + t + 0.015);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + t + 0.26);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now + t);
+      osc.stop(now + t + 0.3);
+    }
+    return true;
+  } catch (err) {
+    console.warn('[VVA] feedback tone failed', err);
+    return false;
+  }
+}
+
 export function shuffle(arr) {
   const a = [...arr];
   for (let i = a.length - 1; i > 0; i--) {
