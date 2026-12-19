@@ -21,3 +21,5 @@ audit/tmp-slice.json
 audit/typo_ids.txt
 audit/log-*.txt
 audit/pwa-test.log
+
+audit/server.log
