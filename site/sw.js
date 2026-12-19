@@ -2,7 +2,7 @@
  * App shell + vocabulary data + visited images are cached for offline study.
  * Bump VERSION when the shell changes; old caches are removed on activate.
  */
-const VERSION = 'vva-v1.1.0-full';
+const VERSION = 'vva-v1.2.0-rail';
 const CORE = [
   './',
   './index.html',
